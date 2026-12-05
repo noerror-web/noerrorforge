@@ -391,11 +391,13 @@ report `mode=telegram`, and then:
   `.apk`/`.zip`/`.jar` in `./build` to the channel as a document with a caption
   (app, version, arch, build number), then one summary message. It is the only
   publish path and runs without `continue-on-error`: a file that does not land
-  here exists nowhere. Filenames already in the channel's last
-  `TG_DEDUPE_DEPTH` messages are skipped, so a retried run posts only what is
-  missing. It talks MTProto (Telethon) rather than the Bot API because the Bot
-  API refuses bot uploads over 50 MB and most artifacts are larger; the ceiling
-  is `TG_UPLOAD_LIMIT_MB` (default 2000).
+  here exists nowhere. A filename is skipped when the **channel ledger**
+  (`tg_channel_ledger.py`, branch `channel-ledger`) already recorded it for this
+  build tag, so a retried run posts only what is missing — the channel itself
+  cannot be asked, because `messages.getHistory` answers `BotMethodInvalidError`
+  for bot accounts. It talks MTProto (Telethon) rather than the Bot API because
+  the Bot API refuses bot uploads over 50 MB and most artifacts are larger; the
+  ceiling is `TG_UPLOAD_LIMIT_MB` (default 2000).
 - Steps 11, 11b, 11c, 12, 14, 15 and 17's archive-note choice are skipped: with
   no public asset there is nothing for a release, an archive mirror, a module
   pointer or the website branch to describe, and `merge_archive_branch.sh`
@@ -420,10 +422,11 @@ on the release page stay there. `backfill-channel.yml` is a manual dispatch that
 walks them one at a time with `tg_backfill_releases.py` — only assets at or above
 `min_mb` (default **50**, the cloud Bot API ceiling, which is why this runs on a
 runner with MTProto access rather than through `api.telegram.org`), smallest
-first, skipping any filename already in the channel. That skip *is* the resume
-pointer: a dispatch that exhausts `max_minutes` or the job timeout is continued
-by the next one, with no ledger to keep. Gate:
-`.github/traces/test_tg_backfill.sh` (offline `--plan` selection).
+first, skipping any filename the channel ledger already holds under
+`release/<filename>`. That skip *is* the resume pointer: a dispatch that exhausts
+`max_minutes` or the job timeout is continued by the next one, with no local
+state to keep. Gate: `.github/traces/test_tg_backfill.sh` (offline `--plan`
+selection).
 
 ## Cleanup (`cleanup.yml`)
 

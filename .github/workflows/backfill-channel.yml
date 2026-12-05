@@ -24,7 +24,7 @@ on:
         default: "300"
 
 permissions:
-  contents: read
+  contents: write  # the channel ledger lives on its own branch
 
 concurrency:
   group: backfill-channel

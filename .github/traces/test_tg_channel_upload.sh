@@ -110,37 +110,46 @@ sys.modules.update({
 import tg_channel_upload as tgu
 
 
-class Msg:
-    def __init__(self, name):
-        self.file = types.SimpleNamespace(name=name)
+class FakeLedger:
+    """Stands in for tg_channel_ledger.Ledger: the channel itself cannot be read by a bot."""
+
+    def __init__(self, keys=()):
+        self.entries = {k: None for k in keys}
+        self.flushed = 0
+
+    def has(self, key):
+        return key in self.entries
+
+    def add(self, key, meta=None):
+        self.entries[key] = meta
+
+    def flush(self):
+        self.flushed += 1
+        return True
 
 
 class Client:
-    def __init__(self, existing):
-        self.existing, self.sent, self.messages = list(existing), [], []
+    def __init__(self):
+        self.sent, self.messages = [], []
 
     async def get_entity(self, channel):
         return channel
 
-    async def iter_messages(self, entity, limit=None):
-        for name in self.existing:
-            yield Msg(name)
-
     async def send_file(self, entity, path, **kw):
         self.sent.append((Path(path).name, kw))
-        self.existing.append(Path(path).name)
 
     async def send_message(self, entity, text, **kw):
         self.messages.append(text)
 
 
 files, over = tgu.collect_files("build", 2000)
-client = Client(existing=["youtube-morphe-v19.16.39-arm64-v8a.apk"])
+client = Client()
+ledger = FakeLedger(keys=["260009/youtube-morphe-v19.16.39-arm64-v8a.apk"])
 import contextlib, io
 
 with contextlib.redirect_stdout(io.StringIO()) as quiet:
     posted, skipped, failed = asyncio.run(
-        tgu.post(client, -1001, None, files, "260009", "beta", 300))
+        tgu.post(client, -1001, None, files, "260009", "beta", ledger))
 sys.stderr.write(quiet.getvalue())
 
 problems = []
@@ -150,6 +159,10 @@ if skipped != ["youtube-morphe-v19.16.39-arm64-v8a.apk"]:
     problems.append(f"skipped {skipped}")
 if failed:
     problems.append(f"failed {failed}")
+if "260009/youtube-morphe-module-v19.16.39-arm64-v8a.zip" not in ledger.entries:
+    problems.append("a posted file was not recorded in the channel ledger")
+if not ledger.flushed:
+    problems.append("the channel ledger was never written")
 if not all(w.get("force_document") and w.get("parse_mode") == "html" for _, w in client.sent):
     problems.append("a send was not a forced document with an html caption")
 if client.sent and client.sent[0][1]["attributes"][0].file_name != (

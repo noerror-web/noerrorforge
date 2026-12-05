@@ -30,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import naming  # noqa: E402  (same directory, no package)
+import tg_channel_ledger as ledger_mod  # noqa: E402
 
 
 def parse_args(argv):
@@ -146,18 +147,16 @@ async def run_live(picked, token, stop_at):
                             device_model="noerrorforge-backfill", system_version="GitHub Actions",
                             app_version="1", connection_retries=3, retry_delay=3, timeout=120)
     await client.start(bot_token=bot_token)
+    ledger = ledger_mod.Ledger.load()
     posted = skipped = failed = 0
     try:
         entity = await client.get_entity(int(channel) if channel.lstrip("-").isdigit() else channel)
-        already = set()
-        async for msg in client.iter_messages(entity):
-            file = getattr(msg, "file", None)
-            if file and file.name:
-                already.add(file.name)
-        print(f"{len(already)} filename(s) already in the channel")
+        # A bot cannot read channel history (BotMethodInvalidError), so what is
+        # already posted comes from the ledger, not from the channel.
+        print(f"{len(ledger.entries)} filename(s) in the channel ledger")
 
         for asset in picked:
-            if asset["name"] in already:
+            if ledger.has(f"release/{asset['name']}"):
                 skipped += 1
                 print(f"already posted: {asset['name']}")
                 continue
@@ -177,6 +176,9 @@ async def run_live(picked, token, stop_at):
                                                attributes=[FilenameAttr(asset["name"])],
                                                supports_streaming=False)
                         posted += 1
+                        ledger.add(f"release/{asset['name']}", {"size": asset["size"]})
+                        if posted % 5 == 0 and not ledger.flush():
+                            print("warning: could not write the channel ledger", file=sys.stderr)
                         print(f"posted: {asset['name']} ({size / 1e6:.1f} MB, "
                               f"{time.time() - started:.0f}s)")
                         break
@@ -199,6 +201,9 @@ async def run_live(picked, token, stop_at):
                 if dest.exists():
                     dest.unlink()
         print(f"done: posted={posted} skipped={skipped} failed={failed}")
+        if not ledger.flush():
+            print("::warning::the channel ledger could not be written; the next run may repost",
+                  file=sys.stderr)
     finally:
         await client.disconnect()
     return 1 if failed else 0

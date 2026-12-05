@@ -20,9 +20,10 @@ Env:
   NEXT_VER_CODE, IS_PRERELEASE      build identity for the captions
   FILES_DIR                         artifacts to post (default: build)
   TG_UPLOAD_LIMIT_MB                per-file ceiling (default 2000)
-  TG_DEDUPE_DEPTH                   channel messages scanned for filenames already
-                                    posted, so a retried run does not repost
-                                    (default 300)
+
+Already-posted filenames come from the channel ledger (tg_channel_ledger.py),
+not from the channel: a bot may not read channel history, so the ledger is what
+keeps a retried run from reposting.
 
 Usage: tg_channel_upload.py [--dry-run]
   --dry-run prints what would be posted, without credentials or network.
@@ -36,6 +37,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import naming  # noqa: E402
+import tg_channel_ledger as ledger_mod  # noqa: E402
 
 ARTIFACT_SUFFIXES = (".apk", ".zip", ".jar")
 
@@ -108,25 +110,18 @@ def resolve_channel(raw):
         sys.exit(1)
 
 
-def dedupe_names(messages):
-    names = set()
-    for msg in messages:
-        try:
-            if msg.file and msg.file.name:
-                names.add(msg.file.name)
-        except AttributeError:
-            continue
-    return names
-
-
-async def post(client, channel, topic, files, build_tag, channel_label, depth):
+async def post(client, channel, topic, files, build_tag, channel_label, ledger, depth=None):
     from telethon.errors import FloodWaitError, RPCError
     from telethon.tl.types import DocumentAttributeFilename
 
     entity = await client.get_entity(channel)
-    already = dedupe_names([m async for m in client.iter_messages(entity, limit=depth)])
+    # A bot cannot read channel history (BotMethodInvalidError), so "already
+    # posted" comes from the ledger, not from the channel itself.
+    prefix = f"{build_tag}/"
+    already = {key[len(prefix):] for key in ledger.entries if key.startswith(prefix)}
     if already:
-        print(f"{len(already)} filename(s) already in the channel, e.g. {sorted(already)[0]}")
+        print(f"{len(already)} filename(s) already posted for build {build_tag}, "
+              f"e.g. {sorted(already)[0]}")
 
     posted, skipped, failed = [], [], []
     for path in files:
@@ -149,6 +144,10 @@ async def post(client, channel, topic, files, build_tag, channel_label, depth):
                     reply_to=topic,
                 )
                 posted.append(path)
+                ledger.add(f"{build_tag}/{path.name}", {"size": path.stat().st_size})
+                if not ledger.flush():
+                    print(f"warning: could not record {path.name} in the channel ledger",
+                          file=sys.stderr)
                 print(f"posted: {path.name} ({path.stat().st_size // 1024 // 1024} MB)")
                 break
             except FloodWaitError as exc:
@@ -181,7 +180,6 @@ async def post(client, channel, topic, files, build_tag, channel_label, depth):
 async def main(dry_run):
     files_dir = os.environ.get("FILES_DIR") or "build"
     limit_mb = int_env("TG_UPLOAD_LIMIT_MB", 2000)
-    depth = int_env("TG_DEDUPE_DEPTH", 300)
     build_tag = (os.environ.get("NEXT_VER_CODE") or "").strip()
     if not build_tag:
         print("::error::NEXT_VER_CODE is not set — captions would have no build number", file=sys.stderr)
@@ -232,10 +230,11 @@ async def main(dry_run):
         timeout=60,
     )
     await client.start(bot_token=token)
+    ledger = ledger_mod.Ledger.load()
     try:
         me = await client.get_me()
         print(f"signed in as @{me.username} (id {me.id})")
-        _, _, failed = await post(client, channel, topic, files, build_tag, channel_label, depth)
+        _, _, failed = await post(client, channel, topic, files, build_tag, channel_label, ledger)
     finally:
         await client.disconnect()
 
