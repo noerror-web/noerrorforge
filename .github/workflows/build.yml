@@ -134,6 +134,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash .github/scripts/build_resolve_version.sh
 
+      - name: Resolve publish target
+        id: publish_target
+        # `release` (default) keeps the upstream publish chain. `telegram` posts
+        # every artifact to the private channel instead and skips the
+        # release/archive/changelog steps, which would otherwise publish pointers
+        # to files that deliberately do not exist on GitHub.
+        env:
+          PUBLISH_APKS_TO: ${{ vars.PUBLISH_APKS_TO }}
+        run: bash .github/scripts/build_publish_target.sh
+
       - name: Restore APKs Cache
         uses: actions/cache/restore@v6
         with:
@@ -171,6 +181,11 @@ jobs:
           RELEASE_NOTES_DISCORD_LINK: ${{ vars.RELEASE_NOTES_DISCORD_LINK }}
           RELEASE_NOTES_DONATE_LINK: ${{ vars.RELEASE_NOTES_DONATE_LINK }}
           RELEASE_NOTES_WEBSITE_LINK: ${{ vars.RELEASE_NOTES_WEBSITE_LINK }}
+          # Every download link in build.md follows this pair: the release asset
+          # path in release mode, the channel invite in telegram mode (see
+          # generate_release_notes.py). Set TG_CHANNEL_URL to the invite link.
+          RVB_ASSET_LINK_MODE: ${{ steps.publish_target.outputs.mode }}
+          RVB_ASSET_LINK_BASE: ${{ vars.TG_CHANNEL_URL }}
           ARCHIVE_REPO: ${{ vars.ARCHIVE_REPO }}
         run: |
           set -euo pipefail
@@ -256,8 +271,29 @@ jobs:
           IS_PRERELEASE: ${{ steps.context.outputs.IS_PRERELEASE }}
         run: python3 .github/scripts/build_make_manifest.py
 
+      - name: Post builds to Telegram channel
+        id: tg_channel
+        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.publish_target.outputs.mode == 'telegram'
+        # Sole publish path in telegram mode: if a file does not land here it does
+        # not exist anywhere, so this step runs without continue-on-error.
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_CHANNEL_ID: ${{ vars.TG_CHANNEL_ID }}
+          TG_CHANNEL_TOPIC_ID: ${{ vars.TG_CHANNEL_TOPIC_ID }}
+          TG_UPLOAD_LIMIT_MB: ${{ vars.TG_UPLOAD_LIMIT_MB }}
+          NEXT_VER_CODE: ${{ steps.version.outputs.NEXT_VER_CODE }}
+          IS_PRERELEASE: ${{ steps.context.outputs.IS_PRERELEASE }}
+        run: |
+          set -euo pipefail
+          # MTProto lifts the 50 MB Bot API upload ceiling (median artifact here
+          # is ~127 MB); see tg_channel_upload.py's docstring.
+          python3 -m pip install --disable-pip-version-check --quiet "telethon>=1.36,<2" cryptg
+          python3 .github/scripts/tg_channel_upload.py
+
       - name: Upload to release
-        if: steps.no_change.outputs.HAS_NEW_FILES == 'true'
+        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.publish_target.outputs.mode == 'release'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RELEASE_TAG: ${{ steps.version.outputs.NEXT_VER_CODE }}
@@ -305,7 +341,10 @@ jobs:
 
       - name: Update changelog and module update files
         id: update_changelog
-        if: steps.no_change.outputs.HAS_NEW_FILES == 'true'
+        # Writes release-asset pointers (the module zipUrl among them) for files
+        # this run published; in telegram mode those URLs would 404, so the
+        # update branch is left where the last real release put it.
+        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.publish_target.outputs.mode == 'release'
         env:
           NEXT_VER_CODE: ${{ steps.version.outputs.NEXT_VER_CODE }}
           ARCHIVE_TAG: ${{ steps.context.outputs.ARCHIVE_TAG }}
@@ -338,7 +377,7 @@ jobs:
 
       - name: Upload to release (Archive)
         id: archive_upload
-        if: steps.no_change.outputs.HAS_NEW_FILES == 'true'
+        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.publish_target.outputs.mode == 'release'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -352,7 +391,10 @@ jobs:
         run: bash .github/scripts/build_upload_release.sh
 
       - name: Merge archive manifest into website branch
-        if: steps.no_change.outputs.HAS_NEW_FILES == 'true'
+        # Nothing to describe without a public asset: merge_archive_branch.sh
+        # prunes entries whose file is not live and refuses to publish an empty
+        # manifest, so leaving it on would redden every telegram-mode run.
+        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.publish_target.outputs.mode == 'release'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ARCHIVE_TAG: ${{ steps.context.outputs.ARCHIVE_TAG }}
@@ -363,10 +405,15 @@ jobs:
       - name: Merge published content hashes into state
         id: merge_hashes
         # Runs only when the upload chain got through: a fingerprint becomes
-        # authoritative precisely when its artifact is live. archive_upload is
-        # continue-on-error, so gate on its outcome too - a run whose assets
-        # never landed must not record hashes it did not publish.
-        if: steps.no_change.outputs.HAS_NEW_FILES == 'true' && steps.archive_upload.outcome != 'failure'
+        # authoritative precisely when its artifact is live. Each publisher is
+        # continue-on-error (the archive upload) or fatal (the channel), so gate on
+        # whichever one this mode actually ran - a run whose files never landed must
+        # not record hashes it did not publish.
+        if: |
+          steps.no_change.outputs.HAS_NEW_FILES == 'true' && (
+            (steps.publish_target.outputs.mode == 'telegram' && steps.tg_channel.outcome == 'success') ||
+            (steps.publish_target.outputs.mode == 'release' && steps.archive_upload.outcome != 'failure')
+          )
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: bash .github/scripts/build_merge_hashes.sh

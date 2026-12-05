@@ -381,6 +381,38 @@ Step order, with the reason each is where it is:
     cleanly. Replaces neither Telegram nor Discord ([decision
     0018](decisions/0018-github-discussions-are-an-additive-build-log.md)).
 
+## Publish target: GitHub Releases or a private Telegram channel
+
+`vars.PUBLISH_APKS_TO` decides where a run's files land. Unset (or `release`) is
+the upstream chain above, unchanged. `telegram` makes `build_publish_target.sh`
+report `mode=telegram`, and then:
+
+- **Post builds to Telegram channel** (`tg_channel_upload.py`) posts every
+  `.apk`/`.zip`/`.jar` in `./build` to the channel as a document with a caption
+  (app, version, arch, build number), then one summary message. It is the only
+  publish path and runs without `continue-on-error`: a file that does not land
+  here exists nowhere. Filenames already in the channel's last
+  `TG_DEDUPE_DEPTH` messages are skipped, so a retried run posts only what is
+  missing. It talks MTProto (Telethon) rather than the Bot API because the Bot
+  API refuses bot uploads over 50 MB and most artifacts are larger; the ceiling
+  is `TG_UPLOAD_LIMIT_MB` (default 2000).
+- Steps 11, 11b, 11c, 12, 14, 15 and 17's archive-note choice are skipped: with
+  no public asset there is nothing for a release, an archive mirror, a module
+  pointer or the website branch to describe, and `merge_archive_branch.sh`
+  refuses to publish a manifest whose files are not live. Step 16 is gated on
+  the channel step succeeding instead, so a failed post cannot record a
+  fingerprint.
+- Download links in `build.md` point at `vars.TG_CHANNEL_URL` (the invite) with
+  the filename as a fragment, so a note never links a release asset that will
+  not exist. Unset invite keeps the release path, as upstream renders it when no
+  release exists.
+
+Needs `secrets.TG_API_ID` and `secrets.TG_API_HASH` (my.telegram.org, any app
+name), `vars.TG_CHANNEL_ID` (the `-100…` id or `@name` of the channel, with the
+bot an admin that may post), optional `vars.TG_CHANNEL_TOPIC_ID` and
+`vars.TG_CHANNEL_URL`. Switching back is removing the variable — nothing is
+migrated, and files already in the channel stay there.
+
 ## Cleanup (`cleanup.yml`)
 
 1. `ophub/delete-releases-workflows` deletes releases and tags, keeping the newest
@@ -590,6 +622,9 @@ the runner's git config.
 | secret | `CODEBERG_TOKEN` | watcher | raises Codeberg rate limits |
 | secret | `FORGEJO_TOKEN` | watcher | raises rate limits on opt-in Forgejo URL hosts |
 | secret | `TG_TOKEN`, `WEBSITE_DISPATCH_TOKEN` (optional) | notify steps | |
+| secret | `TG_API_ID`, `TG_API_HASH` | build (telegram mode only) | MTProto credentials from my.telegram.org for the bot session that uploads build files; only read by `tg_channel_upload.py` ([§Publish target](#publish-target-github-releases-or-a-private-telegram-channel)) |
+| var | `PUBLISH_APKS_TO` | build | `release` (default when unset) or `telegram`: where this run's files land, and which publish chain runs ([§Publish target](#publish-target-github-releases-or-a-private-telegram-channel)) |
+| var | `TG_CHANNEL_ID`, `TG_CHANNEL_URL` (optional), `TG_CHANNEL_TOPIC_ID` (optional), `TG_UPLOAD_LIMIT_MB` (optional) | build (telegram mode only) | the channel to post to (`-100…` or `@name`, bot must be an admin that may post), its invite link for the notes' download links, an optional forum topic, and the per-file ceiling (default 2000 MB) |
 | secret | `DISCORD_WEBHOOK_PATCH_ALERT`, `DISCORD_WEBHOOK_GITHUB_LOG`, `DISCORD_WEBHOOK_BUILDER_LOG` (optional) | notify steps | per-channel Discord mirrors; unset means that sink is not mirrored ([§Discord mirror](#discord-mirror-notify_discordsh)) |
 | var | `APKS_REPO`, `WEBSITE_REPO` | build, cleanup | alternate cache/site repos for forks |
 | var | `ARCHIVE_REPO` | build | the permanent mirror repo (`nullcpy/archive`); **unset disables the whole archive feature** — no mirror, no manifest push, no page rebuild, notes stay rvb-linked ([decisions/0015](decisions/0015-builds-are-mirrored-to-a-permanent-archive-repo.md)) |

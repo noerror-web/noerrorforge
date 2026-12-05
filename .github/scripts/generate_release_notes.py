@@ -185,7 +185,18 @@ def main():
     tail.append(" | ".join(footer))
     tail.append("")
 
+    # Where a download link points. Default: the release asset this build
+    # published. Under PUBLISH_APKS_TO=telegram the file lives in the private
+    # channel instead, so the link is the invite (TG_CHANNEL_URL, passed in as
+    # RVB_ASSET_LINK_BASE) with the filename as a fragment so each arch keeps its
+    # own URL. With no invite configured the release path stays, exactly as
+    # upstream renders it when no release exists.
+    link_mode = os.environ.get("RVB_ASSET_LINK_MODE") or ""
+    link_base = os.environ.get("RVB_ASSET_LINK_BASE") or ""
+
     def asset_url(link_repo, fname):
+        if link_mode == "telegram" and link_base:
+            return f"{link_base}#{fname}"
         if link_repo and next_ver_code:
             return f"{github_server}/{link_repo}/releases/download/{next_ver_code}/{fname}"
         return f"./build/{fname}"
