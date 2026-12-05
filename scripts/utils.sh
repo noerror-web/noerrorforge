@@ -4504,7 +4504,9 @@ get_github_resp() {
 		if [ -n "${args[github_release_regex]:-}" ]; then
 			jq_filter="[.[] | select((.name // \"\") | test(\"${args[github_release_regex]}\"; \"i\"))]"
 		else
-			local variant_l="${table,,} ${args[variant]:-} ${args[brand]:-}"
+			# `table` is build_rv's local, visible here only through dynamic scoping; the
+			# version watcher has no table, and an unguarded read is fatal under `set -u`.
+			local variant_l="${table:-} ${args[variant]:-} ${args[brand]:-}"
 			if [[ "$variant_l" == *"beta"* ]]; then
 				jq_filter='[.[] | select((.name // "") | test("(^|[^a-zA-Z])Beta([^a-zA-Z]|$)"; "i"))]'
 			elif [[ "$variant_l" == *"nightly"* ]]; then

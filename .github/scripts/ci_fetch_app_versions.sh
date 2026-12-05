@@ -64,6 +64,17 @@ while IFS='|' read -r group app; do
     if [ -z "$group" ] || [ -z "$app" ]; then continue; fi
     echo "::group::Fetching version for $group ($app)..."
 
+    # The store readers filter a release list by the channel fields build_rv hands them
+    # through `args` (the TOML keys, dashed, as underscores); a GitHub release list
+    # carries Beta and Nightly tags side by side, so without them the watcher answers
+    # with another channel's version, and an unset entry is a fatal unbound variable
+    # under `set -u`. `table` stays unset here: it only adds the table name to that
+    # filter inside build_rv, where it is a visible local of its own.
+    eval "$(jq -r -s --arg app "$app" '
+        add | .[$app] // {} | to_entries
+        | map("args[" + (.key | gsub("-"; "_")) + "]=" + (.value | tostring | @sh))
+        | "declare -A args=(); " + join("; ")' "${CONFIG_INPUTS[@]}")"
+
     dlurls=()
     sources=()
     for src in "${DL_SRCS[@]}"; do
