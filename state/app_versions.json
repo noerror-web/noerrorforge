@@ -568,5 +568,113 @@
       "Viber-DeVanced"
     ],
     "version": "29.6.0.0"
+  },
+  "BraveBrowser-dh6k-Beta": {
+    "keys": [
+      "BraveBrowser-dh6k-Beta"
+    ],
+    "version": "1.102.61"
+  },
+  "BraveBrowser-dh6k-Nightly": {
+    "keys": [
+      "BraveBrowser-dh6k-Nightly"
+    ],
+    "version": "1.103.5"
+  },
+  "BraveBrowser-heval99": {
+    "keys": [
+      "BraveBrowser-heval99"
+    ],
+    "version": "1.100.62"
+  },
+  "BraveBrowser-kveld9": {
+    "keys": [
+      "BraveBrowser-kveld9"
+    ],
+    "version": "1.100.62"
+  },
+  "Cricbuzz-Paresh": {
+    "keys": [
+      "Cricbuzz-Paresh"
+    ],
+    "version": "16.12.00"
+  },
+  "Eyecon-Paresh": {
+    "keys": [
+      "Eyecon-Paresh"
+    ],
+    "version": "4.2026.11.30.1453"
+  },
+  "Fing-Paresh": {
+    "keys": [
+      "Fing-Paresh"
+    ],
+    "version": "12.13.6"
+  },
+  "GooglePhotos-AkashSriram": {
+    "keys": [
+      "GooglePhotos-AkashSriram"
+    ],
+    "version": "8.3.0.1035852144"
+  },
+  "GooglePhotos-AkashSriram-Unclone": {
+    "keys": [
+      "GooglePhotos-AkashSriram-Unclone"
+    ],
+    "version": "8.3.0.1035852144"
+  },
+  "GooglePhotos-DeVanced": {
+    "keys": [
+      "GooglePhotos-DeVanced"
+    ],
+    "version": "8.3.0.1035852144"
+  },
+  "GooglePhotos-rushiranpise": {
+    "keys": [
+      "GooglePhotos-rushiranpise"
+    ],
+    "version": "8.3.0.1035852144"
+  },
+  "LuminaWallpapers-Paresh": {
+    "keys": [
+      "LuminaWallpapers-Paresh"
+    ],
+    "version": "1.0.2.6"
+  },
+  "TickTick-Paresh": {
+    "keys": [
+      "TickTick-Paresh"
+    ],
+    "version": "8.3.1.1"
+  },
+  "TikTok-hushfeed": {
+    "keys": [
+      "TikTok-hushfeed"
+    ],
+    "version": "48.1.3"
+  },
+  "TikTok-hxreborn": {
+    "keys": [
+      "TikTok-hxreborn"
+    ],
+    "version": "48.1.3"
+  },
+  "TikTok-icysymmetra": {
+    "keys": [
+      "TikTok-icysymmetra"
+    ],
+    "version": "48.1.3"
+  },
+  "TikTok-kveld9": {
+    "keys": [
+      "TikTok-kveld9"
+    ],
+    "version": "48.1.3"
+  },
+  "TikTokLite-kurageno8156": {
+    "keys": [
+      "TikTokLite-kurageno8156"
+    ],
+    "version": "43.5.3"
   }
 }
