@@ -230,5 +230,44 @@
         "module"
       ]
     }
+  },
+  "beta": {
+    "instagram-brosssh-v439.0.0.37.89-arm64-v8a": {
+      "hash": "7e1225ce8ab10748acce53d02fc3171f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-v439.0.0.37.89-arm-v7a": {
+      "hash": "71412c032a51aa33a55a501292511c88",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a": {
+      "hash": "10657d79bdc1bb7b56bf3a5fbd8e3697",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-clone-v439.0.0.37.89-arm-v7a": {
+      "hash": "5d066fbf2e4b6a12b6a9f38390b9194b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-piko-v456.0.0.53.78-arm64-v8a": {
+      "hash": "5fe561590a10bbef74843efe3b57dfe4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "instagram-piko-clone-v456.0.0.53.78-arm64-v8a": {
+      "hash": "b2df98329a0d1644ba8e9bb3ee55b1c4",
+      "kinds": [
+        "apk"
+      ]
+    }
   }
 }

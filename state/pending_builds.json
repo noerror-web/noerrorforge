@@ -358,44 +358,5 @@
       "cfg": "e13661a23e6ac443d73db9fea9ce9e698bdeed8e"
     }
   },
-  "beta": {
-    "Instagram-brosssh": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "5738ed64f9f0f4c69574269e38c175671c8dd953"
-    },
-    "Instagram-brosssh-Clone": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "4174c12cc943029bc8720c6a42a49ab01c750f46"
-    },
-    "Instagram-Piko": {
-      "reason": "new",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "de4794c58fa674e95360a2689f4e870a42076f52"
-    },
-    "Instagram-Piko-Clone": {
-      "reason": "new",
-      "arches": [
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "8ed281c860d9209d96d83c821e8b3472202ea2ff"
-    }
-  }
+  "beta": {}
 }

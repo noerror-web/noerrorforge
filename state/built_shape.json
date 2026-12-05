@@ -600,6 +600,64 @@
         "build-mode": "both",
         "version": "exp"
       }
+    },
+    "Instagram-brosssh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "brosssh/morphe-patches",
+        "brand": "brosssh",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-brosssh-Clone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "brosssh/morphe-patches",
+        "brand": "brosssh",
+        "variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'Clone'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-Piko": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "arch": "arm64-v8a",
+        "build-mode": "both"
+      }
+    },
+    "Instagram-Piko-Clone": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "sub-variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'Clone'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
     }
   }
 }
