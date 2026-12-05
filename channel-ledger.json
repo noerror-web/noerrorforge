@@ -2,6 +2,9 @@
 "release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
 "size": 126965632
 },
+"release/amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
+"size": 147724000
+},
 "release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
 "size": 119291734
 },
@@ -94,6 +97,9 @@
 },
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
+},
+"release/instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a.apk": {
+"size": 146426502
 },
 "release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
 "size": 142740102
@@ -197,6 +203,9 @@
 "release/reddit-morphe-v2026.40.0-arm64-v8a.apk": {
 "size": 92470754
 },
+"release/strava-devanced-v477.14-arm64-v8a.apk": {
+"size": 144976861
+},
 "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
 "size": 50908006
 },
@@ -269,8 +278,14 @@
 "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
 "size": 57774116
 },
+"release/youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
+"size": 153310758
+},
 "release/youtube-morphe-v21.35.448-arm-v7a.apk": {
 "size": 123045324
+},
+"release/youtube-morphe-v21.35.448-arm64-v8a.apk": {
+"size": 144754046
 },
 "release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
 "size": 83357220
