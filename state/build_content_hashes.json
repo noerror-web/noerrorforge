@@ -229,6 +229,317 @@
         "apk",
         "module"
       ]
+    },
+    "disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all": {
+      "hash": "05e2876fa82cb9b57184b099b352ca9c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-arm-v7a": {
+      "hash": "52431c467428cf893abe828160927c01",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-arm-v7a": {
+      "hash": "b007a8949e6762d63c612e869bd3e96e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "peacock-ajstrick81-android-tv-v7.10.102-all": {
+      "hash": "b68de984e9133814099a291ca07c0e98",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "hbo-max-ajstrick81-android-tv-v7.9.0.61-all": {
+      "hash": "c58c65086afcead6b56a6e1cbbdd3ce6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tubi-ajstrick81-android-tv-v10.40.5000-all": {
+      "hash": "c2e75862d1fa96aa002b755973ecded9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vix-ajstrick81-android-tv-v4.52.0_tv-all": {
+      "hash": "51559b9ecef85355f9107222e0064c74",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plutotv-ajstrick81-android-tv-v5.66.0-leanback-all": {
+      "hash": "e0a002db1c5b65de607bcd45501754f4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a": {
+      "hash": "33a2a84e7db251770c3088dee027011b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "battery-guru-hooman-v2.5.0.6-arm64-v8a": {
+      "hash": "4eab0b59692f75648fe1022aaab72688",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "battery-guru-hooman-v2.5.0.6-arm-v7a": {
+      "hash": "4725ca41478f3df30ae2753c5f0617d1",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "money-manager-hooman-v4.11.1GF-arm64-v8a": {
+      "hash": "840bae58fabf3a0cadbff95d98a6f3a3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "at4k-launcher-hooman-android-tv-v0.99-all": {
+      "hash": "adeb71f33b60b2817f969c77366bbd07",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "money-manager-hooman-v4.11.1GF-arm-v7a": {
+      "hash": "57c521c49a865a8b042ae2196a441861",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "adobe-acrobat-hooman-v26.7.1.47181-arm64-v8a": {
+      "hash": "4e655c1d7153cb013bacccd3bf513a36",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshot-hooman-v2.214.1539-arm64-v8a": {
+      "hash": "e66baa9770275b2ab61c4eb99a041d96",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshot-hooman-v2.214.1539-arm-v7a": {
+      "hash": "e66baa9770275b2ab61c4eb99a041d96",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "todoist-hooman-v12190-arm64-v8a": {
+      "hash": "a91963fcce221b5629476f571b1544cb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tumblr-hooman-v45.8.0.110-arm64-v8a": {
+      "hash": "0320f617a837e8a31b2c77dbb7cd4c2b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tumblr-hooman-v45.8.0.110-arm-v7a": {
+      "hash": "ed50d9331a068d43fb34937db50b7783",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "todoist-hooman-v12190-arm-v7a": {
+      "hash": "505c6bdc4f10583725b9c65cc03be877",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-aunali321-v457.0.0.55.73-arm64-v8a": {
+      "hash": "a8ee1a58b2a64962c922acafbe17d034",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-v439.0.0.37.89-arm64-v8a": {
+      "hash": "b446893546d3f48074fc4d4a5f0eef99",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-aunali321-v457.0.0.55.73-arm-v7a": {
+      "hash": "457a90a2c7a6fd2e130af1118df5a29c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-v439.0.0.37.89-arm-v7a": {
+      "hash": "28bd6fa72bc2e3824159dc514b654d48",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a": {
+      "hash": "a4557bbee109703ab88ccea4b005bbc8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-brosssh-clone-v439.0.0.37.89-arm-v7a": {
+      "hash": "de1b81920e4c056602f7fb766d05333b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-piko-v452.1.0.53.64-arm64-v8a": {
+      "hash": "3a4cfd057338c65bee2171f01666d96e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "instagram-piko-clone-v452.1.0.53.64-arm64-v8a": {
+      "hash": "56d1c16f932f3f444a4c55ee9bab9b9a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v457.0.0.55.73-arm64-v8a": {
+      "hash": "8030ad766f2739c7ac1fefe927da19d3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-v457.0.0.55.73-arm-v7a": {
+      "hash": "caa2996a590e1b17b022e6d2bd72551c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a": {
+      "hash": "7c9943e6c37bd064f578beb0a8f1c009",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-hushgram-clone-v457.0.0.55.73-arm-v7a": {
+      "hash": "fd9b42d2f70539c7e1cf1f9f052f8746",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-google-play-v13.4.4-arm-v7a": {
+      "hash": "18b9f92011df74778b08bafaa7ce167d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-google-play-v13.4.4-arm64-v8a": {
+      "hash": "8dfc604522b0b96d1e4980472270eb6a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-paresh-foss-v12.9.2-arm64-v8a": {
+      "hash": "4f5cb5ea2a17bbcdae6b07c6f84f4aba",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-foss-v13.4.2-arm64-v8a": {
+      "hash": "737e76f88643179182bac1dc7859b6c9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-foss-v13.4.2-arm-v7a": {
+      "hash": "a45eadd9e917655890b890c256a91645",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-paresh-foss-v12.9.2-arm-v7a": {
+      "hash": "6eb0091b0f1d42a8862325028d165991",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plus-messenger-paresh-v12.9.2.0-arm64-v8a": {
+      "hash": "e683871d73c79ca3f1ae9e49c7e9f18c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plus-messenger-paresh-v12.9.2.0-arm-v7a": {
+      "hash": "a9bad547bd780a5ad00a6e98506bbd21",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm64-v8a": {
+      "hash": "a20f572a5a2bfb6b4ab0164ab489386e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-arm-v7a": {
+      "hash": "4465c2621769a41fc179bdd8376d4feb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-foss-v13.3.1-arm64-v8a": {
+      "hash": "47100dc94b448adbfddadaefe63d3ca5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-google-play-v13.3.1-arm64-v8a": {
+      "hash": "9c0df52e138588f96e50f8299b98e169",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-foss-v13.3.1-arm-v7a": {
+      "hash": "f31ee83568a91c15174b8b03ff411270",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-google-play-v13.3.1-arm-v7a": {
+      "hash": "6f70d528a93431d9f75482550a9dd9f2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-lavinhoque33-v9.40.51-arm64-v8a": {
+      "hash": "3312b657913e56823f660f69fb1d4385",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
+      "hash": "1f4ed7488972a46b095ac3414bf10e9b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-lavinhoque33-v21.39.525-arm64-v8a": {
+      "hash": "fb0a6336cececaf4e5f9fa5c4e4a0e54",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-lavinhoque33-v21.39.525-arm-v7a": {
+      "hash": "31426e3cd843683d7438ca179845eaf6",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   },
   "beta": {

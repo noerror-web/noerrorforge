@@ -534,6 +534,551 @@
         "build-mode": "both",
         "version": "exp"
       }
+    },
+    "DisneyPlus-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "Disney+",
+        "pkg-name": "com.disney.disneyplus",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "PrimeVideo-ajstrick81-AndroidTV": {
+      "arches": [
+        "arm-v7a"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "Prime Video",
+        "pkg-name": "com.amazon.amazonvideo.livingroom",
+        "arch": "arm-v7a",
+        "build-mode": "apk"
+      }
+    },
+    "PrimeVideo-ajstrick81-AndroidTV-Clone": {
+      "arches": [
+        "arm-v7a"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "sub-variant": "Clone",
+        "app-name": "Prime Video",
+        "pkg-name": "com.amazon.amazonvideo.livingroom",
+        "included-patches": "'Clone Prime Video'",
+        "arch": "arm-v7a",
+        "build-mode": "apk"
+      }
+    },
+    "HBOMax-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "HBO Max",
+        "pkg-name": "com.wbd.hbomax",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Peacock-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "Peacock",
+        "pkg-name": "com.peacocktv.peacockandroid",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Tubi-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "Tubi",
+        "pkg-name": "com.tubitv",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "ViX-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "ViX",
+        "pkg-name": "com.univision.prendetv",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "PlutoTV-ajstrick81-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "PlutoTV",
+        "pkg-name": "tv.pluto.android",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Netflix-ajstrick81-AndroidTV": {
+      "arches": [
+        "arm-v7a"
+      ],
+      "cfg": {
+        "patches-source": "ajstrick81/morphe-androidtv-patches",
+        "brand": "ajstrick81",
+        "variant": "Android TV",
+        "app-name": "Netflix",
+        "pkg-name": "com.netflix.ninja",
+        "arch": "arm-v7a",
+        "build-mode": "apk"
+      }
+    },
+    "BatteryGuru-hooman": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Battery Guru",
+        "pkg-name": "com.paget96.batteryguru",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "MoneyManager-hooman": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Money Manager",
+        "pkg-name": "com.realbyteapps.moneymanagerfree",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AT4KLauncher-hooman-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "variant": "Android TV",
+        "app-name": "AT4K Launcher",
+        "pkg-name": "com.overdevs.at4k",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "AdobeAcrobat-hooman": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Adobe Acrobat",
+        "pkg-name": "com.adobe.reader",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "InShot-hooman": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "InShot",
+        "pkg-name": "com.camerasideas.instashot",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Todoist-hooman": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Todoist",
+        "pkg-name": "com.todoist",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Tumblr-hooman": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Tumblr",
+        "pkg-name": "com.tumblr",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-Aunali321": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Aunali321/ReVancedExperiments",
+        "cli-source": "ReVanced/revanced-cli",
+        "brand": "Aunali321",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-brosssh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "brosssh/morphe-patches",
+        "brand": "brosssh",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-brosssh-Clone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "brosssh/morphe-patches",
+        "brand": "brosssh",
+        "variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'Clone'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-InstaFel": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "instafel/pc-rel",
+        "cli-source": "instafel/p-rel",
+        "brand": "Instafel",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel'",
+        "arch": "both",
+        "build-mode": "apk",
+        "dpi": "480dpi nodpi anydpi auto"
+      }
+    },
+    "Instagram-InstaFel-Clone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "instafel/pc-rel",
+        "cli-source": "instafel/p-rel",
+        "brand": "Instafel",
+        "variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel' 'clone'",
+        "arch": "both",
+        "build-mode": "apk",
+        "dpi": "480dpi nodpi anydpi auto"
+      }
+    },
+    "Instagram-Piko": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "arch": "arm64-v8a",
+        "build-mode": "both"
+      }
+    },
+    "Instagram-Piko-Clone": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "sub-variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "included-patches": "'Clone'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-HushGram": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushGram",
+        "brand": "HushGram",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "excluded-patches": "'Install next to Instagram'",
+        "inclusive-patches": "true",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Instagram-HushGram-Clone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushGram",
+        "brand": "HushGram",
+        "sub-variant": "Clone",
+        "app-name": "Instagram",
+        "pkg-name": "com.instagram.android",
+        "inclusive-patches": "true",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-Aunali321-GooglePlay": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Aunali321/ReVancedExperiments",
+        "cli-source": "ReVanced/revanced-cli",
+        "brand": "Aunali321",
+        "variant": "Google Play",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-Aunali321-FOSS": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Aunali321/ReVancedExperiments",
+        "cli-source": "ReVanced/revanced-cli",
+        "brand": "Aunali321",
+        "variant": "FOSS",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger.web",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-Paresh-FOSS": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "variant": "FOSS",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger.web",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "PlusMessenger-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "Plus Messenger",
+        "pkg-name": "org.telegram.plus",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-rushiranpise-GooglePlay": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "variant": "Google Play",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-newuser7171-GooglePlay": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "newuser7171/telegram-morphe-patches-",
+        "brand": "newuser7171",
+        "variant": "Google Play",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-newuser7171-FOSS": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "newuser7171/telegram-morphe-patches-",
+        "brand": "newuser7171",
+        "variant": "FOSS",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger.web",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "PlusMessenger-newuser7171": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "newuser7171/telegram-morphe-patches-",
+        "brand": "newuser7171",
+        "app-name": "Plus Messenger",
+        "pkg-name": "org.telegram.plus",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-HushTelegram-FOSS": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushTelegram",
+        "brand": "HushTelegram",
+        "variant": "FOSS",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger.web",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Telegram-HushTelegram-GooglePlay": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushTelegram",
+        "brand": "HushTelegram",
+        "variant": "Google Play",
+        "app-name": "Telegram",
+        "pkg-name": "org.telegram.messenger",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "YouTubeMusic-lavinhoque33": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "lavinhoque33/revanced-patches",
+        "brand": "lavinhoque33",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTube-lavinhoque33": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "lavinhoque33/revanced-patches",
+        "brand": "lavinhoque33",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "arch": "both",
+        "build-mode": "both"
+      }
     }
   },
   "beta": {
