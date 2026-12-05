@@ -1,4 +1,7 @@
 {
+"release/adobe-acrobat-hooman-v26.7.1.47181-arm64-v8a.apk": {
+"size": 154401448
+},
 "release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
 "size": 126965632
 },
@@ -103,6 +106,12 @@
 },
 "release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
 "size": 142740102
+},
+"release/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
+"size": 170220172
+},
+"release/instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
+"size": 169675404
 },
 "release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
 "size": 101591672
@@ -278,8 +287,14 @@
 "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
 "size": 57774116
 },
+"release/youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
+"size": 167817931
+},
 "release/youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
 "size": 153310758
+},
+"release/youtube-morphe-experimental-v21.47.483-arm64-v8a.apk": {
+"size": 154243938
 },
 "release/youtube-morphe-v21.35.448-arm-v7a.apk": {
 "size": 123045324
