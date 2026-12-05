@@ -1079,6 +1079,301 @@
         "arch": "both",
         "build-mode": "both"
       }
+    },
+    "Automate-BholeyKaBhakt": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "Automate",
+        "pkg-name": "com.llamalab.automate",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "Speedtest-BholeyKaBhakt": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "Speedtest",
+        "pkg-name": "org.zwanoo.android.speedtest",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Autosync-BholeyKaBhakt": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "Autosync",
+        "pkg-name": "com.ttxapps.autosync",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Inshorts-BholeyKaBhakt": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "Inshorts",
+        "pkg-name": "com.nis.app",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "VPNify-BholeyKaBhakt": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "VPNify",
+        "pkg-name": "com.vpn.free.hotspot.secure.vpnify",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Backdrops-BholeyKaBhakt": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+        "brand": "BholeyKaBhakt",
+        "app-name": "Backdrops",
+        "pkg-name": "com.backdrops.wallpapers",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "GoogleRecorder-DeVanced": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Google Recorder",
+        "pkg-name": "com.google.android.apps.recorder",
+        "arch": "arm64-v8a",
+        "build-mode": "both"
+      }
+    },
+    "MicrosoftLens-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Microsoft Lens",
+        "pkg-name": "com.microsoft.office.officelens",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Photomath-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Photomath",
+        "pkg-name": "com.microblink.photomath",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Viber-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Viber",
+        "pkg-name": "com.viber.voip",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Strava-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Strava",
+        "pkg-name": "com.strava",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Facebook-Froggo": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SapitoSucio/FroggoMorphePatches",
+        "brand": "Froggo",
+        "app-name": "Facebook",
+        "pkg-name": "com.facebook.katana",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Facebook-andrewliang25": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "andrewliang25/morphe-patches",
+        "brand": "andrewliang25",
+        "app-name": "Facebook",
+        "pkg-name": "com.facebook.katana",
+        "included-patches": "'[General] AMOLED black theme' '[Reels] Download any reel'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Facebook-HushFacebook": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushFacebook",
+        "brand": "HushFacebook",
+        "app-name": "Facebook",
+        "pkg-name": "com.facebook.katana",
+        "included-patches": "'AMOLED black theme'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Facebook-HushFacebook-MaterialYou": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/HushFacebook",
+        "brand": "HushFacebook",
+        "variant": "Material You",
+        "app-name": "Facebook",
+        "pkg-name": "com.facebook.katana",
+        "included-patches": "'Material You theme'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Facebook-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Facebook",
+        "pkg-name": "com.facebook.katana",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Showly-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Showly",
+        "pkg-name": "com.michaldrabik.showly2",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AtvTools-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "atvTools",
+        "pkg-name": "dev.vodik7.atvtools",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "PocketWhip-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Pocket Whip",
+        "pkg-name": "com.greenstone.pocketwhip",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Terabox-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "TeraBox",
+        "pkg-name": "com.dubox.drive",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "ProtonPass-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Proton Pass",
+        "pkg-name": "proton.android.pass",
+        "arch": "both",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {

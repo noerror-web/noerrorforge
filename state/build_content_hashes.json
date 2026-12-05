@@ -540,6 +540,225 @@
         "apk",
         "module"
       ]
+    },
+    "automate-bholeykabhakt-v1.54.0-play-arm-v7a": {
+      "hash": "3ecf5cec54c1c8d7741b271aa2e99700",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "automate-bholeykabhakt-v1.54.0-play-arm64-v8a": {
+      "hash": "7039e8e533c6a0e738c109cd0741f898",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "speedtest-bholeykabhakt-v7.1.4-arm64-v8a": {
+      "hash": "6397d2307894797bc8708256cf49419d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "speedtest-bholeykabhakt-v7.1.4-arm-v7a": {
+      "hash": "6c6e7251244fd9790670f3ad0f2fbb56",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "autosync-bholeykabhakt-v7.8.3-arm64-v8a": {
+      "hash": "cf069c0972e5ae89756a5396ece1b70b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshorts-bholeykabhakt-v6.13.04-arm64-v8a": {
+      "hash": "e47f1293fa5b843dacfb6af36d33b254",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshorts-bholeykabhakt-v6.13.04-arm-v7a": {
+      "hash": "b918684b77a7996ab57de0365e8a1b95",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vpnify-bholeykabhakt-v2.2.9-arm64-v8a": {
+      "hash": "3592afb746080533720405e17d590ac5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "backdrops-bholeykabhakt-v6.6-arm64-v8a": {
+      "hash": "2aa8ffcfd7dabca696b09003b8689117",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "backdrops-bholeykabhakt-v6.6-arm-v7a": {
+      "hash": "b8876da7abee24ca1383d963d4256296",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "vpnify-bholeykabhakt-v2.2.9-arm-v7a": {
+      "hash": "9d28b1c56a5afbcb143a1bf58aafbd56",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a": {
+      "hash": "4ca2388bb616493c915ed094afdc8c8c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a": {
+      "hash": "805b22e1ce0e2b59eb25d5539e155ecf",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm-v7a": {
+      "hash": "b4652368f0e2341d9c2aea99229714d9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "photomath-devanced-v8.48.0-arm64-v8a": {
+      "hash": "052bf58d20a429b29fe8475824e06859",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm64-v8a": {
+      "hash": "121aa82e924e13d4dfb790c06b7b1691",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-arm-v7a": {
+      "hash": "af496bd6e965e1597c39350027878fbd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm64-v8a": {
+      "hash": "a3e3f3a5c8bfa4f24c6d3e59541adc01",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-froggo-v573.0.0.37.74-arm64-v8a": {
+      "hash": "26081a074500705f0595f1001329cfb3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-arm-v7a": {
+      "hash": "18f7b666accdf32346294b2fd617af84",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-andrewliang25-v577.0.0.50.72-arm64-v8a": {
+      "hash": "dcf49f6007ec44a6dc62bcd222e082e3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v588.0.0.42.55-arm-v7a": {
+      "hash": "d8bede8cc0957c97962574935c9aaadb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a": {
+      "hash": "60f5d54514cad71c87f36f9746f04617",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-material-you-v588.0.0.42.55-arm64-v8a": {
+      "hash": "f993d20822d209ecdaf267b877585985",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.72.0-arm64-v8a": {
+      "hash": "3ecc44bc433385084f8cab875449a753",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-devanced-v580.0.0.51.74-arm64-v8a": {
+      "hash": "204453153b99ca11bf6cbd39e912d5b4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-hushfacebook-material-you-v588.0.0.42.55-arm-v7a": {
+      "hash": "bc6448e71b0e7da9e469090121fc1cba",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.72.0-arm-v7a": {
+      "hash": "f86d525d8f03310a22443e1e37e5b94b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-whip-hxreborn-v2.3-arm64-v8a": {
+      "hash": "131e37d8312c6f5b4bbee2f1233c579f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-whip-hxreborn-v2.3-arm-v7a": {
+      "hash": "6bfe598ddb91d893e565303c6ff57707",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "atvtools-hxreborn-v1.3.2-arm64-v8a": {
+      "hash": "72335d2dcd355b6c8939c4a0b922f1b5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "atvtools-hxreborn-v1.3.2-arm-v7a": {
+      "hash": "1e23de5be37a6576176e004520693ec2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "terabox-hxreborn-v4.30.0-arm64-v8a": {
+      "hash": "e5195e8e62d4339f9f2d2e33d133d39e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "terabox-hxreborn-v4.30.0-arm-v7a": {
+      "hash": "1584b8c586297a8f032638279e43208f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-pass-hxreborn-v1.43.0-arm64-v8a": {
+      "hash": "59d76378bf77024c7fd74311f5554934",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-pass-hxreborn-v1.43.0-arm-v7a": {
+      "hash": "ce6d0eae658b689da3258d401abf8f7e",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
