@@ -419,14 +419,22 @@ migrated, and files already in the channel stay there.
 
 Switching `PUBLISH_APKS_TO` only changes what *new* builds do; the assets already
 on the release page stay there. `backfill-channel.yml` is a manual dispatch that
-walks them one at a time with `tg_backfill_releases.py` — only assets at or above
+walks them with `tg_backfill_releases.py` — only assets at or above
 `min_mb` (default **50**, the cloud Bot API ceiling, which is why this runs on a
 runner with MTProto access rather than through `api.telegram.org`), smallest
 first, skipping any filename the channel ledger already holds under
 `release/<filename>`. That skip *is* the resume pointer: a dispatch that exhausts
 `max_minutes` or the job timeout is continued by the next one, with no local
-state to keep. Gate: `.github/traces/test_tg_backfill.sh` (offline `--plan`
-selection).
+state to keep.
+
+A 50 MB asset is ~400 MTProto round trips at the 128 KB chunk Telethon picks on
+its own, so the dispatch controls both levers: `part_kb` (default **512**,
+Telegram's maximum — the size travels on `upload_file(part_size_kb=…)` because
+`send_file` swallows it in `**kwargs`, and the returned handle is what gets sent)
+and `workers` (default **3**, that many files uploaded at once, retries and flood
+waits per file). Gate: `.github/traces/test_tg_backfill.sh` (offline `--plan`
+selection, plus the upload path against a stubbed telethon: 512 KB chunks, the
+handle reaching `send_file`, and `--workers` really overlapping).
 
 ## Cleanup (`cleanup.yml`)
 

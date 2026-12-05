@@ -22,6 +22,14 @@ on:
         description: "Stop starting uploads after N minutes (0 = no limit)"
         required: false
         default: "300"
+      part_kb:
+        description: "MTProto chunk size in KB (max 512)"
+        required: false
+        default: "512"
+      workers:
+        description: "Uploads in flight at once"
+        required: false
+        default: "3"
 
 permissions:
   contents: write  # the channel ledger lives on its own branch
@@ -41,7 +49,7 @@ jobs:
       - name: Install Telethon
         run: python3 -m pip install --disable-pip-version-check --quiet "telethon>=1.36,<2" cryptg
 
-      - name: Post the missing assets, one at a time
+      - name: Post the missing assets, three at a time
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
@@ -54,7 +62,9 @@ jobs:
           python3 .github/scripts/tg_backfill_releases.py \
             --min-mb "${{ inputs.min_mb }}" \
             --max-files "${{ inputs.max_files }}" \
-            --max-minutes "${{ inputs.max_minutes }}"
+            --max-minutes "${{ inputs.max_minutes }}" \
+            --part-kb "${{ inputs.part_kb }}" \
+            --workers "${{ inputs.workers }}"
 
       - name: Report the remaining backlog
         if: always()

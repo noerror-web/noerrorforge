@@ -3,7 +3,7 @@
 
 The cloud Bot API refuses anything over 50 MB, and most of this catalogue is
 bigger, so this walks the releases from a runner with open Telegram access and
-uploads over MTProto one asset at a time.
+uploads over MTProto, `--workers` assets at a time, in 512 KB chunks.
 
 Two modes:
 
@@ -22,6 +22,7 @@ import argparse
 import asyncio
 import html
 import json
+import mimetypes
 import os
 import sys
 import time
@@ -43,6 +44,11 @@ def parse_args(argv):
     ap.add_argument("--max-files", type=int, default=0, help="stop after N uploads (0 = all)")
     ap.add_argument("--max-minutes", type=float, default=0.0,
                     help="stop starting new uploads after N minutes (0 = no limit)")
+    ap.add_argument("--part-kb", type=float, default=512.0,
+                    help="MTProto chunk size in KB, at most 512 (default 512; Telethon's own "
+                         "pick under 100 MB is 128, which is 4x more round trips)")
+    ap.add_argument("--workers", type=int, default=3,
+                    help="assets in flight at once (default 3)")
     return ap.parse_args(argv)
 
 
@@ -129,7 +135,7 @@ async def async_imports():
     return TelegramClient, FloodWaitError, RPCError, MemorySession, DocumentAttributeFilename
 
 
-async def run_live(picked, token, stop_at):
+async def run_live(picked, token, stop_at, part_kb=512.0, workers=3):
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     bot_token = os.environ.get("TG_TOKEN", "").strip()
@@ -148,65 +154,91 @@ async def run_live(picked, token, stop_at):
                             app_version="1", connection_retries=3, retry_delay=3, timeout=120)
     await client.start(bot_token=bot_token)
     ledger = ledger_mod.Ledger.load()
-    posted = skipped = failed = 0
+    counts = {"posted": 0, "skipped": 0, "failed": 0}
+    cursor = 0
+    stopped = False
+
+    async def post(asset):
+        """Upload and send one asset. True when it landed in the channel."""
+        dest = Path("/tmp") / asset["name"]
+        started = time.time()
+        try:
+            size = download(asset, dest, token)
+            # send_file cannot carry the chunk size (it lands in its **kwargs and
+            # is never forwarded), so the file is uploaded here and the handle it
+            # returns is what gets sent.
+            handle = await client.upload_file(str(dest), part_size_kb=part_kb)
+            attempt = 0
+            while True:
+                attempt += 1
+                try:
+                    await client.send_file(entity, handle, caption=caption(asset),
+                                           parse_mode="html", force_document=True,
+                                           attributes=[FilenameAttr(asset["name"])],
+                                           mime_type=mimetypes.guess_type(asset["name"])[0],
+                                           supports_streaming=False)
+                    print(f"posted: {asset['name']} ({size / 1e6:.1f} MB, "
+                          f"{time.time() - started:.0f}s)")
+                    return True
+                except FloodWaitError as exc:
+                    if attempt > 4:
+                        raise
+                    print(f"flood wait {exc.seconds}s before retrying {asset['name']}",
+                          file=sys.stderr)
+                    await asyncio.sleep(exc.seconds + 5)
+                except RPCError as exc:
+                    if attempt > 2:
+                        raise
+                    print(f"retry {attempt} for {asset['name']}: {exc}", file=sys.stderr)
+                    await asyncio.sleep(5 * attempt)
+        except Exception as exc:
+            print(f"::error::could not post {asset['name']}: {type(exc).__name__} {exc}",
+                  file=sys.stderr)
+            return False
+        finally:
+            if dest.exists():
+                dest.unlink()
+
+    async def worker():
+        nonlocal cursor, stopped
+        while not stopped and cursor < len(picked):
+            asset = picked[cursor]
+            cursor += 1
+            key = f"release/{asset['name']}"
+            if ledger.has(key):
+                counts["skipped"] += 1
+                print(f"already posted: {asset['name']}")
+                continue
+            if stop_at and time.time() > stop_at:
+                stopped = True
+                print("stopping on the time budget with files left; the next run resumes")
+                return
+            if await post(asset):
+                counts["posted"] += 1
+                # Workers only interleave at awaits, so the ledger is never written
+                # from two of them at once.
+                ledger.add(key, {"size": asset["size"]})
+                if counts["posted"] % 5 == 0 and not ledger.flush():
+                    print("warning: could not write the channel ledger", file=sys.stderr)
+            else:
+                counts["failed"] += 1
+
     try:
         entity = await client.get_entity(int(channel) if channel.lstrip("-").isdigit() else channel)
         # A bot cannot read channel history (BotMethodInvalidError), so what is
         # already posted comes from the ledger, not from the channel.
         print(f"{len(ledger.entries)} filename(s) in the channel ledger")
-
-        for asset in picked:
-            if ledger.has(f"release/{asset['name']}"):
-                skipped += 1
-                print(f"already posted: {asset['name']}")
-                continue
-            if stop_at and time.time() > stop_at:
-                print("stopping on the time budget with files left; the next run resumes")
-                break
-            dest = Path("/tmp") / asset["name"]
-            started = time.time()
-            try:
-                size = download(asset, dest, token)
-                attempt = 0
-                while True:
-                    attempt += 1
-                    try:
-                        await client.send_file(entity, str(dest), caption=caption(asset),
-                                               parse_mode="html", force_document=True,
-                                               attributes=[FilenameAttr(asset["name"])],
-                                               supports_streaming=False)
-                        posted += 1
-                        ledger.add(f"release/{asset['name']}", {"size": asset["size"]})
-                        if posted % 5 == 0 and not ledger.flush():
-                            print("warning: could not write the channel ledger", file=sys.stderr)
-                        print(f"posted: {asset['name']} ({size / 1e6:.1f} MB, "
-                              f"{time.time() - started:.0f}s)")
-                        break
-                    except FloodWaitError as exc:
-                        if attempt > 4:
-                            raise
-                        print(f"flood wait {exc.seconds}s before retrying {asset['name']}",
-                              file=sys.stderr)
-                        await asyncio.sleep(exc.seconds + 5)
-                    except RPCError as exc:
-                        if attempt > 2:
-                            raise
-                        print(f"retry {attempt} for {asset['name']}: {exc}", file=sys.stderr)
-                        await asyncio.sleep(5 * attempt)
-            except Exception as exc:
-                failed += 1
-                print(f"::error::could not post {asset['name']}: {type(exc).__name__} {exc}",
-                      file=sys.stderr)
-            finally:
-                if dest.exists():
-                    dest.unlink()
-        print(f"done: posted={posted} skipped={skipped} failed={failed}")
+        print(f"uploading {min(max(workers, 1), len(picked))} at a time, "
+              f"{part_kb:g} KB per chunk")
+        await asyncio.gather(*[worker() for _ in range(max(1, workers))])
+        print(f"done: posted={counts['posted']} skipped={counts['skipped']} "
+              f"failed={counts['failed']}")
         if not ledger.flush():
             print("::warning::the channel ledger could not be written; the next run may repost",
                   file=sys.stderr)
     finally:
         await client.disconnect()
-    return 1 if failed else 0
+    return 1 if counts["failed"] else 0
 
 
 def main(argv):
@@ -229,13 +261,20 @@ def main(argv):
     if not repo:
         print("::error::GH_REPO is not set", file=sys.stderr)
         return 2
+    if not 0 < args.part_kb <= 512:
+        print(f"::error::--part-kb {args.part_kb:g} is outside 0..512 (Telegram's maximum)",
+              file=sys.stderr)
+        return 2
+    if args.workers < 1:
+        print(f"::error::--workers {args.workers} must be at least 1", file=sys.stderr)
+        return 2
     assets = fetch_assets(repo, token)
     picked = select(assets, args.min_mb, (), args.max_files)
     print(f"{len(assets)} release asset(s); {len(picked)} at or above {args.min_mb:g} MB to post")
     if not picked:
         return 0
     stop_at = time.time() + args.max_minutes * 60 if args.max_minutes > 0 else 0
-    return asyncio.run(run_live(picked, token, stop_at))
+    return asyncio.run(run_live(picked, token, stop_at, args.part_kb, args.workers))
 
 
 if __name__ == "__main__":

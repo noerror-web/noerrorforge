@@ -71,5 +71,105 @@ else
 	ok
 fi
 
+# ---- the upload path, against a stubbed telethon -------------------------
+# One 50 MB asset is ~400 MTProto round trips, so the chunk size and the number
+# of files in flight set the whole run's wall clock. Asserted: 512 KB chunks are
+# requested, the handle upload_file returns is what send_file gets (the chunk
+# size cannot travel through send_file), and --workers really overlaps sends.
+mkdir -p "$t/stub/telethon/tl"
+cat >"$t/stub/telethon/__init__.py" <<'PY'
+import asyncio, os
+import tgstub
+class TelegramClient:
+    def __init__(self, *a, **k):
+        pass
+    async def start(self, **k):
+        pass
+    async def disconnect(self):
+        pass
+    async def get_entity(self, x):
+        return x
+    async def upload_file(self, path, *, part_size_kb=None):
+        tgstub.part_kb.append(part_size_kb)
+        return ("handle", os.path.basename(path))
+    async def send_file(self, entity, file, **kwargs):
+        tgstub.inflight += 1
+        tgstub.max_inflight = max(tgstub.max_inflight, tgstub.inflight)
+        tgstub.handles.append(file)
+        tgstub.mimes.append(kwargs.get("mime_type"))
+        await asyncio.sleep(0.05)
+        tgstub.inflight -= 1
+PY
+cat >"$t/stub/telethon/errors.py" <<'PY'
+class FloodWaitError(Exception):
+    seconds = 0
+class RPCError(Exception):
+    pass
+PY
+cat >"$t/stub/telethon/sessions.py" <<'PY'
+class MemorySession:
+    pass
+PY
+: >"$t/stub/telethon/tl/__init__.py"
+cat >"$t/stub/telethon/tl/types.py" <<'PY'
+class DocumentAttributeFilename:
+    def __init__(self, name):
+        self.file_name = name
+PY
+cat >"$t/stub/tgstub.py" <<'PY'
+part_kb = []
+handles = []
+mimes = []
+inflight = 0
+max_inflight = 0
+PY
+cat >"$t/live.py" <<'PY'
+import asyncio, os, sys, types
+sys.path.insert(0, os.path.abspath(".github/scripts"))
+import tgstub
+import tg_backfill_releases as mod
+
+class FakeLedger:
+    entries = {}
+    def has(self, key):
+        return key in self.entries
+    def add(self, key, value):
+        self.entries[key] = value
+    def flush(self):
+        return True
+    @classmethod
+    def load(cls):
+        return cls()
+
+mod.ledger_mod = types.SimpleNamespace(Ledger=FakeLedger)
+def fake_download(asset, dest, token):
+    open(dest, "wb").write(b"x" * 8)
+    return 8
+mod.download = fake_download
+os.environ.update(TG_API_ID="1", TG_API_HASH="h", TG_TOKEN="t", TG_CHANNEL_ID="-100")
+
+assets = [{"tag": "r", "name": f"app{i}-v1.0-arm64-v8a.apk", "size": 8, "url": "u",
+           "download_url": "d"} for i in range(6)]
+rc = asyncio.run(mod.run_live(assets, "tok", 0, part_kb=512, workers=3))
+assert rc == 0, f"run_live returned {rc}"
+assert set(tgstub.part_kb) == {512.0}, f"chunk sizes requested: {set(tgstub.part_kb)}"
+assert all(isinstance(h, tuple) and h[0] == "handle" for h in tgstub.handles), \
+    f"send_file got something other than the upload handle: {tgstub.handles[:2]}"
+assert tgstub.max_inflight >= 2, f"--workers 3 never overlapped (max {tgstub.max_inflight})"
+assert len(FakeLedger.entries) == len(assets), f"ledger holds {len(FakeLedger.entries)} of 6"
+assert all(m == "application/vnd.android.package-archive" for m in tgstub.mimes), \
+    f"document mime type lost: {set(tgstub.mimes)}"
+print("live path ok")
+PY
+out=$(PYTHONPATH="$t/stub" python3 "$t/live.py" 2>&1) || bad "the stubbed live run failed: $out"
+grep -qF "live path ok" <<<"$out" && ok || bad "the stubbed live run did not get to the end"
+
+# a chunk size Telegram would reject is refused before any upload
+if out=$(GH_REPO=x python3 .github/scripts/tg_backfill_releases.py --part-kb 1024 2>&1); then
+	bad "--part-kb 1024 exited zero"
+else
+	grep -qF "outside 0..512" <<<"$out" && ok || bad "--part-kb 1024 was not refused"
+fi
+
 echo "$passed passed, $fail failed"
 [ "$fail" -eq 0 ]
