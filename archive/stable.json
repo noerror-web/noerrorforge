@@ -4,7 +4,7 @@
   "meta": {
     "build": "stable",
     "channel": "stable",
-    "publishedAt": "2026-12-05T10:57:30Z"
+    "publishedAt": "2026-12-05T12:08:33Z"
   },
   "files": {
     "youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
@@ -6248,6 +6248,1562 @@
       ],
       "originBuild": "260004",
       "publishedAt": "2026-12-05T10:56:29Z"
+    },
+    "atvtools-hxreborn-v1.3.2-arm-v7a.apk": {
+      "name": "atvtools-hxreborn",
+      "version": "1.3.2",
+      "appKey": "atvtools",
+      "appName": "atvTools",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "dev.vodik7.atvtools",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "atvtools-hxreborn-v1.3.2-arm64-v8a.apk": {
+      "name": "atvtools-hxreborn",
+      "version": "1.3.2",
+      "appKey": "atvtools",
+      "appName": "atvTools",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "dev.vodik7.atvtools",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "automate-bholeykabhakt-module-v1.54.0-play-arm-v7a.zip": {
+      "name": "automate-bholeykabhakt",
+      "version": "1.54.0-play",
+      "appKey": "automate",
+      "appName": "Automate",
+      "arch": "arm",
+      "fileType": "Module",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.llamalab.automate",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Bypass Blocks Limit"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "automate-bholeykabhakt-v1.54.0-play-arm-v7a.apk": {
+      "name": "automate-bholeykabhakt",
+      "version": "1.54.0-play",
+      "appKey": "automate",
+      "appName": "Automate",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.llamalab.automate",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Bypass Blocks Limit"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk": {
+      "name": "automate-bholeykabhakt",
+      "version": "1.54.0-play",
+      "appKey": "automate",
+      "appName": "Automate",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.llamalab.automate",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Bypass Blocks Limit"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "automate-bholeykabhakt-module-v1.54.0-play-arm64-v8a.zip": {
+      "name": "automate-bholeykabhakt",
+      "version": "1.54.0-play",
+      "appKey": "automate",
+      "appName": "Automate",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.llamalab.automate",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Bypass Blocks Limit"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "autosync-bholeykabhakt-v7.8.3-arm64-v8a.apk": {
+      "name": "autosync-bholeykabhakt",
+      "version": "7.8.3",
+      "appKey": "autosync",
+      "appName": "Autosync",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.ttxapps.autosync",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "backdrops-bholeykabhakt-v6.6-arm64-v8a.apk": {
+      "name": "backdrops-bholeykabhakt",
+      "version": "6.6",
+      "appKey": "backdrops",
+      "appName": "Backdrops",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.backdrops.wallpapers",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "backdrops-bholeykabhakt-v6.6-arm-v7a.apk": {
+      "name": "backdrops-bholeykabhakt",
+      "version": "6.6",
+      "appKey": "backdrops",
+      "appName": "Backdrops",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.backdrops.wallpapers",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-devanced-v580.0.0.51.74-arm64-v8a.apk": {
+      "name": "facebook-devanced",
+      "version": "580.0.0.51.74",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Clean Home feed",
+        "De-Vanced Settings",
+        "Disable all ads",
+        "Disable analytics and telemetry",
+        "Disable auto refresh",
+        "Download Media",
+        "Facebook signature compatibility",
+        "Material You theme",
+        "Media quality controls",
+        "Open Marketplace on launch",
+        "Optimize Facebook",
+        "Picture-in-picture",
+        "Reels 2x speed",
+        "Messenger install compatibility"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
+      "name": "facebook-froggo",
+      "version": "573.0.0.37.74",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "froggo",
+      "brandName": "Froggo",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "SapitoSucio/patches-1.2.4.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SapitoSucio/FroggoMorphePatches/releases/tag/v1.2.4"
+      ],
+      "appliedPatches": [
+        "Block Facebook Feed ads (573)",
+        "Block Facebook Reels ads (573)",
+        "Block Facebook Story ads (573)",
+        "Block Facebook automatic refresh (573)",
+        "Download Facebook Media (573)"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-hushfacebook-material-you-v588.0.0.42.55-arm-v7a.apk": {
+      "name": "facebook-hushfacebook-material-you",
+      "version": "588.0.0.42.55",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushfacebook",
+      "brandName": "HushFacebook",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "SysAdminDoc/patches-0.26.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.26.0"
+      ],
+      "appliedPatches": [
+        "Allow screenshots",
+        "Ask before a like",
+        "Block Instant Games ads",
+        "Block ad telemetry",
+        "Block background ad prefetch",
+        "Block background-return feed refresh",
+        "Block promotional notifications",
+        "Block screenshot detection",
+        "Chat background",
+        "Clean up Facebook's chat list",
+        "Clean up Reels",
+        "Clean up the story viewer",
+        "Comment sheet options",
+        "Default comment order",
+        "Default playback quality",
+        "Disable Audience Network",
+        "Don't save search history",
+        "Don't send reel watch history",
+        "Double tap to skip",
+        "Download any photo",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Fold long text",
+        "Following feed on Home",
+        "Force dark mode",
+        "Frame step",
+        "Friends no longer on your list",
+        "Hide AI-detected posts",
+        "Hide Menu promotions",
+        "Hide Meta AI comment summaries",
+        "Hide Meta AI in search",
+        "Hide Meta AI questions under posts",
+        "Hide Meta upsells",
+        "Hide Reels in the feed",
+        "Hide Stories tray",
+        "Hide affiliate product links",
+        "Hide carrier data banners",
+        "Hide post prompts",
+        "Hide posts by words",
+        "Hide profile notes",
+        "Hide profile pictures",
+        "Hide read receipts",
+        "Hide reel interest prompts",
+        "Hide seen posts",
+        "Hide sponsored Marketplace listings",
+        "Hide sponsored posts",
+        "Hide sponsored profile posts",
+        "Hide sponsored reels",
+        "Hide sponsored search results",
+        "Hide sponsored stories",
+        "Hide story rings",
+        "Hide suggested and promoted posts",
+        "Hide suggested stories",
+        "Hide tab badges",
+        "Hide tabs",
+        "Hide the Feeds header",
+        "Hide the Get Messenger card",
+        "Hide the Reels tab",
+        "Hide the Reels tab dot",
+        "Hide typing indicator",
+        "Hold a reel for 2x",
+        "Hold back analytics uploads",
+        "Home header text",
+        "Hushfacebook in the Menu",
+        "Hushfacebook settings",
+        "Install beside Meta's apps",
+        "Keep feed videos muted",
+        "Keep playing in the background",
+        "Keep post dates",
+        "Keep the progress bar",
+        "Keep the reel speed",
+        "Local profile counts",
+        "Longer music on photo stories",
+        "Marketplace only",
+        "Newest reels first",
+        "Open Messenger from the top bar",
+        "Open comments at full height",
+        "Open comments with a gesture",
+        "Open in Facebook from the share menu",
+        "Open links in external browser",
+        "Open on a chosen tab",
+        "Photo carousel",
+        "Pick the app icon",
+        "Picture-in-picture",
+        "Pinch to zoom",
+        "Post action buttons",
+        "Post menu items",
+        "Remove the gap above Marketplace listings",
+        "Restore screens on re-signed builds",
+        "Resume long videos",
+        "Round stories tray",
+        "Sanitize sharing links",
+        "Save files to Downloads",
+        "Saved button in search",
+        "Search date range",
+        "Search inside profiles",
+        "Search posts tab",
+        "See who shared",
+        "Send chat photos and videos at original quality",
+        "Share sheet items",
+        "Share to Facebook chats",
+        "Show View profile on Marketplace sellers",
+        "Show full post text",
+        "Skip location prompts",
+        "Skip silent parts",
+        "Start on x86 devices",
+        "Stop Story auto-advance",
+        "Stop update prompts",
+        "Story viewer taps",
+        "Tab bar at the bottom",
+        "Tag suggestions only after @",
+        "Tap shows the controls",
+        "Tap to play",
+        "Translate posts",
+        "Turn off HDR brightness",
+        "Turn off auto-translation",
+        "Turn off double tap to like",
+        "Turn off haptics",
+        "Turn off screen transitions",
+        "Upload Stories in HD",
+        "Use the phone's emoji",
+        "Use the system font",
+        "Video buffer",
+        "View stories anonymously",
+        "Material You theme",
+        "Badge and logo colors",
+        "Accent color"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-hushfacebook-material-you-v588.0.0.42.55-arm64-v8a.apk": {
+      "name": "facebook-hushfacebook-material-you",
+      "version": "588.0.0.42.55",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushfacebook",
+      "brandName": "HushFacebook",
+      "variant": "Material You",
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "SysAdminDoc/patches-0.26.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.26.0"
+      ],
+      "appliedPatches": [
+        "Allow screenshots",
+        "Ask before a like",
+        "Block Instant Games ads",
+        "Block ad telemetry",
+        "Block background ad prefetch",
+        "Block background-return feed refresh",
+        "Block promotional notifications",
+        "Block screenshot detection",
+        "Chat background",
+        "Clean up Facebook's chat list",
+        "Clean up Reels",
+        "Clean up the story viewer",
+        "Comment sheet options",
+        "Default comment order",
+        "Default playback quality",
+        "Disable Audience Network",
+        "Don't save search history",
+        "Don't send reel watch history",
+        "Double tap to skip",
+        "Download any photo",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Fold long text",
+        "Following feed on Home",
+        "Force dark mode",
+        "Frame step",
+        "Friends no longer on your list",
+        "Hide AI-detected posts",
+        "Hide Menu promotions",
+        "Hide Meta AI comment summaries",
+        "Hide Meta AI in search",
+        "Hide Meta AI questions under posts",
+        "Hide Meta upsells",
+        "Hide Reels in the feed",
+        "Hide Stories tray",
+        "Hide affiliate product links",
+        "Hide carrier data banners",
+        "Hide post prompts",
+        "Hide posts by words",
+        "Hide profile notes",
+        "Hide profile pictures",
+        "Hide read receipts",
+        "Hide reel interest prompts",
+        "Hide seen posts",
+        "Hide sponsored Marketplace listings",
+        "Hide sponsored posts",
+        "Hide sponsored profile posts",
+        "Hide sponsored reels",
+        "Hide sponsored search results",
+        "Hide sponsored stories",
+        "Hide story rings",
+        "Hide suggested and promoted posts",
+        "Hide suggested stories",
+        "Hide tab badges",
+        "Hide tabs",
+        "Hide the Feeds header",
+        "Hide the Get Messenger card",
+        "Hide the Reels tab",
+        "Hide the Reels tab dot",
+        "Hide typing indicator",
+        "Hold a reel for 2x",
+        "Hold back analytics uploads",
+        "Home header text",
+        "Hushfacebook in the Menu",
+        "Hushfacebook settings",
+        "Install beside Meta's apps",
+        "Keep feed videos muted",
+        "Keep playing in the background",
+        "Keep post dates",
+        "Keep the progress bar",
+        "Keep the reel speed",
+        "Local profile counts",
+        "Longer music on photo stories",
+        "Marketplace only",
+        "Newest reels first",
+        "Open Messenger from the top bar",
+        "Open comments at full height",
+        "Open comments with a gesture",
+        "Open in Facebook from the share menu",
+        "Open links in external browser",
+        "Open on a chosen tab",
+        "Photo carousel",
+        "Pick the app icon",
+        "Picture-in-picture",
+        "Pinch to zoom",
+        "Post action buttons",
+        "Post menu items",
+        "Remove the gap above Marketplace listings",
+        "Restore screens on re-signed builds",
+        "Resume long videos",
+        "Round stories tray",
+        "Sanitize sharing links",
+        "Save files to Downloads",
+        "Saved button in search",
+        "Search date range",
+        "Search inside profiles",
+        "Search posts tab",
+        "See who shared",
+        "Send chat photos and videos at original quality",
+        "Share sheet items",
+        "Share to Facebook chats",
+        "Show View profile on Marketplace sellers",
+        "Show full post text",
+        "Skip location prompts",
+        "Skip silent parts",
+        "Start on x86 devices",
+        "Stop Story auto-advance",
+        "Stop update prompts",
+        "Story viewer taps",
+        "Tab bar at the bottom",
+        "Tag suggestions only after @",
+        "Tap shows the controls",
+        "Tap to play",
+        "Translate posts",
+        "Turn off HDR brightness",
+        "Turn off auto-translation",
+        "Turn off double tap to like",
+        "Turn off haptics",
+        "Turn off screen transitions",
+        "Upload Stories in HD",
+        "Use the phone's emoji",
+        "Use the system font",
+        "Video buffer",
+        "View stories anonymously",
+        "Material You theme",
+        "Badge and logo colors",
+        "Accent color"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-hushfacebook-v588.0.0.42.55-arm64-v8a.apk": {
+      "name": "facebook-hushfacebook",
+      "version": "588.0.0.42.55",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hushfacebook",
+      "brandName": "HushFacebook",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "SysAdminDoc/patches-0.26.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.26.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black theme",
+        "Allow screenshots",
+        "Ask before a like",
+        "Block Instant Games ads",
+        "Block ad telemetry",
+        "Block background ad prefetch",
+        "Block background-return feed refresh",
+        "Block promotional notifications",
+        "Block screenshot detection",
+        "Chat background",
+        "Clean up Facebook's chat list",
+        "Clean up Reels",
+        "Clean up the story viewer",
+        "Comment sheet options",
+        "Default comment order",
+        "Default playback quality",
+        "Disable Audience Network",
+        "Don't save search history",
+        "Don't send reel watch history",
+        "Double tap to skip",
+        "Download any photo",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Fold long text",
+        "Following feed on Home",
+        "Force dark mode",
+        "Frame step",
+        "Friends no longer on your list",
+        "Hide AI-detected posts",
+        "Hide Menu promotions",
+        "Hide Meta AI comment summaries",
+        "Hide Meta AI in search",
+        "Hide Meta AI questions under posts",
+        "Hide Meta upsells",
+        "Hide Reels in the feed",
+        "Hide Stories tray",
+        "Hide affiliate product links",
+        "Hide carrier data banners",
+        "Hide post prompts",
+        "Hide posts by words",
+        "Hide profile notes",
+        "Hide profile pictures",
+        "Hide read receipts",
+        "Hide reel interest prompts",
+        "Hide seen posts",
+        "Hide sponsored Marketplace listings",
+        "Hide sponsored posts",
+        "Hide sponsored profile posts",
+        "Hide sponsored reels",
+        "Hide sponsored search results",
+        "Hide sponsored stories",
+        "Hide story rings",
+        "Hide suggested and promoted posts",
+        "Hide suggested stories",
+        "Hide tab badges",
+        "Hide tabs",
+        "Hide the Feeds header",
+        "Hide the Get Messenger card",
+        "Hide the Reels tab",
+        "Hide the Reels tab dot",
+        "Hide typing indicator",
+        "Hold a reel for 2x",
+        "Hold back analytics uploads",
+        "Home header text",
+        "Hushfacebook in the Menu",
+        "Hushfacebook settings",
+        "Install beside Meta's apps",
+        "Keep feed videos muted",
+        "Keep playing in the background",
+        "Keep post dates",
+        "Keep the progress bar",
+        "Keep the reel speed",
+        "Local profile counts",
+        "Longer music on photo stories",
+        "Marketplace only",
+        "Newest reels first",
+        "Open Messenger from the top bar",
+        "Open comments at full height",
+        "Open comments with a gesture",
+        "Open in Facebook from the share menu",
+        "Open links in external browser",
+        "Open on a chosen tab",
+        "Photo carousel",
+        "Pick the app icon",
+        "Picture-in-picture",
+        "Pinch to zoom",
+        "Post action buttons",
+        "Post menu items",
+        "Remove the gap above Marketplace listings",
+        "Restore screens on re-signed builds",
+        "Resume long videos",
+        "Round stories tray",
+        "Sanitize sharing links",
+        "Save files to Downloads",
+        "Saved button in search",
+        "Search date range",
+        "Search inside profiles",
+        "Search posts tab",
+        "See who shared",
+        "Send chat photos and videos at original quality",
+        "Share sheet items",
+        "Share to Facebook chats",
+        "Show View profile on Marketplace sellers",
+        "Show full post text",
+        "Skip location prompts",
+        "Skip silent parts",
+        "Start on x86 devices",
+        "Stop Story auto-advance",
+        "Stop update prompts",
+        "Story viewer taps",
+        "Tab bar at the bottom",
+        "Tag suggestions only after @",
+        "Tap shows the controls",
+        "Tap to play",
+        "Translate posts",
+        "Turn off HDR brightness",
+        "Turn off auto-translation",
+        "Turn off double tap to like",
+        "Turn off haptics",
+        "Turn off screen transitions",
+        "Upload Stories in HD",
+        "Use the phone's emoji",
+        "Use the system font",
+        "Video buffer",
+        "View stories anonymously",
+        "Badge and logo colors",
+        "Accent color"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-hushfacebook-v588.0.0.42.55-arm-v7a.apk": {
+      "name": "facebook-hushfacebook",
+      "version": "588.0.0.42.55",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hushfacebook",
+      "brandName": "HushFacebook",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "SysAdminDoc/patches-0.26.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.26.0"
+      ],
+      "appliedPatches": [
+        "AMOLED black theme",
+        "Allow screenshots",
+        "Ask before a like",
+        "Block Instant Games ads",
+        "Block ad telemetry",
+        "Block background ad prefetch",
+        "Block background-return feed refresh",
+        "Block promotional notifications",
+        "Block screenshot detection",
+        "Chat background",
+        "Clean up Facebook's chat list",
+        "Clean up Reels",
+        "Clean up the story viewer",
+        "Comment sheet options",
+        "Default comment order",
+        "Default playback quality",
+        "Disable Audience Network",
+        "Don't save search history",
+        "Don't send reel watch history",
+        "Double tap to skip",
+        "Download any photo",
+        "Download any reel",
+        "Download any story",
+        "Download any video",
+        "Fold long text",
+        "Following feed on Home",
+        "Force dark mode",
+        "Frame step",
+        "Friends no longer on your list",
+        "Hide AI-detected posts",
+        "Hide Menu promotions",
+        "Hide Meta AI comment summaries",
+        "Hide Meta AI in search",
+        "Hide Meta AI questions under posts",
+        "Hide Meta upsells",
+        "Hide Reels in the feed",
+        "Hide Stories tray",
+        "Hide affiliate product links",
+        "Hide carrier data banners",
+        "Hide post prompts",
+        "Hide posts by words",
+        "Hide profile notes",
+        "Hide profile pictures",
+        "Hide read receipts",
+        "Hide reel interest prompts",
+        "Hide seen posts",
+        "Hide sponsored Marketplace listings",
+        "Hide sponsored posts",
+        "Hide sponsored profile posts",
+        "Hide sponsored reels",
+        "Hide sponsored search results",
+        "Hide sponsored stories",
+        "Hide story rings",
+        "Hide suggested and promoted posts",
+        "Hide suggested stories",
+        "Hide tab badges",
+        "Hide tabs",
+        "Hide the Feeds header",
+        "Hide the Get Messenger card",
+        "Hide the Reels tab",
+        "Hide the Reels tab dot",
+        "Hide typing indicator",
+        "Hold a reel for 2x",
+        "Hold back analytics uploads",
+        "Home header text",
+        "Hushfacebook in the Menu",
+        "Hushfacebook settings",
+        "Install beside Meta's apps",
+        "Keep feed videos muted",
+        "Keep playing in the background",
+        "Keep post dates",
+        "Keep the progress bar",
+        "Keep the reel speed",
+        "Local profile counts",
+        "Longer music on photo stories",
+        "Marketplace only",
+        "Newest reels first",
+        "Open Messenger from the top bar",
+        "Open comments at full height",
+        "Open comments with a gesture",
+        "Open in Facebook from the share menu",
+        "Open links in external browser",
+        "Open on a chosen tab",
+        "Photo carousel",
+        "Pick the app icon",
+        "Picture-in-picture",
+        "Pinch to zoom",
+        "Post action buttons",
+        "Post menu items",
+        "Remove the gap above Marketplace listings",
+        "Restore screens on re-signed builds",
+        "Resume long videos",
+        "Round stories tray",
+        "Sanitize sharing links",
+        "Save files to Downloads",
+        "Saved button in search",
+        "Search date range",
+        "Search inside profiles",
+        "Search posts tab",
+        "See who shared",
+        "Send chat photos and videos at original quality",
+        "Share sheet items",
+        "Share to Facebook chats",
+        "Show View profile on Marketplace sellers",
+        "Show full post text",
+        "Skip location prompts",
+        "Skip silent parts",
+        "Start on x86 devices",
+        "Stop Story auto-advance",
+        "Stop update prompts",
+        "Story viewer taps",
+        "Tab bar at the bottom",
+        "Tag suggestions only after @",
+        "Tap shows the controls",
+        "Tap to play",
+        "Translate posts",
+        "Turn off HDR brightness",
+        "Turn off auto-translation",
+        "Turn off double tap to like",
+        "Turn off haptics",
+        "Turn off screen transitions",
+        "Upload Stories in HD",
+        "Use the phone's emoji",
+        "Use the system font",
+        "Video buffer",
+        "View stories anonymously",
+        "Badge and logo colors",
+        "Accent color"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
+      "name": "facebook-andrewliang25",
+      "version": "577.0.0.50.72",
+      "appKey": "facebook",
+      "appName": "Facebook",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "andrewliang25",
+      "brandName": "andrewliang25",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.facebook.katana",
+      "patchSources": [
+        "andrewliang25/patches-4.3.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/andrewliang25/morphe-patches/releases/tag/v4.3.0"
+      ],
+      "appliedPatches": [
+        "[Ad] Block ad telemetry",
+        "[Ad] Block background ad prefetch",
+        "[Ad] Disable Audience Network",
+        "[Feed] Block feed auto refresh",
+        "[Feed] Hide page suggestions and promo cards",
+        "[Feed] Hide post prompts",
+        "[Feed] Hide sponsored posts",
+        "[Fix] Restore screens on re-signed builds",
+        "[General] AMOLED black theme",
+        "[General] Andrew's Patch Setting",
+        "[General] Hide affiliate product links",
+        "[General] Open links in external browser",
+        "[Reels] Download any reel",
+        "[Reels] Hide interest prompts",
+        "[Reels] Hide sponsored reels",
+        "[Reels] Picture-in-picture",
+        "[Stories] Disable auto advance",
+        "[Stories] Download any story",
+        "[Stories] Hide sponsored stories",
+        "[Stories] View stories anonymously"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
+      "name": "google-recorder-devanced",
+      "version": "4.2.20261001.1019894446",
+      "appKey": "googlerecorder",
+      "appName": "Google Recorder",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.recorder",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Remove device restrictions"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "google-recorder-devanced-module-v4.2.20261001.1019894446-arm64-v8a.zip": {
+      "name": "google-recorder-devanced",
+      "version": "4.2.20261001.1019894446",
+      "appKey": "googlerecorder",
+      "appName": "Google Recorder",
+      "arch": "arm64",
+      "fileType": "Module",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.google.android.apps.recorder",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Remove device restrictions"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "inshorts-bholeykabhakt-v6.13.04-arm64-v8a.apk": {
+      "name": "inshorts-bholeykabhakt",
+      "version": "6.13.04",
+      "appKey": "inshorts",
+      "appName": "Inshorts",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.nis.app",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Remove Ads",
+        "Skip Login"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "inshorts-bholeykabhakt-v6.13.04-arm-v7a.apk": {
+      "name": "inshorts-bholeykabhakt",
+      "version": "6.13.04",
+      "appKey": "inshorts",
+      "appName": "Inshorts",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.nis.app",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Remove Ads",
+        "Skip Login"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
+      "name": "microsoft-lens-devanced",
+      "version": "16.0.19628.20008",
+      "appKey": "microsoftlens",
+      "appName": "Microsoft Lens",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microsoft.office.officelens",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Hide OneDrive migration",
+        "Prevent native JVM invalidation"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "photomath-devanced-v8.48.0-arm-v7a.apk": {
+      "name": "photomath-devanced",
+      "version": "8.48.0",
+      "appKey": "photomath",
+      "appName": "Photomath",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microblink.photomath",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Hide update popup",
+        "Spoof device ID",
+        "Unlock plus"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "photomath-devanced-v8.48.0-arm64-v8a.apk": {
+      "name": "photomath-devanced",
+      "version": "8.48.0",
+      "appKey": "photomath",
+      "appName": "Photomath",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.microblink.photomath",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Hide update popup",
+        "Spoof device ID",
+        "Unlock plus"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "pocket-whip-hxreborn-v2.3-arm-v7a.apk": {
+      "name": "pocket-whip-hxreborn",
+      "version": "2.3",
+      "appKey": "pocketwhip",
+      "appName": "Pocket Whip",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.greenstone.pocketwhip",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Hide ads",
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "pocket-whip-hxreborn-v2.3-arm64-v8a.apk": {
+      "name": "pocket-whip-hxreborn",
+      "version": "2.3",
+      "appKey": "pocketwhip",
+      "appName": "Pocket Whip",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.greenstone.pocketwhip",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Hide ads",
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+      "name": "proton-pass-hxreborn",
+      "version": "1.43.0",
+      "appKey": "protonpass",
+      "appName": "Proton Pass",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "proton.android.pass",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Custom accent color",
+        "Hide layout components",
+        "Hide navigation bar on scroll",
+        "Hide promotional messages",
+        "Hide upgrade promotions",
+        "M3E loading indicator",
+        "Material 3 switches",
+        "Remove free accounts limit",
+        "Floating navigation bar"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "showly-hxreborn-v3.72.0-arm64-v8a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.72.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "showly-hxreborn-v3.72.0-arm-v7a.apk": {
+      "name": "showly-hxreborn",
+      "version": "3.72.0",
+      "appKey": "showly",
+      "appName": "Showly",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.michaldrabik.showly2",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "AMOLED dark theme",
+        "Floating navigation bar",
+        "Unlock premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "speedtest-bholeykabhakt-v7.1.4-arm64-v8a.apk": {
+      "name": "speedtest-bholeykabhakt",
+      "version": "7.1.4",
+      "appKey": "speedtest",
+      "appName": "Speedtest",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.zwanoo.android.speedtest",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "AdFree Account",
+        "Disable Logging(analytics)"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "speedtest-bholeykabhakt-v7.1.4-arm-v7a.apk": {
+      "name": "speedtest-bholeykabhakt",
+      "version": "7.1.4",
+      "appKey": "speedtest",
+      "appName": "Speedtest",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "org.zwanoo.android.speedtest",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "AdFree Account",
+        "Disable Logging(analytics)"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "strava-devanced-v477.14-arm-v7a.apk": {
+      "name": "strava-devanced",
+      "version": "477.14",
+      "appKey": "strava",
+      "appName": "Strava",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.strava",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Add 'Give Kudos' button to 'Group Activity'",
+        "Add activity export",
+        "Add media download",
+        "Add route export",
+        "Block Snowplow tracking",
+        "Disable Quick Edit",
+        "Enable password login",
+        "Hide distractions",
+        "Overwrite media upload parameters",
+        "Unlock subscription features"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "strava-devanced-v477.14-arm64-v8a.apk": {
+      "name": "strava-devanced",
+      "version": "477.14",
+      "appKey": "strava",
+      "appName": "Strava",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.strava",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Add 'Give Kudos' button to 'Group Activity'",
+        "Add activity export",
+        "Add media download",
+        "Add route export",
+        "Block Snowplow tracking",
+        "Disable Quick Edit",
+        "Enable password login",
+        "Hide distractions",
+        "Overwrite media upload parameters",
+        "Unlock subscription features"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "terabox-hxreborn-v4.30.0-arm-v7a.apk": {
+      "name": "terabox-hxreborn",
+      "version": "4.30.0",
+      "appKey": "terabox",
+      "appName": "TeraBox",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "hxreborn",
+      "brandName": "hxreborn",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.dubox.drive",
+      "patchSources": [
+        "hxreborn/patches-1.97.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/hxreborn/morphe-patches/releases/tag/v1.97.0"
+      ],
+      "appliedPatches": [
+        "Download generated files",
+        "Fix transfers over VPN",
+        "Hide ads",
+        "Hide consent form",
+        "Hide home shortcuts",
+        "Hide promotions",
+        "Hide video recommendations",
+        "Remove recent panel",
+        "Show backup count",
+        "Sort by original date",
+        "Start page",
+        "Unlock Premium Plus",
+        "GmsCore support"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "vpnify-bholeykabhakt-v2.2.9-arm-v7a.apk": {
+      "name": "vpnify-bholeykabhakt",
+      "version": "2.2.9",
+      "appKey": "vpnify",
+      "appName": "VPNify",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.vpn.free.hotspot.secure.vpnify",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk": {
+      "name": "vpnify-bholeykabhakt",
+      "version": "2.2.9",
+      "appKey": "vpnify",
+      "appName": "VPNify",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "bholeykabhakt",
+      "brandName": "BholeyKaBhakt",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.vpn.free.hotspot.secure.vpnify",
+      "patchSources": [
+        "BholeyKaBhakt/patches-2.17.0.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/BholeyKaBhakt/revanced-patches-xtra/releases/tag/v2.17.0"
+      ],
+      "appliedPatches": [
+        "Unlock Premium"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "viber-devanced-v26.1.2.0-arm64-v8a.apk": {
+      "name": "viber-devanced",
+      "version": "26.1.2.0",
+      "appKey": "viber",
+      "appName": "Viber",
+      "arch": "arm64",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.viber.voip",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Hide Ads"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
+    },
+    "viber-devanced-v26.1.2.0-arm-v7a.apk": {
+      "name": "viber-devanced",
+      "version": "26.1.2.0",
+      "appKey": "viber",
+      "appName": "Viber",
+      "arch": "arm",
+      "fileType": "APK",
+      "brandKey": "devanced",
+      "brandName": "DeVanced",
+      "variant": null,
+      "subVariant": null,
+      "packageName": "com.viber.voip",
+      "patchSources": [
+        "RookieEnough/patches-1.6.6.mpp"
+      ],
+      "changelogs": [
+        "https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6"
+      ],
+      "appliedPatches": [
+        "Hide Ads"
+      ],
+      "originBuild": "260006",
+      "publishedAt": "2026-12-05T12:08:01Z"
     }
   }
 }
