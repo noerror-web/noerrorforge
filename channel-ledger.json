@@ -41,6 +41,12 @@
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
 },
+"release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
+"size": 101591672
+},
+"release/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk": {
+"size": 107445517
+},
 "release/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
 "size": 93121760
 },
@@ -49,6 +55,9 @@
 },
 "release/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
 "size": 70427243
+},
+"release/netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a.apk": {
+"size": 108735154
 },
 "release/nova-launcher-hyzor-module-v90200-arm-v7a.zip": {
 "size": 64958186
@@ -157,6 +166,12 @@
 },
 "release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
 "size": 54769614
+},
+"release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
+"size": 106074998
+},
+"release/truecaller-heval99-v26.46.7-arm64-v8a.apk": {
+"size": 107778908
 },
 "release/tubi-ajstrick81-android-tv-v10.40.5000-all.apk": {
 "size": 63236559
