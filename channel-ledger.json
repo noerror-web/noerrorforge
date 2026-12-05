@@ -110,6 +110,15 @@
 "release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
 "size": 142740102
 },
+"release/instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 185616524
+},
+"release/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 175593181
+},
+"release/instagram-instafel-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 175621853
+},
 "release/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
 "size": 170220172
 },
@@ -263,6 +272,9 @@
 "release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
 "size": 54769614
 },
+"release/truecaller-bufferk-module-v26.10.6-arm64-v8a.zip": {
+"size": 180074014
+},
 "release/truecaller-bufferk-v26.10.6-arm-v7a.apk": {
 "size": 114161295
 },
@@ -277,6 +289,9 @@
 },
 "release/truecaller-heval99-v26.46.7-arm64-v8a.apk": {
 "size": 107778908
+},
+"release/truecaller-paresh-module-v26.10.6-arm64-v8a.zip": {
+"size": 180123869
 },
 "release/truecaller-paresh-v26.10.6-arm-v7a.apk": {
 "size": 114210447
