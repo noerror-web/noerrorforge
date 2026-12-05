@@ -1,1 +1,37 @@
-{}
+{
+  "morpheapp/morphe-patches": {
+    "beta": {
+      "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
+      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
+    },
+    "stable": {
+      "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
+      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
+      "shared": "62c3208c5c00e15c74714d1564e62458"
+    }
+  },
+  "rushiranpise/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "app.ninjavpn.android": "01e1199d55f1d9c661299790f3325a98",
+      "au.com.shiftyjelly.pocketcasts": "dbdcc297ed2b56149bcfeeac2ec73b4f",
+      "com.accuweather.android": "42a081e400d6cbbee9bc6d19c4c2e1b6",
+      "com.adobe.scan.android": "dfa21e9a6594658071677df882af8676",
+      "com.amazon.mShop.android.shopping": "c9b41c6667c9bb196c0f5aee7257b216",
+      "com.calm.android": "c0789d8b23ccbad58299a8eba8e8b407",
+      "com.citymapper.app.release": "53dba88bb473095ed7dbd018e18db2da",
+      "com.cloudflare.onedotonedotonedotone": "f36f6725d225d52448f42f1ae2209e0a",
+      "com.rarlab.rar": "05cebbe281a1f30f452906a3e6a6269e",
+      "com.server.auditor.ssh.client": "202cf3d98b71f430ac660c7ee2dbaba8",
+      "com.weather.Weather": "dfa21e9a6594658071677df882af8676",
+      "com.windscribe.vpn": "17c75ffb548098327f1f305aea9b9108",
+      "com.yablio.sendfilestotv": "1c9c3a34ea0e07234df319427b311d6b",
+      "in.amazon.mShop.android.shopping": "c9b41c6667c9bb196c0f5aee7257b216",
+      "io.appground.blek": "8fead7785cf15f5692681ebdc111c40f",
+      "it.mirko.beta": "11406f13d03be74117db959c5b2559f6",
+      "org.hola.play": "dfa21e9a6594658071677df882af8676",
+      "shared": "3feee68e9fca7acb1461160dc0edc12a"
+    }
+  }
+}

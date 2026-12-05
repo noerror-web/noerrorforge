@@ -1,1 +1,230 @@
-{}
+{
+  "AccuWeather-rushiranpise": {
+    "keys": [
+      "AccuWeather-rushiranpise"
+    ],
+    "version": "21.2.1-1-rc"
+  },
+  "AdobeLightroom-hoodles": {
+    "keys": [
+      "AdobeLightroom-hoodles"
+    ],
+    "version": "12.0.11"
+  },
+  "AdobeScan-rushiranpise": {
+    "keys": [
+      "AdobeScan-rushiranpise"
+    ],
+    "version": "26.10.29"
+  },
+  "AmazonIndia-rushiranpise": {
+    "keys": [
+      "AmazonIndia-rushiranpise"
+    ],
+    "version": "32.20.2.300"
+  },
+  "AmazonShopping-rushiranpise": {
+    "keys": [
+      "AmazonShopping-rushiranpise"
+    ],
+    "version": "32.20.2.100"
+  },
+  "BetaManiac-rushiranpise": {
+    "keys": [
+      "BetaManiac-rushiranpise"
+    ],
+    "version": "0.17.0"
+  },
+  "BluetoothKeyboardAndMouse-rushiranpise": {
+    "keys": [
+      "BluetoothKeyboardAndMouse-rushiranpise"
+    ],
+    "version": "6.26.5"
+  },
+  "Calm-rushiranpise": {
+    "keys": [
+      "Calm-rushiranpise"
+    ],
+    "version": "7.6.2"
+  },
+  "CamScanner-hoodles": {
+    "keys": [
+      "CamScanner-hoodles"
+    ],
+    "version": "7.30.5.2611270000"
+  },
+  "Citymapper-rushiranpise": {
+    "keys": [
+      "Citymapper-rushiranpise"
+    ],
+    "version": "11.63"
+  },
+  "Cloudflare-WARP-rushiranpise": {
+    "keys": [
+      "Cloudflare-WARP-rushiranpise"
+    ],
+    "version": "1.1.1.1 + WARP: Safer Internet 6.38.12"
+  },
+  "GitHub-hoodles": {
+    "keys": [
+      "GitHub-hoodles"
+    ],
+    "version": "1.286.0"
+  },
+  "Goodreads-hoodles": {
+    "keys": [
+      "Goodreads-hoodles"
+    ],
+    "version": "2.78.0 Build 4"
+  },
+  "HelloChinese-hoodles": {
+    "keys": [
+      "HelloChinese-hoodles"
+    ],
+    "version": "7.11.18"
+  },
+  "HolaVPN-rushiranpise": {
+    "keys": [
+      "HolaVPN-rushiranpise"
+    ],
+    "version": "TV_1.248.400"
+  },
+  "IconPacker-hoodles": {
+    "keys": [
+      "IconPacker-hoodles"
+    ],
+    "version": "1.22.1"
+  },
+  "MerriamWebsterDictionary-hoodles": {
+    "keys": [
+      "MerriamWebsterDictionary-hoodles"
+    ],
+    "version": "5.6.3"
+  },
+  "MyExpenses-hoodles": {
+    "keys": [
+      "MyExpenses-hoodles"
+    ],
+    "version": "4.1.5"
+  },
+  "NinjaVPN-rushiranpise": {
+    "keys": [
+      "NinjaVPN-rushiranpise"
+    ],
+    "version": "7.5"
+  },
+  "Pandora-hoodles": {
+    "keys": [
+      "Pandora-hoodles"
+    ],
+    "version": "2611.3"
+  },
+  "PocketCasts-rushiranpise": {
+    "keys": [
+      "PocketCasts-rushiranpise"
+    ],
+    "version": "8.26.1"
+  },
+  "PodcastAddict-hoodles": {
+    "keys": [
+      "PodcastAddict-hoodles"
+    ],
+    "version": "2026.14.1"
+  },
+  "PrimeVideo-hoodles": {
+    "keys": [
+      "PrimeVideo-hoodles"
+    ],
+    "version": "3.0.484"
+  },
+  "RAR-rushiranpise": {
+    "keys": [
+      "RAR-rushiranpise"
+    ],
+    "version": "7.23."
+  },
+  "SendFilesToTV-rushiranpise": {
+    "keys": [
+      "SendFilesToTV-rushiranpise"
+    ],
+    "version": "1.09"
+  },
+  "SmartLauncher6-hoodles": {
+    "keys": [
+      "SmartLauncher6-hoodles"
+    ],
+    "version": "6.6 build 026"
+  },
+  "Termius-rushiranpise": {
+    "keys": [
+      "Termius-rushiranpise"
+    ],
+    "version": "8.0.2"
+  },
+  "TheWeatherChannel-rushiranpise": {
+    "keys": [
+      "TheWeatherChannel-rushiranpise"
+    ],
+    "version": "16.30.0"
+  },
+  "Ventusky-hoodles": {
+    "keys": [
+      "Ventusky-hoodles"
+    ],
+    "version": "58.1"
+  },
+  "WPSOffice-hoodles": {
+    "keys": [
+      "WPSOffice-hoodles"
+    ],
+    "version": "26.11.2"
+  },
+  "Wallcraft-hoodles": {
+    "keys": [
+      "Wallcraft-hoodles"
+    ],
+    "version": "3.67.0"
+  },
+  "WindscribeVPN-rushiranpise": {
+    "keys": [
+      "WindscribeVPN-rushiranpise"
+    ],
+    "version": "4.4.2412"
+  },
+  "XRecorder-hoodles": {
+    "keys": [
+      "XRecorder-hoodles"
+    ],
+    "version": "2.5.6.1"
+  },
+  "Xodo-hoodles": {
+    "keys": [
+      "Xodo-hoodles"
+    ],
+    "version": "11.3.1"
+  },
+  "YouTube-Morphe": {
+    "keys": [
+      "YouTube-Morphe"
+    ],
+    "version": "21.49.124"
+  },
+  "YouTube-Morphe-Experimental": {
+    "keys": [
+      "YouTube-Morphe-Experimental"
+    ],
+    "version": "21.49.124"
+  },
+  "YouTubeMusic-Morphe": {
+    "keys": [
+      "YouTubeMusic-Morphe"
+    ],
+    "version": "9.47.53"
+  },
+  "YouTubeMusic-Morphe-Experimental": {
+    "keys": [
+      "YouTubeMusic-Morphe-Experimental"
+    ],
+    "version": "9.47.53"
+  }
+}

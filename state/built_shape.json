@@ -1,4 +1,605 @@
 {
-  "stable": {},
-  "beta": {}
+  "stable": {
+    "WPSOffice-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "WPS Office",
+        "pkg-name": "cn.wps.moffice_eng",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Wallcraft-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Wallcraft",
+        "pkg-name": "com.wallpaperscraft.wallpaper",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "IconPacker-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Icon Packer",
+        "pkg-name": "cn.ommiao.iconpacker",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "PodcastAddict-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Podcast Addict",
+        "pkg-name": "com.bambuna.podcastaddict",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "SmartLauncher6-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Smart Launcher 6",
+        "pkg-name": "ginlemon.flowerfree",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "MerriamWebsterDictionary-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Merriam Webster Dictionary",
+        "pkg-name": "com.merriamwebster",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Pandora-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Pandora",
+        "pkg-name": "com.pandora.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "XRecorder-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "XRecorder",
+        "pkg-name": "videoeditor.videorecorder.screenrecorder",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "Ventusky-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Ventusky",
+        "pkg-name": "cz.ackee.ventusky",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "CamScanner-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "CamScanner",
+        "pkg-name": "com.intsig.camscanner",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "GitHub-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "GitHub",
+        "pkg-name": "com.github.android",
+        "included-patches": "'AMOLED dark theme'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "HelloChinese-hoodles": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "HelloChinese",
+        "pkg-name": "com.hellochinese",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "PrimeVideo-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Prime Video",
+        "pkg-name": "com.amazon.avod.thirdpartyclient",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Goodreads-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Goodreads",
+        "pkg-name": "com.goodreads",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AdobeLightroom-hoodles": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Adobe Lightroom",
+        "pkg-name": "com.adobe.lrmobile",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Xodo-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Xodo",
+        "pkg-name": "com.xodo.pdf.reader",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "MyExpenses-hoodles": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "My Expenses",
+        "pkg-name": "org.totschnig.myexpenses",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Cloudflare-WARP-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Cloudflare WARP",
+        "pkg-name": "com.cloudflare.onedotonedotonedotone",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "HolaVPN-rushiranpise": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Hola VPN",
+        "pkg-name": "org.hola.play",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "NinjaVPN-rushiranpise": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Ninja VPN",
+        "pkg-name": "app.ninjavpn.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "WindscribeVPN-rushiranpise": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Windscribe VPN",
+        "pkg-name": "com.windscribe.vpn",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "AccuWeather-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "AccuWeather",
+        "pkg-name": "com.accuweather.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TheWeatherChannel-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "The Weather Channel",
+        "pkg-name": "com.weather.Weather",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "BetaManiac-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Beta Maniac",
+        "pkg-name": "it.mirko.beta",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "PocketCasts-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Pocket Casts",
+        "pkg-name": "au.com.shiftyjelly.pocketcasts",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "RAR-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "RAR",
+        "pkg-name": "com.rarlab.rar",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AmazonIndia-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Amazon India",
+        "pkg-name": "in.amazon.mShop.android.shopping",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Calm-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Calm",
+        "pkg-name": "com.calm.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "BluetoothKeyboardAndMouse-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Bluetooth Keyboard & Mouse",
+        "pkg-name": "io.appground.blek",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "SendFilesToTV-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Send Files to TV",
+        "pkg-name": "com.yablio.sendfilestotv",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AdobeScan-rushiranpise": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Adobe Scan",
+        "pkg-name": "com.adobe.scan.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Citymapper-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Citymapper",
+        "pkg-name": "com.citymapper.app.release",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "AmazonShopping-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Amazon Shopping",
+        "pkg-name": "com.amazon.mShop.android.shopping",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Termius-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Termius",
+        "pkg-name": "com.server.auditor.ssh.client",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "YouTubeMusic-Morphe": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTubeMusic-Morphe-Experimental": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "variant": "Experimental",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+        "arch": "both",
+        "build-mode": "both",
+        "version": "exp"
+      }
+    },
+    "YouTube-Morphe": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTube-Morphe-Experimental": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "variant": "Experimental",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+        "arch": "both",
+        "build-mode": "both",
+        "version": "exp"
+      }
+    }
+  },
+  "beta": {
+    "YouTubeMusic-Morphe": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTubeMusic-Morphe-Experimental": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "variant": "Experimental",
+        "app-name": "YouTube Music",
+        "pkg-name": "com.google.android.apps.youtube.music",
+        "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
+        "arch": "both",
+        "build-mode": "both",
+        "version": "exp"
+      }
+    },
+    "YouTube-Morphe": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "YouTube-Morphe-Experimental": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "variant": "Experimental",
+        "app-name": "YouTube",
+        "pkg-name": "com.google.android.youtube",
+        "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
+        "arch": "both",
+        "build-mode": "both",
+        "version": "exp"
+      }
+    }
+  }
 }
