@@ -5,6 +5,9 @@
 "release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
 "size": 119291734
 },
+"release/amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
+"size": 139378366
+},
 "release/calm-rushiranpise-v6.102-arm-v7a.apk": {
 "size": 81857203
 },
@@ -22,6 +25,9 @@
 },
 "release/facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
 "size": 131563549
+},
+"release/facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
+"size": 135879199
 },
 "release/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
 "size": 132318879
@@ -88,6 +94,9 @@
 },
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
+},
+"release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
+"size": 142740102
 },
 "release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
 "size": 101591672
@@ -170,11 +179,17 @@
 "release/reddit-adobo-v2026.47.0-arm64-v8a.apk": {
 "size": 91752672
 },
+"release/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip": {
+"size": 137807738
+},
 "release/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
 "size": 89905828
 },
 "release/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
 "size": 94570446
+},
+"release/reddit-morphe-module-v2026.40.0-arm64-v8a.zip": {
+"size": 141801561
 },
 "release/reddit-morphe-v2026.40.0-arm-v7a.apk": {
 "size": 90160618
