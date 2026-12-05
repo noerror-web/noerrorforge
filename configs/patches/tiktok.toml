@@ -1,4 +1,5 @@
 [TikTok-hushfeed]
+arch = "all"
 enabled = true
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
@@ -13,6 +14,7 @@ excluded-patches = "'Remove unused language packs' 'Change app name'"
 preferred-format = "apk"
 
 [TikTok-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
@@ -25,6 +27,7 @@ apkpure-dlurl = "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically"
 apkcombo-dlurl = "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
 
 [TikTok-icysymmetra]
+arch = "all"
 enabled = true
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
@@ -37,6 +40,7 @@ apkpure-dlurl = "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically"
 apkcombo-dlurl = "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
 
 [TikTok-kveld9]
+arch = "all"
 enabled = true
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"

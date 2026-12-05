@@ -1,4 +1,5 @@
 [Meesho-debakarr]
+arch = "all"
 enabled = true
 pkg-name = "com.meesho.supply"
 app-name = "Meesho"
@@ -9,6 +10,7 @@ excluded-patches = "'Install alongside original'"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/meesho/meesho-shopping"
 
 [Flipkart-debakarr]
+arch = "all"
 enabled = true
 pkg-name = "com.flipkart.android"
 app-name = "Flipkart"

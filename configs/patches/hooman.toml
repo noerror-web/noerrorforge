@@ -2,6 +2,7 @@ patches-source = "arandomhooman/hoomans-morphe-patches"
 brand = "hooman"
 
 [BatteryGuru-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.paget96.batteryguru"
 app-name = "Battery Guru"
@@ -9,6 +10,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/paget96/battery-guru-health-sav
 uptodown-dlurl = "https://battery-guru.en.uptodown.com/android"
 
 [MoneyManager-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.realbyteapps.moneymanagerfree"
 app-name = "Money Manager"
@@ -34,6 +36,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/adobe-acrobat"
 uptodown-dlurl = "https://adobe-reader.en.uptodown.com/android"
 
 [InShot-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.camerasideas.instashot"
 app-name = "InShot"
@@ -41,6 +44,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/inshot-inc/inshot-video-editor-
 uptodown-dlurl = "https://inshot-editor.en.uptodown.com/android"
 
 [Todoist-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.todoist"
 app-name = "Todoist"
@@ -49,6 +53,7 @@ apkpure-dlurl = "https://apkpure.com/todoist-to-do-list-planner/com.todoist"
 apkcombo-dlurl = "https://apkcombo.com/todoist/com.todoist"
 
 [Tumblr-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.tumblr"
 app-name = "Tumblr"

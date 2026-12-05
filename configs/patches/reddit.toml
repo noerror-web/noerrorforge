@@ -1,4 +1,5 @@
 [Reddit-Morphe]
+arch = "all"
 enabled = true
 pkg-name = "com.reddit.frontpage"
 app-name = "Reddit"
@@ -13,6 +14,7 @@ apkcombo-dlurl = "https://apkcombo.com/reddit/com.reddit.frontpage"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.reddit.frontpage"
 
 [Reddit-Morphe-Experimental]
+arch = "all"
 enabled = true
 pkg-name = "com.reddit.frontpage"
 app-name = "Reddit"
@@ -28,6 +30,7 @@ apkpure-dlurl = "https://apkpure.com/reddit-app/com.reddit.frontpage"
 apkcombo-dlurl = "https://apkcombo.com/reddit/com.reddit.frontpage"
 
 [Reddit-adobo]
+arch = "all"
 enabled = true
 pkg-name = "com.reddit.frontpage"
 app-name = "Reddit"

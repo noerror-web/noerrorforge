@@ -1,4 +1,5 @@
 [GooglePhone-hooman]
+arch = "all"
 enabled = true
 pkg-name = "com.google.android.dialer"
 app-name = "Google Phone"
@@ -11,6 +12,7 @@ apkpure-dlurl = "https://apkpure.com/phone-by-google-app/com.google.android.dial
 apkcombo-dlurl = "https://apkcombo.com/google-phone/com.google.android.dialer"
 
 [GooglePhone-balu100]
+arch = "all"
 enabled = true
 pkg-name = "com.google.android.dialer"
 app-name = "Google Phone"

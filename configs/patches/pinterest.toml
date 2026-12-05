@@ -1,4 +1,5 @@
 [Pinterest-binarymend]
+arch = "all"
 enabled = true
 pkg-name = "com.pinterest"
 app-name = "Pinterest"
@@ -9,6 +10,7 @@ uptodown-dlurl = "https://pinterest.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/pinterest/com.pinterest"
 
 [Pinterest-browzomje]
+arch = "all"
 enabled = true
 pkg-name = "com.pinterest"
 app-name = "Pinterest"

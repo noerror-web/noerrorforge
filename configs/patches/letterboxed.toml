@@ -1,4 +1,5 @@
 [Letterboxd-mvaishak]
+arch = "all"
 enabled = true
 pkg-name = "com.letterboxd.letterboxd"
 app-name = "Letterboxd"
@@ -11,6 +12,7 @@ apkpure-dlurl = "https://apkpure.com/letterboxd/com.letterboxd.letterboxd"
 apkcombo-dlurl = "https://apkcombo.com/letterboxd/com.letterboxd.letterboxd"
 
 [Letterboxd-mvaishak-MaterialYou]
+arch = "all"
 enabled = true
 pkg-name = "com.letterboxd.letterboxd"
 app-name = "Letterboxd"

@@ -3,6 +3,7 @@ patches-version = "both"
 brand = "liongalahad"
 
 [Nuvio-liongalahad-AndroidTV]
+arch = "all"
 enabled = true
 pkg-name = "com.nuvio.tv"
 app-name = "Nuvio"
@@ -13,6 +14,7 @@ github-dlurl = "https://github.com/NuvioMedia/NuvioTV"
 github-regex = 'app-full-universal-release\.apk'
 
 [Nuvio-liongalahad-AndroidTV-Clone]
+arch = "all"
 enabled = true
 pkg-name = "com.nuvio.tv"
 app-name = "Nuvio"

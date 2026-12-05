@@ -11,6 +11,7 @@ apkpure-dlurl = "https://apkpure.com/facebook-app/com.facebook.katana"
 apkcombo-dlurl = "https://apkcombo.com/facebook/com.facebook.katana"
 
 [Facebook-andrewliang25]
+arch = "all"
 enabled = true
 pkg-name = "com.facebook.katana"
 app-name = "Facebook"
@@ -23,6 +24,7 @@ apkpure-dlurl = "https://apkpure.com/facebook-app/com.facebook.katana"
 apkcombo-dlurl = "https://apkcombo.com/facebook/com.facebook.katana"
 
 [Facebook-HushFacebook]
+arch = "all"
 enabled = true
 pkg-name = "com.facebook.katana"
 app-name = "Facebook"
@@ -35,6 +37,7 @@ apkpure-dlurl = "https://apkpure.com/facebook-app/com.facebook.katana"
 apkcombo-dlurl = "https://apkcombo.com/facebook/com.facebook.katana"
 
 [Facebook-HushFacebook-MaterialYou]
+arch = "all"
 enabled = true
 pkg-name = "com.facebook.katana"
 app-name = "Facebook"
@@ -48,6 +51,7 @@ apkpure-dlurl = "https://apkpure.com/facebook-app/com.facebook.katana"
 apkcombo-dlurl = "https://apkcombo.com/facebook/com.facebook.katana"
 
 [Facebook-DeVanced]
+arch = "all"
 enabled = true
 pkg-name = "com.facebook.katana"
 app-name = "Facebook"

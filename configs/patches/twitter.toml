@@ -1,4 +1,5 @@
 [Twitter-Piko]
+arch = "all"
 enabled = true
 pkg-name = "com.twitter.android"
 app-name = "Twitter"
@@ -11,6 +12,7 @@ uptodown-dlurl = "https://twitter.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/x-formerly-twitter/com.twitter.android"
 
 [Twitter-Piko-MaterialYou]
+arch = "all"
 enabled = true
 pkg-name = "com.twitter.android"
 app-name = "Twitter"
@@ -25,6 +27,7 @@ uptodown-dlurl = "https://twitter.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/x-formerly-twitter/com.twitter.android"
 
 [Twitter-Piko-NewX]
+arch = "all"
 enabled = true
 pkg-name = "com.twitter.android"
 app-name = "Twitter"

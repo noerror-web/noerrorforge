@@ -2,6 +2,7 @@ patches-source = "hxreborn/morphe-patches"
 brand = "hxreborn"
 
 [Showly-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "com.michaldrabik.showly2"
 app-name = "Showly"
@@ -11,6 +12,7 @@ apkpure-dlurl = "https://apkpure.com/showly-track-tv-shows-movie/com.michaldrabi
 apkcombo-dlurl = "https://apkcombo.com/showly-track-shows-movies/com.michaldrabik.showly2"
 
 [AtvTools-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "dev.vodik7.atvtools"
 app-name = "atvTools"
@@ -18,6 +20,7 @@ apkpure-dlurl = "https://apkpure.com/atvtools/dev.vodik7.atvtools"
 apkcombo-dlurl = "https://apkcombo.com/atvtools/dev.vodik7.atvtools"
 
 [PocketWhip-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "com.greenstone.pocketwhip"
 app-name = "Pocket Whip"
@@ -26,6 +29,7 @@ apkpure-dlurl = "https://apkpure.com/pocket-whip-original-whip-app/com.greenston
 apkcombo-dlurl = "https://apkcombo.com/pocket-whip-original-whip-app/com.greenstone.pocketwhip"
 
 [Terabox-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "com.dubox.drive"
 app-name = "TeraBox"
@@ -35,6 +39,7 @@ apkpure-dlurl = "https://apkpure.com/terabox-1tb-cloud-ai-space-app/com.dubox.dr
 apkcombo-dlurl = "https://apkcombo.com/terabox/com.dubox.drive"
 
 [ProtonPass-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "proton.android.pass"
 app-name = "Proton Pass"

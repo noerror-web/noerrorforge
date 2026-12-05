@@ -1,4 +1,5 @@
 [ProtonVPN-hoodles]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonvpn.android"
 app-name = "Proton VPN"
@@ -9,6 +10,7 @@ uptodown-dlurl = "https://protonvpn.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
 
 [ProtonVPN-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonvpn.android"
 app-name = "Proton VPN"
@@ -19,6 +21,7 @@ uptodown-dlurl = "https://protonvpn.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
 
 [ProtonVPN-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonvpn.android"
 app-name = "Proton VPN"

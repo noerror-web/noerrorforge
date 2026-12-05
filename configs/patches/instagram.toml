@@ -1,4 +1,5 @@
 [Instagram-Aunali321]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -9,6 +10,7 @@ uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
 
 [Instagram-brosssh]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -20,6 +22,7 @@ uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.instagram.android"
 
 [Instagram-brosssh-Clone]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -33,6 +36,7 @@ uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.instagram.android"
 
 [Instagram-InstaFel]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -44,6 +48,7 @@ dpi = "480dpi nodpi anydpi auto"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
 
 [Instagram-InstaFel-Clone]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -82,6 +87,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
 uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 
 [Instagram-HushGram]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"
@@ -94,6 +100,7 @@ uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.instagram.android"
 
 [Instagram-HushGram-Clone]
+arch = "all"
 enabled = true
 pkg-name = "com.instagram.android"
 app-name = "Instagram"

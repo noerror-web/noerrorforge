@@ -1,4 +1,5 @@
 [CapCut-riky]
+arch = "all"
 enabled = true
 pkg-name = "com.lemon.lvoverseas"
 app-name = "CapCut"
@@ -9,6 +10,7 @@ uptodown-dlurl = "https://viamaker.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/capcut-video-editor/com.lemon.lvoverseas"
 
 [CapCut-durgesh0505]
+arch = "all"
 enabled = true
 pkg-name = "com.lemon.lvoverseas"
 app-name = "CapCut"

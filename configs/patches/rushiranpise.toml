@@ -2,6 +2,7 @@ patches-source = "rushiranpise/morphe-patches"
 brand = "rushiranpise"
 
 [Cloudflare-WARP-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.cloudflare.onedotonedotonedotone"
 app-name = "Cloudflare WARP"
@@ -36,6 +37,7 @@ uptodown-dlurl = "https://windscribe.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/windscribe/com.windscribe.vpn"
 
 [AccuWeather-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.accuweather.android"
 app-name = "AccuWeather"
@@ -45,6 +47,7 @@ apkpure-dlurl = "https://apkpure.com/accuweather-weather-radar/com.accuweather.a
 apkcombo-dlurl = "https://apkcombo.com/accuweather/com.accuweather.android"
 
 [TheWeatherChannel-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.weather.Weather"
 app-name = "The Weather Channel"
@@ -54,6 +57,7 @@ apkpure-dlurl = "https://apkpure.com/the-weather-channel-radar/com.weather.Weath
 apkcombo-dlurl = "https://apkcombo.com/the-weather-channel/com.weather.Weather"
 
 [BetaManiac-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "it.mirko.beta"
 app-name = "Beta Maniac"
@@ -61,6 +65,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/mirko-dimartino/beta-maniac-lif
 uptodown-dlurl = "https://beta-maniac.en.uptodown.com/android"
 
 [PocketCasts-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "au.com.shiftyjelly.pocketcasts"
 app-name = "Pocket Casts"
@@ -69,6 +74,7 @@ uptodown-dlurl = "https://pocket-casts-podcast-player.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/pocket-casts/au.com.shiftyjelly.pocketcasts"
 
 [RAR-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.rarlab.rar"
 app-name = "RAR"
@@ -78,6 +84,7 @@ apkpure-dlurl = "https://apkpure.com/rar-extractor-manager/com.rarlab.rar"
 apkcombo-dlurl = "https://apkcombo.com/rar/com.rarlab.rar"
 
 [AmazonIndia-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "in.amazon.mShop.android.shopping"
 app-name = "Amazon India"
@@ -87,6 +94,7 @@ apkpure-dlurl = "https://apkpure.com/amazon-india-shop-pay-minitv/in.amazon.mSho
 apkcombo-dlurl = "https://apkcombo.com/amazon-india-shopping/in.amazon.mShop.android.shopping"
 
 [Calm-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.calm.android"
 app-name = "Calm"
@@ -96,6 +104,7 @@ apkpure-dlurl = "https://apkpure.com/calm-sleep-meditate-relax/com.calm.android"
 apkcombo-dlurl = "https://apkcombo.com/calm/com.calm.android"
 
 [BluetoothKeyboardAndMouse-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "io.appground.blek"
 app-name = "Bluetooth Keyboard & Mouse"
@@ -105,6 +114,7 @@ apkpure-dlurl = "https://apkpure.com/bluetooth-keyboard-mouse/io.appground.blek"
 apkcombo-dlurl = "https://apkcombo.com/bluetooth-keyboard-mouse/io.appground.blek"
 
 [SendFilesToTV-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.yablio.sendfilestotv"
 app-name = "Send Files to TV"
@@ -123,6 +133,7 @@ uptodown-dlurl = "https://adobe-scan.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/adobe-scan/com.adobe.scan.android"
 
 [Citymapper-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.citymapper.app.release"
 app-name = "Citymapper"
@@ -132,6 +143,7 @@ apkpure-dlurl = "https://apkpure.com/citymapper/com.citymapper.app.release"
 apkcombo-dlurl = "https://apkcombo.com/citymapper/com.citymapper.app.release"
 
 [AmazonShopping-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.amazon.mShop.android.shopping"
 app-name = "Amazon Shopping"
@@ -141,6 +153,7 @@ apkpure-dlurl = "https://apkpure.com/amazon-shopping/com.amazon.mShop.android.sh
 apkcombo-dlurl = "https://apkcombo.com/amazon-shopping/com.amazon.mShop.android.shopping"
 
 [Termius-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "com.server.auditor.ssh.client"
 app-name = "Termius"

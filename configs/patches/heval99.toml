@@ -1,4 +1,5 @@
 [FairEmail-heval99]
+arch = "all"
 enabled = true
 pkg-name = "eu.faircode.email"
 app-name = "FairEmail"
@@ -10,6 +11,7 @@ apkpure-dlurl = "https://apkpure.com/fairemail-privacy-aware-email/eu.faircode.e
 apkcombo-dlurl = "https://apkcombo.com/fairemail-privacy-aware-email/eu.faircode.email"
 
 [Sofascore-heval99]
+arch = "all"
 enabled = true
 pkg-name = "com.sofascore.results"
 app-name = "Sofascore"

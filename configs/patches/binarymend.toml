@@ -2,6 +2,7 @@ patches-source = "binarymend/morphe-patches"
 brand = "binarymend"
 
 [Symfonium-binarymend]
+arch = "all"
 enabled = true
 pkg-name = "app.symfonik.music.player"
 app-name = "Symfonium"
@@ -10,6 +11,7 @@ uptodown-dlurl = "https://symfonium.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/app.symfonik.music.player"
 
 [CalcNote-binarymend]
+arch = "all"
 enabled = true
 pkg-name = "com.appumstudios.calcnote"
 app-name = "CalcNote"

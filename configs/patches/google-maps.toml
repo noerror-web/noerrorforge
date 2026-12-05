@@ -1,4 +1,5 @@
 [GoogleMaps-bearinmindcat]
+arch = "all"
 enabled = true
 pkg-name = "com.google.android.apps.maps"
 app-name = "Google Maps"
@@ -13,6 +14,7 @@ apkpure-dlurl = "https://apkpure.com/google-maps-app/com.google.android.apps.map
 apkcombo-dlurl = "https://apkcombo.com/google-maps/com.google.android.apps.maps"
 
 [GoogleMaps-bearinmindcat-UnGoogled]
+arch = "all"
 enabled = true
 pkg-name = "com.google.android.apps.maps"
 app-name = "Google Maps"
@@ -25,6 +27,7 @@ apkpure-dlurl = "https://apkpure.com/google-maps-app/com.google.android.apps.map
 apkcombo-dlurl = "https://apkcombo.com/google-maps/com.google.android.apps.maps"
 
 [GoogleMaps-bearinmindcat-UnGoogled-MicroG]
+arch = "all"
 enabled = true
 pkg-name = "com.google.android.apps.maps"
 app-name = "Google Maps"

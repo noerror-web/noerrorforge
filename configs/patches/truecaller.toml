@@ -1,4 +1,5 @@
 [Truecaller-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.truecaller"
 app-name = "Truecaller"
@@ -11,6 +12,7 @@ uptodown-dlurl = "https://truecaller.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
 
 [Truecaller-bufferk]
+arch = "all"
 enabled = true
 pkg-name = "com.truecaller"
 app-name = "Truecaller"
@@ -23,6 +25,7 @@ uptodown-dlurl = "https://truecaller.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
 
 [Truecaller-heval99]
+arch = "all"
 enabled = true
 pkg-name = "com.truecaller"
 app-name = "Truecaller"

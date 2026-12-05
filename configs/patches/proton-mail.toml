@@ -1,4 +1,5 @@
 [ProtonMail-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonmail.android"
 app-name = "Proton Mail"
@@ -11,6 +12,7 @@ apkcombo-dlurl = "https://apkcombo.com/proton-mail/ch.protonmail.android"
 archive-dlurl = "https://archive.org/download/geologically/apks/ch.protonmail.android"
 
 [ProtonMail-SatanMerde]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonmail.android"
 app-name = "Proton Mail"
@@ -23,6 +25,7 @@ apkcombo-dlurl = "https://apkcombo.com/proton-mail/ch.protonmail.android"
 archive-dlurl = "https://archive.org/download/geologically/apks/ch.protonmail.android"
 
 [ProtonMail-dhrubonai]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonmail.android"
 app-name = "Proton Mail"
@@ -35,6 +38,7 @@ apkcombo-dlurl = "https://apkcombo.com/proton-mail/ch.protonmail.android"
 archive-dlurl = "https://archive.org/download/geologically/apks/ch.protonmail.android"
 
 [ProtonMail-rushiranpise]
+arch = "all"
 enabled = true
 pkg-name = "ch.protonmail.android"
 app-name = "Proton Mail"

@@ -3,6 +3,7 @@ patches-source-host = "gitlab"
 brand = "Paresh"
 
 [Cricbuzz-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.cricbuzz.android"
 app-name = "Cricbuzz"
@@ -12,6 +13,7 @@ apkpure-dlurl = "https://apkpure.com/cricbuzz-live-cricket-scores/com.cricbuzz.a
 apkcombo-dlurl = "https://apkcombo.com/cricbuzz/com.cricbuzz.android"
 
 [LuminaWallpapers-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.lumina.wallpapers"
 app-name = "Lumina Wallpapers"
@@ -20,6 +22,7 @@ apkpure-dlurl = "https://apkpure.com/lumina-wallpapers/com.lumina.wallpapers"
 apkcombo-dlurl = "https://apkcombo.com/lumina-wallpapers/com.lumina.wallpapers"
 
 [Eyecon-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.eyecon.global"
 app-name = "Eyecon"
@@ -29,6 +32,7 @@ apkpure-dlurl = "https://apkpure.com/eyecon-caller-id-spam-block/com.eyecon.glob
 apkcombo-dlurl = "https://apkcombo.com/eyecon/com.eyecon.global"
 
 [TickTick-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.ticktick.task"
 app-name = "TickTick"
@@ -38,6 +42,7 @@ apkpure-dlurl = "https://apkpure.com/ticktick-to-do-list-calendar/com.ticktick.t
 apkcombo-dlurl = "https://apkcombo.com/ticktick/com.ticktick.task"
 
 [Fing-Paresh]
+arch = "all"
 enabled = true
 pkg-name = "com.overlook.android.fing"
 app-name = "Fing"

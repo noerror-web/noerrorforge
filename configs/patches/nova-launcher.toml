@@ -1,4 +1,5 @@
 [NovaLauncher-hoodles]
+arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"
@@ -12,6 +13,7 @@ apkcombo-dlurl = "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw
 apkpure-dlurl = "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
 
 [NovaLauncher-hyzor]
+arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"
@@ -25,6 +27,7 @@ apkcombo-dlurl = "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw
 apkpure-dlurl = "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
 
 [NovaLauncher-springfurst]
+arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"

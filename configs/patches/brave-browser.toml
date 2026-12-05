@@ -1,4 +1,5 @@
 [BraveBrowser-dh6k-Beta]
+arch = "all"
 enabled = true
 pkg-name = "com.brave.browser_beta"
 app-name = "Brave Browser"
@@ -13,6 +14,7 @@ github-dlurl = "https://github.com/brave/brave-browser"
 github-regex = 'arm64-v8a: BraveMonoarm64\.apk | arm-v7a: BraveMonoarm\.apk'
 
 [BraveBrowser-dh6k-Nightly]
+arch = "all"
 enabled = true
 pkg-name = "com.brave.browser_nightly"
 app-name = "Brave Browser"
@@ -27,6 +29,7 @@ github-dlurl = "https://github.com/brave/brave-browser"
 github-regex = 'arm64-v8a: BraveMonoarm64\.apk | arm-v7a: BraveMonoarm\.apk'
 
 [BraveBrowser-kveld9]
+arch = "all"
 enabled = true
 pkg-name = "com.brave.browser"
 app-name = "Brave Browser"
@@ -40,6 +43,7 @@ github-dlurl = "https://github.com/brave/brave-browser"
 github-regex = 'arm64-v8a: BraveMonoarm64\.apk | arm-v7a: BraveMonoarm\.apk'
 
 [BraveBrowser-heval99]
+arch = "all"
 enabled = true
 pkg-name = "com.brave.browser"
 app-name = "Brave Browser"

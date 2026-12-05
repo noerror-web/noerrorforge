@@ -1,4 +1,5 @@
 [Twitch-hooman]
+arch = "all"
 enabled = true
 pkg-name = "tv.twitch.android.app"
 app-name = "Twitch"
@@ -9,6 +10,7 @@ uptodown-dlurl = "https://twitch.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/twitch-livestream-multiplayer-games-esports-app/tv.twitch.android.app"
 
 [Twitch-Lurk]
+arch = "all"
 enabled = true
 pkg-name = "tv.twitch.android.app"
 app-name = "Twitch"

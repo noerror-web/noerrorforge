@@ -1,4 +1,5 @@
 [AliExpress-Quantro100]
+arch = "all"
 enabled = true
 pkg-name = "com.alibaba.aliexpresshd"
 app-name = "AliExpress"
@@ -11,6 +12,7 @@ apkpure-dlurl = "https://apkpure.com/aliexpress/com.alibaba.aliexpresshd"
 apkcombo-dlurl = "https://apkcombo.com/aliexpress-shopping-app/com.alibaba.aliexpresshd"
 
 [AliExpress-hxreborn]
+arch = "all"
 enabled = true
 pkg-name = "com.alibaba.aliexpresshd"
 app-name = "AliExpress"

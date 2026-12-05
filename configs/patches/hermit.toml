@@ -1,4 +1,5 @@
 [Hermit-Lain]
+arch = "all"
 enabled = true
 pkg-name = "com.chimbori.hermitcrab"
 app-name = "Hermit"
@@ -11,6 +12,7 @@ apkpure-dlurl = "https://apkpure.com/hermit-%E2%80%94-lite-apps-browser/com.chim
 apkcombo-dlurl = "https://apkcombo.com/hermit-lite-apps-browser/com.chimbori.hermitcrab"
 
 [Hermit-mwbra130]
+arch = "all"
 enabled = true
 pkg-name = "com.chimbori.hermitcrab"
 app-name = "Hermit"

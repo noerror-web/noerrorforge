@@ -12,6 +12,7 @@ uptodown-dlurl = "https://opnemer.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.google.android.apps.recorder"
 
 [MicrosoftLens-DeVanced]
+arch = "all"
 enabled = true
 pkg-name = "com.microsoft.office.officelens"
 app-name = "Microsoft Lens"
@@ -19,6 +20,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/microsoft-corporation/office-le
 uptodown-dlurl = "https://office-lens.en.uptodown.com/android"
 
 [Photomath-DeVanced]
+arch = "all"
 enabled = true
 pkg-name = "com.microblink.photomath"
 app-name = "Photomath"
@@ -26,6 +28,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photomath"
 uptodown-dlurl = "https://photomath.en.uptodown.com/android"
 
 [Viber-DeVanced]
+arch = "all"
 enabled = true
 pkg-name = "com.viber.voip"
 app-name = "Viber"
@@ -33,6 +36,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/viber-media-s-a-r-l/viber"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.viber.voip"
 
 [Strava-DeVanced]
+arch = "all"
 enabled = true
 pkg-name = "com.strava"
 app-name = "Strava"

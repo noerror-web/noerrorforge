@@ -1,4 +1,5 @@
 [Discord-revenge]
+arch = "all"
 enabled = true
 pkg-name = "com.discord"
 app-name = "Discord"
@@ -10,6 +11,7 @@ uptodown-dlurl = "https://discord-chat-for-gamers.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/discord/com.discord"
 
 [Discord-rain]
+arch = "all"
 enabled = true
 pkg-name = "com.discord"
 app-name = "Discord"
