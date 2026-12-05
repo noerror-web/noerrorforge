@@ -1,1 +1,11 @@
-{}
+{
+  "MorpheApp/morphe-patches": {
+    "beta": "v2.5.0-dev.12",
+    "beta_date": "2026-12-04T07:33:28Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "MorpheApp/morphe-patches",
+    "stable": "v2.5.0",
+    "stable_date": "2026-12-04T08:52:51Z"
+  }
+}

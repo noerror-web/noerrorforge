@@ -1,1 +1,26 @@
-{}
+{
+  "YouTube-Morphe": {
+    "keys": [
+      "YouTube-Morphe"
+    ],
+    "version": "21.49.124"
+  },
+  "YouTube-Morphe-Experimental": {
+    "keys": [
+      "YouTube-Morphe-Experimental"
+    ],
+    "version": "21.49.124"
+  },
+  "YouTubeMusic-Morphe": {
+    "keys": [
+      "YouTubeMusic-Morphe"
+    ],
+    "version": "9.47.53"
+  },
+  "YouTubeMusic-Morphe-Experimental": {
+    "keys": [
+      "YouTubeMusic-Morphe-Experimental"
+    ],
+    "version": "9.47.53"
+  }
+}
