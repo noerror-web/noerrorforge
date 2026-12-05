@@ -26,8 +26,14 @@
 "release/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk": {
 "size": 212893213
 },
+"release/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
+"size": 221885423
+},
 "release/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk": {
 "size": 131407655
+},
+"release/discord-venus-v351.11-Stable-all.apk": {
+"size": 260595732
 },
 "release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
 "size": 59172661
@@ -62,6 +68,12 @@
 "release/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
 "size": 109100471
 },
+"release/google-photos-akashsriram-module-v8.3.0.1032258758-arm64-v8a.zip": {
+"size": 259219024
+},
+"release/google-photos-akashsriram-module-v8.3.0.1034681970-arm64-v8a.zip": {
+"size": 259266671
+},
 "release/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk": {
 "size": 133983443
 },
@@ -79,6 +91,9 @@
 },
 "release/google-photos-akashsriram-v8.3.0.1034681970-arm64-v8a.apk": {
 "size": 133370956
+},
+"release/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
+"size": 266043675
 },
 "release/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk": {
 "size": 127073410
