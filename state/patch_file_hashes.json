@@ -13,6 +13,13 @@
       "tv.pluto.android": "acd0c0ffef0b29f75340794d46e0e1c9"
     }
   },
+  "andrewliang25/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.facebook.katana": "68e1649d46a27a862757bc2d355c05ed",
+      "shared": "b31e48f28e09284c8b8d893819c8041f"
+    }
+  },
   "arandomhooman/hoomans-morphe-patches": {
     "beta": {},
     "stable": {
@@ -35,6 +42,18 @@
       "shared": "1c29accc9255fcf425f6651eea76d7d3"
     }
   },
+  "bholeykabhakt/revanced-patches-xtra": {
+    "beta": {},
+    "stable": {
+      "com.backdrops.wallpapers": "02cd8a6f18436bdd7416defc6cda5fdf",
+      "com.llamalab.automate": "46f9ae5dbc2d89001ee8ef942dd0df7b",
+      "com.nis.app": "7579169a8cba7caa03d7af656a4dabdc",
+      "com.ttxapps.autosync": "2d05a57e15dd4feca6f866eeeefc996a",
+      "com.vpn.free.hotspot.secure.vpnify": "856ba8ed46cc8a6989c1e46d18bc9f6f",
+      "org.zwanoo.android.speedtest": "186865b3c25d8ea205ef3181752f0805",
+      "shared": "534a39f58ffa5c0e39e4dea73fec7709"
+    }
+  },
   "brosssh/morphe-patches": {
     "beta": {
       "com.instagram.android": "c964a1c3f7d643bebcb3c27e4b86487c",
@@ -55,6 +74,17 @@
       "shared": "0a00b99b1db2284e02de7fc0da0a6b5d"
     }
   },
+  "hxreborn/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.dubox.drive": "8b6933a5ba4a5dd0f0902af2f65203b7",
+      "com.greenstone.pocketwhip": "209601d355e45d5abd75743dad4547f8",
+      "com.michaldrabik.showly2": "d0d39e21738e50eeac1e56b5bdd6d294",
+      "dev.vodik7.atvtools": "cba28e3293a28fb3b03ffe9314aec102",
+      "proton.android.pass": "20d25c3969c35fd0b2338364cf63ae1d",
+      "shared": "3dbf3700e1a585947480189e505bb78b"
+    }
+  },
   "instafel/pc-rel": {
     "beta": {},
     "stable": {}
@@ -69,9 +99,9 @@
   },
   "morpheapp/morphe-patches": {
     "beta": {
-      "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
-      "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
-      "shared": "62c3208c5c00e15c74714d1564e62458"
+      "com.google.android.apps.youtube.music": "3c1a01737e620c9b04cc23fc63ec65c9",
+      "com.google.android.youtube": "cf59bde8665375b65fb50a0d787c4dcd",
+      "shared": "5e9ef777a6b4a9fbe22357d872d73fc5"
     },
     "stable": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
@@ -96,6 +126,18 @@
       "shared": "5b84fc998e5bc59f64763778f064cd4f"
     }
   },
+  "rookieenough/de-vanced": {
+    "beta": {},
+    "stable": {
+      "com.facebook.katana": "b0a3ce4af6ea682fb6a1b961a8370e56",
+      "com.google.android.apps.recorder": "ac552c389be29dcef7600eb5ab2e805f",
+      "com.microblink.photomath": "896ec12a4703bf5ae14a7750fa88a292",
+      "com.microsoft.office.officelens": "227ee82134b4259946a2102d4cf290ff",
+      "com.strava": "31302586ae06146266deded74bff2e24",
+      "com.viber.voip": "701e7b5fb3c3fb63a2bdf9d94d2abf6b",
+      "shared": "000ed412b45c4b7d4426526af53cfa9e"
+    }
+  },
   "rushiranpise/morphe-patches": {
     "beta": {},
     "stable": {
@@ -117,6 +159,20 @@
       "it.mirko.beta": "11406f13d03be74117db959c5b2559f6",
       "org.hola.play": "dfa21e9a6594658071677df882af8676",
       "shared": "3feee68e9fca7acb1461160dc0edc12a"
+    }
+  },
+  "sapitosucio/froggomorphepatches": {
+    "beta": {},
+    "stable": {
+      "com.facebook.katana": "c08748efec6831fb7ca717fce8b0ce31",
+      "shared": "b729f99c591c50dec896494ebca13344"
+    }
+  },
+  "sysadmindoc/hushfacebook": {
+    "beta": {},
+    "stable": {
+      "com.facebook.katana": "dfea02cbe6ee12a66098778ee9a84601",
+      "shared": "114cf962b1bc304ea2a4761dccce426d"
     }
   },
   "sysadmindoc/hushgram": {

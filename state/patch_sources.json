@@ -8,9 +8,18 @@
     "stable": "v2.0.0",
     "stable_date": "2026-03-23T06:50:11Z"
   },
+  "BholeyKaBhakt/revanced-patches-xtra": {
+    "beta": "v2.0.4-dev.1",
+    "beta_date": "2026-05-20T08:17:53Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "BholeyKaBhakt/revanced-patches-xtra",
+    "stable": "v2.17.0",
+    "stable_date": "2026-11-30T11:00:15Z"
+  },
   "MorpheApp/morphe-patches": {
-    "beta": "v2.5.0-dev.12",
-    "beta_date": "2026-12-04T07:33:28Z",
+    "beta": "v2.6.0-dev.1",
+    "beta_date": "2026-12-05T10:50:17Z",
     "blocked": false,
     "host": "github",
     "repo": "MorpheApp/morphe-patches",
@@ -25,6 +34,33 @@
     "repo": "Paresh-Maheshwari/paresh-patches",
     "stable": "v1.20.1",
     "stable_date": "2026-11-01T05:56:32.681Z"
+  },
+  "RookieEnough/De-Vanced": {
+    "beta": "v1.6.6-dev.1",
+    "beta_date": "2026-11-29T14:31:49Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "RookieEnough/De-Vanced",
+    "stable": "v1.6.6",
+    "stable_date": "2026-11-29T15:40:09Z"
+  },
+  "SapitoSucio/FroggoMorphePatches": {
+    "beta": "v1.4.0-dev.2",
+    "beta_date": "2026-09-07T09:40:26Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "SapitoSucio/FroggoMorphePatches",
+    "stable": "v1.2.4",
+    "stable_date": "2026-09-02T22:03:06Z"
+  },
+  "SysAdminDoc/HushFacebook": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "SysAdminDoc/HushFacebook",
+    "stable": "v0.26.0",
+    "stable_date": "2026-11-30T04:42:08Z"
   },
   "SysAdminDoc/HushGram": {
     "beta": "",
@@ -52,6 +88,15 @@
     "repo": "ajstrick81/morphe-androidtv-patches",
     "stable": "v1.63.0",
     "stable_date": "2026-12-03T17:28:02Z"
+  },
+  "andrewliang25/morphe-patches": {
+    "beta": "v4.3.0-dev.2",
+    "beta_date": "2026-12-05T10:44:31Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "andrewliang25/morphe-patches",
+    "stable": "v4.3.0",
+    "stable_date": "2026-12-05T11:22:23Z"
   },
   "arandomhooman/hoomans-morphe-patches": {
     "beta": "v1.44.0-dev.4",
@@ -88,6 +133,15 @@
     "repo": "hoo-dles/morphe-patches",
     "stable": "",
     "stable_date": ""
+  },
+  "hxreborn/morphe-patches": {
+    "beta": "v1.98.0-dev.3",
+    "beta_date": "2026-12-04T22:49:49Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "hxreborn/morphe-patches",
+    "stable": "v1.97.0",
+    "stable_date": "2026-12-04T07:34:59Z"
   },
   "instafel/pc-rel": {
     "beta": "",

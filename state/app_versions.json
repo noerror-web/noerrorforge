@@ -448,5 +448,125 @@
       "YouTubeMusic-lavinhoque33"
     ],
     "version": "9.47.53"
+  },
+  "AtvTools-hxreborn": {
+    "keys": [
+      "AtvTools-hxreborn"
+    ],
+    "version": "1.3.2"
+  },
+  "Automate-BholeyKaBhakt": {
+    "keys": [
+      "Automate-BholeyKaBhakt"
+    ],
+    "version": "1.51.1"
+  },
+  "Autosync-BholeyKaBhakt": {
+    "keys": [
+      "Autosync-BholeyKaBhakt"
+    ],
+    "version": "8.0.2"
+  },
+  "Backdrops-BholeyKaBhakt": {
+    "keys": [
+      "Backdrops-BholeyKaBhakt"
+    ],
+    "version": "6.6.2"
+  },
+  "Facebook-DeVanced": {
+    "keys": [
+      "Facebook-DeVanced"
+    ],
+    "version": "589.0.0.103.55"
+  },
+  "Facebook-Froggo": {
+    "keys": [
+      "Facebook-Froggo"
+    ],
+    "version": "589.0.0.103.55"
+  },
+  "Facebook-HushFacebook": {
+    "keys": [
+      "Facebook-HushFacebook"
+    ],
+    "version": "589.0.0.103.55"
+  },
+  "Facebook-HushFacebook-MaterialYou": {
+    "keys": [
+      "Facebook-HushFacebook-MaterialYou"
+    ],
+    "version": "589.0.0.103.55"
+  },
+  "Facebook-andrewliang25": {
+    "keys": [
+      "Facebook-andrewliang25"
+    ],
+    "version": "589.0.0.103.55"
+  },
+  "GoogleRecorder-DeVanced": {
+    "keys": [
+      "GoogleRecorder-DeVanced"
+    ],
+    "version": "4.2.20261001.1019894446"
+  },
+  "Inshorts-BholeyKaBhakt": {
+    "keys": [
+      "Inshorts-BholeyKaBhakt"
+    ],
+    "version": "6.13.08"
+  },
+  "MicrosoftLens-DeVanced": {
+    "keys": [
+      "MicrosoftLens-DeVanced"
+    ],
+    "version": "16.0.19628.20008"
+  },
+  "Photomath-DeVanced": {
+    "keys": [
+      "Photomath-DeVanced"
+    ],
+    "version": "8.48.0"
+  },
+  "PocketWhip-hxreborn": {
+    "keys": [
+      "PocketWhip-hxreborn"
+    ],
+    "version": "2.3"
+  },
+  "ProtonPass-hxreborn": {
+    "keys": [
+      "ProtonPass-hxreborn"
+    ],
+    "version": "1.43.0"
+  },
+  "Showly-hxreborn": {
+    "keys": [
+      "Showly-hxreborn"
+    ],
+    "version": "3.73.0"
+  },
+  "Speedtest-BholeyKaBhakt": {
+    "keys": [
+      "Speedtest-BholeyKaBhakt"
+    ],
+    "version": "7.1.5"
+  },
+  "Terabox-hxreborn": {
+    "keys": [
+      "Terabox-hxreborn"
+    ],
+    "version": "4.29.5"
+  },
+  "VPNify-BholeyKaBhakt": {
+    "keys": [
+      "VPNify-BholeyKaBhakt"
+    ],
+    "version": "2.3.1"
+  },
+  "Viber-DeVanced": {
+    "keys": [
+      "Viber-DeVanced"
+    ],
+    "version": "29.6.0.0"
   }
 }

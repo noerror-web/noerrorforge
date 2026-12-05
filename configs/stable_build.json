@@ -1,11 +1,70 @@
 {
   "patches-version": "stable",
+  "Automate-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "com.llamalab.automate",
+    "app-name": "Automate",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/llamalab/automate-llamalab",
+    "uptodown-dlurl": "https://automate-beta.en.uptodown.com/android"
+  },
+  "Speedtest-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "org.zwanoo.android.speedtest",
+    "app-name": "Speedtest",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/ookla/speedtest",
+    "uptodown-dlurl": "https://speedtest-net-mobile.en.uptodown.com/android"
+  },
+  "Autosync-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "com.ttxapps.autosync",
+    "app-name": "Autosync",
+    "arch": "arm64-v8a",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/metactrl/autosync-universal-cloud-sync-and-backup",
+    "uptodown-dlurl": "https://autosync.en.uptodown.com/android"
+  },
+  "Inshorts-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "com.nis.app",
+    "app-name": "Inshorts",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/inshorts-formerly-news-in-shorts/inshorts-news-in-60-words-2",
+    "uptodown-dlurl": "https://inshorts.en.uptodown.com/android"
+  },
+  "VPNify-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "com.vpn.free.hotspot.secure.vpnify",
+    "app-name": "VPNify",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/vpnify/vpnify-unlimited-vpn-proxy",
+    "apkpure-dlurl": "https://apkpure.com/vpnify-unlimited-vpn-proxy/com.vpn.free.hotspot.secure.vpnify",
+    "apkcombo-dlurl": "https://apkcombo.com/vpnify/com.vpn.free.hotspot.secure.vpnify"
+  },
+  "Backdrops-BholeyKaBhakt": {
+    "patches-source": "BholeyKaBhakt/revanced-patches-xtra",
+    "brand": "BholeyKaBhakt",
+    "enabled": true,
+    "pkg-name": "com.backdrops.wallpapers",
+    "app-name": "Backdrops",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/backdrops/backdrops-wallpapers",
+    "uptodown-dlurl": "https://backdrops.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/backdrops-wallpapers/com.backdrops.wallpapers",
+    "apkcombo-dlurl": "https://apkcombo.com/backdrops-wallpapers/com.backdrops.wallpapers"
+  },
   "DisneyPlus-ajstrick81-AndroidTV": {
     "patches-source": "ajstrick81/morphe-androidtv-patches",
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.disney.disneyplus",
     "app-name": "Disney+",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/disney/disney-android-tv",
@@ -17,7 +76,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "arm-v7a",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.amazon.amazonvideo.livingroom",
     "app-name": "Prime Video",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/amazon-mobile-llc/prime-video-android-tv-android-tv",
@@ -29,7 +88,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "arm-v7a",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.amazon.amazonvideo.livingroom",
     "app-name": "Prime Video",
     "sub-variant": "Clone",
@@ -43,7 +102,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.wbd.hbomax",
     "app-name": "HBO Max",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/warnermedia-direct-llc/hbo-max-stream-movies-tv-android-tv",
@@ -55,7 +114,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.peacocktv.peacockandroid",
     "app-name": "Peacock",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/peacock-tv-llc/peacock-tv-android-tv",
@@ -67,7 +126,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.tubitv",
     "app-name": "Tubi",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/tubi-tv/tubi-free-movies-live-tv-android-tv",
@@ -79,7 +138,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.univision.prendetv",
     "app-name": "ViX",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/univision-communications-inc/vix-cine-y-tv-en-espanol-android-tv",
@@ -91,7 +150,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "tv.pluto.android",
     "app-name": "PlutoTV",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/pluto-inc/pluto-tv-android-tv",
@@ -104,13 +163,120 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "arm-v7a",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.netflix.ninja",
     "app-name": "Netflix",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/netflix-inc/netflix-android-tv",
     "uptodown-dlurl": "https://netflix-inc-netflix.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/netflix-android-tv-app/com.netflix.ninja",
     "apkcombo-dlurl": "https://apkcombo.com/netflix-tv/com.netflix.ninja"
+  },
+  "GoogleRecorder-DeVanced": {
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.recorder",
+    "app-name": "Google Recorder",
+    "build-mode": "both",
+    "arch": "arm64-v8a",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/google-recorder/",
+    "uptodown-dlurl": "https://opnemer.en.uptodown.com/android",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.google.android.apps.recorder"
+  },
+  "MicrosoftLens-DeVanced": {
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "enabled": true,
+    "pkg-name": "com.microsoft.office.officelens",
+    "app-name": "Microsoft Lens",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/microsoft-corporation/office-lens",
+    "uptodown-dlurl": "https://office-lens.en.uptodown.com/android"
+  },
+  "Photomath-DeVanced": {
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "enabled": true,
+    "pkg-name": "com.microblink.photomath",
+    "app-name": "Photomath",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/photomath",
+    "uptodown-dlurl": "https://photomath.en.uptodown.com/android"
+  },
+  "Viber-DeVanced": {
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "enabled": true,
+    "pkg-name": "com.viber.voip",
+    "app-name": "Viber",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/viber-media-s-a-r-l/viber",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.viber.voip"
+  },
+  "Strava-DeVanced": {
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "enabled": true,
+    "pkg-name": "com.strava",
+    "app-name": "Strava",
+    "apkcombo-dlurl": "https://apkcombo.com/it/strava/com.strava"
+  },
+  "Facebook-Froggo": {
+    "enabled": true,
+    "pkg-name": "com.facebook.katana",
+    "app-name": "Facebook",
+    "patches-source": "SapitoSucio/FroggoMorphePatches",
+    "brand": "Froggo",
+    "arch": "arm64-v8a",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/facebook",
+    "uptodown-dlurl": "https://facebook.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
+  },
+  "Facebook-andrewliang25": {
+    "enabled": true,
+    "pkg-name": "com.facebook.katana",
+    "app-name": "Facebook",
+    "patches-source": "andrewliang25/morphe-patches",
+    "brand": "andrewliang25",
+    "included-patches": "'[General] AMOLED black theme' '[Reels] Download any reel'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/facebook",
+    "uptodown-dlurl": "https://facebook.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
+  },
+  "Facebook-HushFacebook": {
+    "enabled": true,
+    "pkg-name": "com.facebook.katana",
+    "app-name": "Facebook",
+    "patches-source": "SysAdminDoc/HushFacebook",
+    "brand": "HushFacebook",
+    "included-patches": "'AMOLED black theme'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/facebook",
+    "uptodown-dlurl": "https://facebook.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
+  },
+  "Facebook-HushFacebook-MaterialYou": {
+    "enabled": true,
+    "pkg-name": "com.facebook.katana",
+    "app-name": "Facebook",
+    "patches-source": "SysAdminDoc/HushFacebook",
+    "brand": "HushFacebook",
+    "variant": "Material You",
+    "included-patches": "'Material You theme'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/facebook",
+    "uptodown-dlurl": "https://facebook.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
+  },
+  "Facebook-DeVanced": {
+    "enabled": true,
+    "pkg-name": "com.facebook.katana",
+    "app-name": "Facebook",
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/facebook",
+    "uptodown-dlurl": "https://facebook.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
   "WPSOffice-hoodles": {
     "patches-source": "hoo-dles/morphe-patches",
@@ -302,7 +468,7 @@
   "BatteryGuru-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.paget96.batteryguru",
     "app-name": "Battery Guru",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/paget96/battery-guru-health-saver/",
@@ -311,7 +477,7 @@
   "MoneyManager-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.realbyteapps.moneymanagerfree",
     "app-name": "Money Manager",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/realbyte-inc/money-manager-expense-budget",
@@ -320,7 +486,7 @@
   "AT4KLauncher-hooman-AndroidTV": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.overdevs.at4k",
     "app-name": "AT4K Launcher",
     "variant": "Android TV",
@@ -331,7 +497,7 @@
   "AdobeAcrobat-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.adobe.reader",
     "app-name": "Adobe Acrobat",
     "patch-folder": "acrobat",
@@ -342,7 +508,7 @@
   "InShot-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.camerasideas.instashot",
     "app-name": "InShot",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/inshot-inc/inshot-video-editor-photo-editor",
@@ -351,7 +517,7 @@
   "Todoist-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.todoist",
     "app-name": "Todoist",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/doist/todoist",
@@ -361,7 +527,7 @@
   "Tumblr-hooman": {
     "patches-source": "arandomhooman/hoomans-morphe-patches",
     "brand": "hooman",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.tumblr",
     "app-name": "Tumblr",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/tumblr-inc/tumblr",
@@ -369,8 +535,60 @@
     "apkpure-dlurl": "https://apkpure.com/tumblr-1-for-android-app/com.tumblr",
     "apkcombo-dlurl": "https://apkcombo.com/tumblr/com.tumblr"
   },
-  "Instagram-Aunali321": {
+  "Showly-hxreborn": {
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
     "enabled": true,
+    "pkg-name": "com.michaldrabik.showly2",
+    "app-name": "Showly",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/showly",
+    "uptodown-dlurl": "https://showly-2-0.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/showly-track-tv-shows-movie/com.michaldrabik.showly2",
+    "apkcombo-dlurl": "https://apkcombo.com/showly-track-shows-movies/com.michaldrabik.showly2"
+  },
+  "AtvTools-hxreborn": {
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
+    "enabled": true,
+    "pkg-name": "dev.vodik7.atvtools",
+    "app-name": "atvTools",
+    "apkpure-dlurl": "https://apkpure.com/atvtools/dev.vodik7.atvtools",
+    "apkcombo-dlurl": "https://apkcombo.com/atvtools/dev.vodik7.atvtools"
+  },
+  "PocketWhip-hxreborn": {
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
+    "enabled": true,
+    "pkg-name": "com.greenstone.pocketwhip",
+    "app-name": "Pocket Whip",
+    "uptodown-dlurl": "https://com-greenstone-pocketwhip.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pocket-whip-original-whip-app/com.greenstone.pocketwhip",
+    "apkcombo-dlurl": "https://apkcombo.com/pocket-whip-original-whip-app/com.greenstone.pocketwhip"
+  },
+  "Terabox-hxreborn": {
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
+    "enabled": true,
+    "pkg-name": "com.dubox.drive",
+    "app-name": "TeraBox",
+    "patch-folder": "terabox",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/flextech-inc/terabox-cloud-storage-cloud-backup-data-backup",
+    "apkpure-dlurl": "https://apkpure.com/terabox-1tb-cloud-ai-space-app/com.dubox.drive",
+    "apkcombo-dlurl": "https://apkcombo.com/terabox/com.dubox.drive"
+  },
+  "ProtonPass-hxreborn": {
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
+    "enabled": true,
+    "pkg-name": "proton.android.pass",
+    "app-name": "Proton Pass",
+    "patch-folder": "protonpass",
+    "uptodown-dlurl": "https://proton-pass.en.uptodown.com/android",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/proton-technologies-ag/proton-pass-password-manager",
+    "apkpure-dlurl": "https://apkpure.com/password-manager-proton-pass/proton.android.pass"
+  },
+  "Instagram-Aunali321": {
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "Aunali321/ReVancedExperiments",
@@ -380,7 +598,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-brosssh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "brosssh/morphe-patches",
@@ -390,7 +608,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-brosssh-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "variant": "Clone",
@@ -402,7 +620,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-InstaFel": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -413,7 +631,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-InstaFel-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -425,7 +643,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram"
   },
   "Instagram-Piko": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "crimera/piko",
@@ -436,7 +654,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-Piko-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "sub-variant": "Clone",
@@ -449,7 +667,7 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-HushGram": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -461,7 +679,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-HushGram-Clone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -655,7 +873,7 @@
     "apkpure-dlurl": "https://apkpure.com/termius-modern-ssh-client/com.server.auditor.ssh.client"
   },
   "Telegram-Aunali321-GooglePlay": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -666,7 +884,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
   },
   "Telegram-Aunali321-FOSS": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -677,7 +895,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-version"
   },
   "Telegram-Paresh-FOSS": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -690,7 +908,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/telegram/org.telegram.messenger.web"
   },
   "PlusMessenger-Paresh": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.plus",
     "app-name": "Plus Messenger",
     "patches-source": "Paresh-Maheshwari/paresh-patches",
@@ -702,7 +920,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-rushiranpise-GooglePlay": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -712,7 +930,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
   },
   "Telegram-newuser7171-GooglePlay": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -722,7 +940,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
   },
   "Telegram-newuser7171-FOSS": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -732,7 +950,7 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-version"
   },
   "PlusMessenger-newuser7171": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.plus",
     "app-name": "Plus Messenger",
     "patches-source": "newuser7171/telegram-morphe-patches-",
@@ -743,7 +961,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/plus-messenger/org.telegram.plus"
   },
   "Telegram-HushTelegram-FOSS": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -754,7 +972,7 @@
     "direct-dlurl": "https://telegram.org/dl/android/apk"
   },
   "Telegram-HushTelegram-GooglePlay": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -794,7 +1012,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -837,7 +1055,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
