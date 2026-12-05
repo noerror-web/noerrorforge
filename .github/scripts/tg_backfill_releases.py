@@ -3,7 +3,7 @@
 
 The cloud Bot API refuses anything over 50 MB, and most of this catalogue is
 bigger, so this walks the releases from a runner with open Telegram access and
-uploads over MTProto, `--workers` assets at a time, in 512 KB chunks.
+uploads over MTProto in 512 KB chunks.
 
 Two modes:
 
@@ -47,8 +47,9 @@ def parse_args(argv):
     ap.add_argument("--part-kb", type=float, default=512.0,
                     help="MTProto chunk size in KB, at most 512 (default 512; Telethon's own "
                          "pick under 100 MB is 128, which is 4x more round trips)")
-    ap.add_argument("--workers", type=int, default=3,
-                    help="assets in flight at once (default 3)")
+    ap.add_argument("--workers", type=int, default=1,
+                    help="assets in flight at once (default 1: three at once over one "
+                         "MTProto connection thrashed and posted nothing in 12 minutes)")
     return ap.parse_args(argv)
 
 
@@ -135,7 +136,7 @@ async def async_imports():
     return TelegramClient, FloodWaitError, RPCError, MemorySession, DocumentAttributeFilename
 
 
-async def run_live(picked, token, stop_at, part_kb=512.0, workers=3, ledger=None):
+async def run_live(picked, token, stop_at, part_kb=512.0, workers=1, ledger=None):
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     bot_token = os.environ.get("TG_TOKEN", "").strip()

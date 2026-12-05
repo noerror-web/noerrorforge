@@ -431,10 +431,12 @@ A 50 MB asset is ~400 MTProto round trips at the 128 KB chunk Telethon picks on
 its own, so the dispatch controls both levers: `part_kb` (default **512**,
 Telegram's maximum — the size travels on `upload_file(part_size_kb=…)` because
 `send_file` swallows it in `**kwargs`, and the returned handle is what gets sent)
-and `workers` (default **3**, that many files uploaded at once, retries and flood
-waits per file). Gate: `.github/traces/test_tg_backfill.sh` (offline `--plan`
-selection, plus the upload path against a stubbed telethon: 512 KB chunks, the
-handle reaching `send_file`, and `--workers` really overlapping).
+and `workers`. `workers` defaults to **1** on purpose: three uploads at once over
+one MTProto connection thrashed on the first live test (12 minutes, zero posts
+against a serial 2 min/file), so the flag exists but its tested value is serial.
+Gate: `.github/traces/test_tg_backfill.sh` (offline `--plan` selection, the skip
+before `--max-files` counts, and the upload path against a stubbed telethon:
+512 KB chunks, the handle reaching `send_file`, `--workers` overlapping).
 
 ## Cleanup (`cleanup.yml`)
 

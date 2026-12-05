@@ -27,9 +27,9 @@ on:
         required: false
         default: "512"
       workers:
-        description: "Uploads in flight at once"
+        description: "Uploads in flight at once (1 is the tested default)"
         required: false
-        default: "3"
+        default: "1"
 
 permissions:
   contents: write  # the channel ledger lives on its own branch
@@ -49,7 +49,7 @@ jobs:
       - name: Install Telethon
         run: python3 -m pip install --disable-pip-version-check --quiet "telethon>=1.36,<2" cryptg
 
-      - name: Post the missing assets, three at a time
+      - name: Post the missing assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
