@@ -1840,6 +1840,65 @@
         "arch": "both",
         "build-mode": "apk"
       }
+    },
+    "Reddit-Morphe": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "app-name": "Reddit",
+        "pkg-name": "com.reddit.frontpage",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "Reddit-Morphe-Experimental": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "MorpheApp/morphe-patches",
+        "brand": "Morphe",
+        "variant": "Experimental",
+        "app-name": "Reddit",
+        "pkg-name": "com.reddit.frontpage",
+        "arch": "both",
+        "build-mode": "both",
+        "version": "exp"
+      }
+    },
+    "Truecaller-bufferk": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bufferk/morphe-patches",
+        "brand": "bufferk",
+        "app-name": "Truecaller",
+        "pkg-name": "com.truecaller",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "Truecaller-heval99": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "heval99/Heval-Morphe-Patches",
+        "brand": "heval99",
+        "app-name": "Truecaller",
+        "pkg-name": "com.truecaller",
+        "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics'",
+        "arch": "both",
+        "build-mode": "both"
+      }
     }
   }
 }

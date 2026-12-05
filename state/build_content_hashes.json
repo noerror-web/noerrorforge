@@ -1102,6 +1102,62 @@
       "kinds": [
         "apk"
       ]
+    },
+    "reddit-morphe-v2026.40.0-arm-v7a": {
+      "hash": "e84d6ec4a799b26ad8c199c7a373180b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm64-v8a": {
+      "hash": "7af2e46f92879bcc8ca14bc89605e0d3",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm64-v8a": {
+      "hash": "27a8a99a45c07b0cd0532c744a381a4e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-arm64-v8a": {
+      "hash": "0af02981839e73ca0d03176b265a650b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm-v7a": {
+      "hash": "35d8bcf4c57f1de5141d2c15862154fd",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-arm-v7a": {
+      "hash": "94ec72479e40fd000443db429db3c338",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm64-v8a": {
+      "hash": "0d4026f84c2a43743aba4c18b1d012f8",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm-v7a": {
+      "hash": "982fe2f208c591c4207e24c044d786aa",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   }
 }
