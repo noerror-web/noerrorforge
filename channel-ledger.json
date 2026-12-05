@@ -2,6 +2,9 @@
 "release/adobe-acrobat-hooman-v26.7.1.47181-arm64-v8a.apk": {
 "size": 154401448
 },
+"release/adobe-scan-rushiranpise-v26.08.01-arm64-v8a.apk": {
+"size": 171146762
+},
 "release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
 "size": 126965632
 },
@@ -236,6 +239,9 @@
 "release/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
 "size": 64063037
 },
+"release/terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
+"size": 170428705
+},
 "release/the-weather-channel-rushiranpise-v16.26.0-arm-v7a.apk": {
 "size": 77268545
 },
@@ -248,6 +254,9 @@
 "release/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk": {
 "size": 132528325
 },
+"release/threads-hushthreads-v455.0.0.55.72-arm64-v8a.apk": {
+"size": 174678320
+},
 "release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
 "size": 54564826
 },
@@ -259,6 +268,9 @@
 },
 "release/truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
 "size": 122193529
+},
+"release/truecaller-heval99-module-v26.46.7-arm64-v8a.zip": {
+"size": 173797847
 },
 "release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
 "size": 106074998
@@ -292,6 +304,9 @@
 },
 "release/youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
 "size": 153310758
+},
+"release/youtube-morphe-experimental-module-v21.47.483-arm64-v8a.zip": {
+"size": 174538499
 },
 "release/youtube-morphe-experimental-v21.47.483-arm64-v8a.apk": {
 "size": 154243938
