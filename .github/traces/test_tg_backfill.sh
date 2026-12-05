@@ -24,8 +24,9 @@ cat >"$t/assets.json" <<'JSON'
  {"tag": "260001", "name": "small-app-v1.0-arm64-v8a.apk",     "size": 5000000,  "url": "u1"},
  {"tag": "260001", "name": "medium-app-v2.0-arm64-v8a.apk",    "size": 60000000, "url": "u2"},
  {"tag": "260002", "name": "already-posted-v3.0-arm-v7a.apk",  "size": 300000000, "url": "u3"},
- {"tag": "260003", "name": "huge-app-v4.0-armeabi-v7a.apk",    "size": 600000000, "url": "u4"},
- {"tag": "260004", "name": "huge-app-v4.0-armeabi-v7a.apk",    "size": 600000000, "url": "u5"}
+ {"tag": "260003", "name": "huge-app-v4.0-arm64-v8a.apk",      "size": 600000000, "url": "u4"},
+ {"tag": "260004", "name": "huge-app-v4.0-arm64-v8a.apk",      "size": 600000000, "url": "u5"},
+ {"tag": "260005", "name": "legacy-app-v5.0-armeabi-v7a.apk",  "size": 700000000, "url": "u6"}
 ]
 JSON
 printf 'already-posted-v3.0-arm-v7a.apk\n' >"$t/existing.txt"
@@ -35,28 +36,29 @@ plan=$(python3 .github/scripts/tg_backfill_releases.py --plan \
 
 grep -qF "would post medium-app-v2.0-arm64-v8a.apk (60.0 MB)" <<<"$plan" && ok ||
 	bad "the 60 MB asset is missing from the plan"
-grep -qF "would post huge-app-v4.0-armeabi-v7a.apk (600.0 MB)" <<<"$plan" && ok ||
+grep -qF "would post huge-app-v4.0-arm64-v8a.apk (600.0 MB)" <<<"$plan" && ok ||
 	bad "the 600 MB asset is missing from the plan"
 grep -qF "small-app-v1.0-arm64-v8a.apk" <<<"$plan" && bad "an asset below the size floor was planned" || ok
 grep -qF "already-posted-v3.0-arm-v7a.apk" <<<"$plan" && bad "an asset already in the channel was planned" || ok
-grep -qx "plan: 2 of 4 asset(s), 0.66 GB" <<<"$plan" && ok || bad "plan summary is wrong: $(grep '^plan:' <<<"$plan")"
+grep -qF "legacy-app-v5.0-armeabi-v7a.apk" <<<"$plan" && bad "a v7a asset was planned" || ok
+grep -qx "plan: 2 of 5 asset(s), 0.66 GB" <<<"$plan" && ok || bad "plan summary is wrong: $(grep '^plan:' <<<"$plan")"
 
 # smallest first, so a short window finishes the most files
 first=$(grep -m1 "^would post" <<<"$plan")
 [[ "$first" == *medium-app* ]] && ok || bad "plan is not smallest-first (first: $first)"
 
 # a filename published in two releases must be planned once, not twice
-copies=$(grep -cF "would post huge-app-v4.0-armeabi-v7a.apk" <<<"$plan")
+copies=$(grep -cF "would post huge-app-v4.0-arm64-v8a.apk" <<<"$plan")
 [ "$copies" -eq 1 ] && ok || bad "a filename repeated across releases was planned $copies time(s)"
 
 capped=$(python3 .github/scripts/tg_backfill_releases.py --plan \
 	--assets "$t/assets.json" --existing "$t/existing.txt" --max-files 1 2>&1)
-grep -qF "plan: 1 of 4 asset(s)" <<<"$capped" && ok || bad "--max-files did not cap the plan"
+grep -qF "plan: 1 of 5 asset(s)" <<<"$capped" && ok || bad "--max-files did not cap the plan"
 grep -qF "huge-app" <<<"$capped" && bad "--max-files did not stop after the first asset" || ok
 
 everything=$(python3 .github/scripts/tg_backfill_releases.py --plan \
 	--assets "$t/assets.json" --min-mb 0 2>&1)
-grep -qF "plan: 4 of 4 asset(s)" <<<"$everything" && ok || bad "--min-mb 0 did not select everything"
+grep -qF "plan: 3 of 5 asset(s)" <<<"$everything" && ok || bad "--min-mb 0 did not select everything"
 
 # a live run with nothing configured must fail loudly, not silently do nothing
 if out=$(env -u GH_REPO -u GITHUB_TOKEN python3 .github/scripts/tg_backfill_releases.py 2>&1); then

@@ -80,12 +80,18 @@ def fetch_assets(repo, token):
         page += 1
 
 
+SKIP_NAME_TAGS = ("-arm-v7a", "-v7a")
+
+
 def select(assets, min_mb, existing=(), max_files=0):
     """Size floor first, then what is not already posted, smallest first.
 
     The same filename shows up in several releases (a rebuild republishes it), so
     the list is deduplicated by filename before anything else: posting one name
     twice puts two identical documents in the channel.
+
+    v7a builds are skipped: the catalogue posts one universal APK per app, or
+    arm64-v8a where universal is unavailable, so a 32-bit build has no reader.
 
     Smallest first so a short window finishes the most files; max_files is
     applied after the skip so it counts uploads, not candidates.
@@ -94,7 +100,8 @@ def select(assets, min_mb, existing=(), max_files=0):
     unique = {}
     for asset in assets:
         unique.setdefault(asset["name"], asset)
-    picked = [a for a in unique.values() if a["size"] >= floor and a["name"] not in existing]
+    picked = [a for a in unique.values() if a["size"] >= floor and a["name"] not in existing
+              and not any(tag in a["name"] for tag in SKIP_NAME_TAGS)]
     picked.sort(key=lambda a: (a["size"], a["name"]))
     if max_files > 0:
         picked = picked[:max_files]
