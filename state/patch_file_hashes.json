@@ -52,6 +52,13 @@
       "shared": "1c29accc9255fcf425f6651eea76d7d3"
     }
   },
+  "bearinmindcat/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.maps": "97162041f3c0be92113a7e10440a6f84",
+      "shared": "9cb52e51214a14f78120cd24098fe63b"
+    }
+  },
   "bholeykabhakt/revanced-patches-xtra": {
     "beta": {},
     "stable": {
@@ -64,6 +71,13 @@
       "shared": "534a39f58ffa5c0e39e4dea73fec7709"
     }
   },
+  "binarymend/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.pinterest": "007c767c26845eeaea62ceec052d840b",
+      "shared": "1ac28049aa7feccb4a6e0d4d9506b2ab"
+    }
+  },
   "brosssh/morphe-patches": {
     "beta": {
       "com.instagram.android": "c964a1c3f7d643bebcb3c27e4b86487c",
@@ -72,6 +86,23 @@
     "stable": {
       "com.instagram.android": "efab2a964a11129ee3e218a482255ae3",
       "shared": "e8477a3349f8bb6238d3bdfde82b803b"
+    }
+  },
+  "browzomje/browzomje-patches": {
+    "beta": {},
+    "stable": {
+      "com.pinterest": "6efab994b4949d1ab73f13e8427acd6d",
+      "shared": "ec5f048a8a5ad03aa9307ed5590d13e8"
+    }
+  },
+  "bufferk/morphe-patches": {
+    "beta": {
+      "com.truecaller": "489986318f92ef172605b81e181fc5e4",
+      "shared": "6162a6fd363e6dd0b9320fd151ad11df"
+    },
+    "stable": {
+      "com.truecaller": "489986318f92ef172605b81e181fc5e4",
+      "shared": "6162a6fd363e6dd0b9320fd151ad11df"
     }
   },
   "crimera/piko": {
@@ -90,6 +121,27 @@
       "com.brave.browser_beta": "75b34d076664ddfceaddbfd6cece0104",
       "com.brave.browser_nightly": "75b34d076664ddfceaddbfd6cece0104",
       "shared": "36cd49875a6ddeedb0aef0119117331b"
+    }
+  },
+  "dhrubonai/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "ch.protonmail.android": "fea16c6783ff59deb5da1508d4585a65",
+      "shared": "1452493b95030fea86f02510b3f23c33"
+    }
+  },
+  "durgesh0505/chiggi_morphe_patches": {
+    "beta": {},
+    "stable": {
+      "com.instagram.barcelona": "8154ad9811995b4f49bbeea5611f6776",
+      "shared": "17913a7ed506ebb80de04aa98b70bf48"
+    }
+  },
+  "fripe070/pixivpatches": {
+    "beta": {},
+    "stable": {
+      "jp.pxv.android": "cb347dcaeb3eca77a0075faaff082188",
+      "shared": "88145df615f85fd9e698657c6942f52f"
     }
   },
   "heval99/heval-morphe-patches": {
@@ -120,6 +172,15 @@
       "shared": "3dbf3700e1a585947480189e505bb78b"
     }
   },
+  "hyzor/hyzor-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.chess": "fa57a1d8e67dde4e269d3d74b2445572",
+      "com.teslacoilsw.launcher": "648d64920d96e0e95d10974767341117",
+      "shared": "d41d8cd98f00b204e9800998ecf8427e",
+      "tv.trakt.trakt": "06c5ff17d8e235ef8ccf3ca9277fb90d"
+    }
+  },
   "icysymmetra/tiktok-patches-for-morphe": {
     "beta": {
       "com.zhiliaoapp.musically": "6c493867c535b601f61ff6a9f856b7c4",
@@ -130,9 +191,30 @@
       "shared": "999940beba9ae3e33368c32b0650a6d5"
     }
   },
+  "imxeren/mix-patches": {
+    "beta": {},
+    "stable": {
+      "shared": "b7dd0b466da834b6282bfe7a0857d790",
+      "tv.trakt.trakt": "b7852c536be81c67acdefbcb711a3e10"
+    }
+  },
+  "ineednotitle/proteus-patches": {
+    "beta": {},
+    "stable": {
+      "shared": "4eb97e3ef07a9d453a0c1b8dd7d8fd6f",
+      "tv.trakt.trakt": "6c59fe2e622792fd50139c6dc3f37442"
+    }
+  },
   "instafel/pc-rel": {
     "beta": {},
     "stable": {}
+  },
+  "jkennethcarino/adobo": {
+    "beta": {},
+    "stable": {
+      "com.reddit.frontpage": "7edce35afeb830bf89611fca6f1eafc5",
+      "shared": "901232ada5d0e3142e1f08be0a83ab5f"
+    }
   },
   "kurageno8156-lgtm/tiktok-lite-patches": {
     "beta": {},
@@ -175,6 +257,28 @@
       "shared": "5b84fc998e5bc59f64763778f064cd4f"
     }
   },
+  "piracola/pixiv-patched": {
+    "beta": {},
+    "stable": {
+      "jp.pxv.android": "b41cd264656b0833643c65cd18234581",
+      "shared": "1f1e8851f82c816bf01237c4db6974be"
+    }
+  },
+  "prathxmop/prathxm-patches": {
+    "beta": {},
+    "stable": {
+      "com.chess": "57939a8096857364214851562bd4b503",
+      "shared": "af397fbb9e164098e892d226e0b66ac7"
+    }
+  },
+  "raincord/rainxposed": {
+    "beta": {},
+    "stable": {}
+  },
+  "revenge-mod/revenge-xposed": {
+    "beta": {},
+    "stable": {}
+  },
   "rookieenough/de-vanced": {
     "beta": {},
     "stable": {
@@ -210,11 +314,32 @@
       "shared": "3feee68e9fca7acb1461160dc0edc12a"
     }
   },
+  "salmanbappi/quwis-patches": {
+    "beta": {},
+    "stable": {
+      "com.chess": "b3a4aca4126b4b6130e60214e74445e3",
+      "shared": "a575af82d95100926643d1af5f5f79a4"
+    }
+  },
   "sapitosucio/froggomorphepatches": {
     "beta": {},
     "stable": {
       "com.facebook.katana": "c08748efec6831fb7ca717fce8b0ce31",
       "shared": "b729f99c591c50dec896494ebca13344"
+    }
+  },
+  "satanmerde/d-moniakpatches": {
+    "beta": {},
+    "stable": {
+      "ch.protonmail.android": "9c26d242265cdfddf84ccae458831b1d",
+      "shared": "39486aab96007b3d3c5da786ed13a164"
+    }
+  },
+  "springfurst/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.teslacoilsw.launcher": "d72b05c47b499fb9cc4019e1f2b896c7",
+      "shared": "d41d8cd98f00b204e9800998ecf8427e"
     }
   },
   "sysadmindoc/hushfacebook": {
@@ -238,12 +363,40 @@
       "shared": "c4316b8f8cd561d11d9cf573c51fa5d2"
     }
   },
+  "sysadmindoc/hushmessenger": {
+    "beta": {},
+    "stable": {
+      "com.facebook.orca": "a07828d17254d93d755899a27fe1e972",
+      "shared": "e4bd6faa292bd8ca4a790e035f549fd5"
+    }
+  },
+  "sysadmindoc/hushpinterest": {
+    "beta": {},
+    "stable": {
+      "com.pinterest": "a03e37f58c4ff80d709d07762fb3840b",
+      "shared": "19053d15eb225c0750277280bf1e72ee"
+    }
+  },
   "sysadmindoc/hushtelegram": {
     "beta": {},
     "stable": {
       "org.telegram.messenger": "7eae1537c0a3b29160234b67771598cc",
       "org.telegram.messenger.web": "1b930e36c9252e310e90a8b494fe3736",
       "shared": "b7ef1a9bd0f79556a6ab1143e1bfd448"
+    }
+  },
+  "sysadmindoc/hushthreads": {
+    "beta": {},
+    "stable": {
+      "com.instagram.barcelona": "4d33abbde6e01cf4ac5df78962f2587d",
+      "shared": "7e5c94b37298032ca5efe2d0f1811417"
+    }
+  },
+  "venusisjaded/venus-patches": {
+    "beta": {},
+    "stable": {
+      "com.discord": "6bacc5f932d8870523b4ac59d9c5f82a",
+      "shared": "9b1c9a22435cf7362a9e7de7e8eca429"
     }
   }
 }

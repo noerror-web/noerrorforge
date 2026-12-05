@@ -172,7 +172,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/netflix-tv/com.netflix.ninja"
   },
   "BraveBrowser-dh6k-Beta": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.brave.browser_beta",
     "app-name": "Brave Browser",
     "variant": "Beta",
@@ -186,7 +186,7 @@
     "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
   },
   "BraveBrowser-dh6k-Nightly": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.brave.browser_nightly",
     "app-name": "Brave Browser",
     "variant": "Nightly",
@@ -200,7 +200,7 @@
     "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
   },
   "BraveBrowser-kveld9": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.brave.browser",
     "app-name": "Brave Browser",
     "brand": "kveld9",
@@ -213,7 +213,7 @@
     "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
   },
   "BraveBrowser-heval99": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.brave.browser",
     "app-name": "Brave Browser",
     "brand": "heval99",
@@ -226,6 +226,39 @@
     "apkcombo-dlurl": "https://apkcombo.com/brave-browser/com.brave.browser",
     "github-dlurl": "https://github.com/brave/brave-browser",
     "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+  },
+  "ChessDotCom-Prathxm": {
+    "enabled": true,
+    "pkg-name": "com.chess",
+    "app-name": "Chess.com",
+    "brand": "Prathxm",
+    "patches-source": "PrathxmOp/Prathxm-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/chess-com/chess-play-learn",
+    "uptodown-dlurl": "https://chess-play-and-learn.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
+    "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
+  },
+  "ChessDotCom-hyzor": {
+    "enabled": true,
+    "pkg-name": "com.chess",
+    "app-name": "Chess.com",
+    "brand": "hyzor",
+    "patches-source": "hyzor/hyzor-morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/chess-com/chess-play-learn",
+    "uptodown-dlurl": "https://chess-play-and-learn.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
+    "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
+  },
+  "ChessDotCom-Quwis": {
+    "enabled": true,
+    "pkg-name": "com.chess",
+    "app-name": "Chess.com",
+    "brand": "Quwis",
+    "patches-source": "salmanbappi/Quwis-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/chess-com/chess-play-learn",
+    "uptodown-dlurl": "https://chess-play-and-learn.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/chess-play-and-learn-online/com.chess",
+    "apkcombo-dlurl": "https://apkcombo.com/chess/com.chess"
   },
   "GoogleRecorder-DeVanced": {
     "patches-source": "RookieEnough/De-Vanced",
@@ -273,6 +306,40 @@
     "pkg-name": "com.strava",
     "app-name": "Strava",
     "apkcombo-dlurl": "https://apkcombo.com/it/strava/com.strava"
+  },
+  "Discord-revenge": {
+    "enabled": true,
+    "pkg-name": "com.discord",
+    "app-name": "Discord",
+    "brand": "revenge",
+    "patches-source": "revenge-mod/revenge-xposed",
+    "cli-source": "JingMatrix/LSPatch",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers",
+    "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
+  },
+  "Discord-rain": {
+    "enabled": true,
+    "pkg-name": "com.discord",
+    "app-name": "Discord",
+    "brand": "rain",
+    "patches-source": "raincord/rainXposed",
+    "patches-source-host": "codeberg",
+    "cli-source": "JingMatrix/LSPatch",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers",
+    "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
+  },
+  "Discord-Venus": {
+    "enabled": true,
+    "pkg-name": "com.discord",
+    "app-name": "Discord",
+    "brand": "Venus",
+    "arch": "all",
+    "patches-source": "VenusIsJaded/Venus-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers",
+    "uptodown-dlurl": "https://discord-chat-for-gamers.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/discord/com.discord"
   },
   "Facebook-Froggo": {
     "enabled": false,
@@ -334,8 +401,48 @@
     "apkpure-dlurl": "https://apkpure.com/facebook-app/com.facebook.katana",
     "apkcombo-dlurl": "https://apkcombo.com/facebook/com.facebook.katana"
   },
-  "GooglePhotos-DeVanced": {
+  "GoogleMaps-bearinmindcat": {
     "enabled": true,
+    "pkg-name": "com.google.android.apps.maps",
+    "app-name": "Google Maps",
+    "brand": "bearinmindcat",
+    "patches-source": "bearinmindcat/morphe-patches",
+    "build-mode": "both",
+    "included-patches": "'Add microG-RE support'",
+    "excluded-patches": "'Change app name' 'Change package name'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/maps",
+    "uptodown-dlurl": "https://google-maps.en.uptodown.com/android/download",
+    "apkpure-dlurl": "https://apkpure.com/google-maps-app/com.google.android.apps.maps",
+    "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
+  },
+  "GoogleMaps-bearinmindcat-UnGoogled": {
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.maps",
+    "app-name": "Google Maps",
+    "brand": "bearinmindcat",
+    "variant": "UnGoogled",
+    "patches-source": "bearinmindcat/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/maps",
+    "uptodown-dlurl": "https://google-maps.en.uptodown.com/android/download",
+    "apkpure-dlurl": "https://apkpure.com/google-maps-app/com.google.android.apps.maps",
+    "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
+  },
+  "GoogleMaps-bearinmindcat-UnGoogled-MicroG": {
+    "enabled": true,
+    "pkg-name": "com.google.android.apps.maps",
+    "app-name": "Google Maps",
+    "brand": "bearinmindcat",
+    "variant": "UnGoogled",
+    "sub-variant": "MicroG",
+    "patches-source": "bearinmindcat/morphe-patches",
+    "included-patches": "'Add microG-RE support'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/maps",
+    "uptodown-dlurl": "https://google-maps.en.uptodown.com/android/download",
+    "apkpure-dlurl": "https://apkpure.com/google-maps-app/com.google.android.apps.maps",
+    "apkcombo-dlurl": "https://apkcombo.com/google-maps/com.google.android.apps.maps"
+  },
+  "GooglePhotos-DeVanced": {
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "DeVanced",
@@ -345,7 +452,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-rushiranpise": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "rushiranpise",
@@ -355,7 +462,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -367,7 +474,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -790,11 +897,85 @@
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android",
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
+  "Messenger-DeVanced": {
+    "enabled": true,
+    "pkg-name": "com.facebook.orca",
+    "app-name": "Messenger",
+    "patches-source": "RookieEnough/De-Vanced",
+    "brand": "DeVanced",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/messenger",
+    "uptodown-dlurl": "https://facebook-messenger.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-messenger/com.facebook.orca",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook-messenger/com.facebook.orca"
+  },
+  "Messenger-rushiranpise": {
+    "enabled": true,
+    "pkg-name": "com.facebook.orca",
+    "app-name": "Messenger",
+    "patches-source": "rushiranpise/morphe-patches",
+    "brand": "rushiranpise",
+    "excluded-patches": "'Remove Meta AI' 'Hide inbox stories and notes tray' 'Hide inbox subtabs' 'Hide Facebook buttons'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/messenger",
+    "uptodown-dlurl": "https://facebook-messenger.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-messenger/com.facebook.orca",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook-messenger/com.facebook.orca"
+  },
+  "Messenger-HushMessenger": {
+    "enabled": true,
+    "pkg-name": "com.facebook.orca",
+    "app-name": "Messenger",
+    "patches-source": "SysAdminDoc/HushMessenger",
+    "brand": "HushMessenger",
+    "arch": "arm64-v8a",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/facebook-2/messenger",
+    "uptodown-dlurl": "https://facebook-messenger.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/facebook-messenger/com.facebook.orca",
+    "apkcombo-dlurl": "https://apkcombo.com/facebook-messenger/com.facebook.orca"
+  },
+  "NovaLauncher-hoodles": {
+    "enabled": true,
+    "pkg-name": "com.teslacoilsw.launcher",
+    "app-name": "Nova Launcher",
+    "patch-folder": "nova",
+    "build-mode": "both",
+    "brand": "hoodles",
+    "patches-source": "hoo-dles/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instabridge-sweden-ab/nova-launcher",
+    "uptodown-dlurl": "https://nova-launcher.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw.launcher",
+    "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
+  },
+  "NovaLauncher-hyzor": {
+    "enabled": true,
+    "pkg-name": "com.teslacoilsw.launcher",
+    "app-name": "Nova Launcher",
+    "patch-folder": "nova",
+    "build-mode": "both",
+    "brand": "hyzor",
+    "patches-source": "hyzor/hyzor-morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instabridge-sweden-ab/nova-launcher",
+    "uptodown-dlurl": "https://nova-launcher.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw.launcher",
+    "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
+  },
+  "NovaLauncher-springfurst": {
+    "enabled": true,
+    "pkg-name": "com.teslacoilsw.launcher",
+    "app-name": "Nova Launcher",
+    "patch-folder": "nova",
+    "build-mode": "both",
+    "brand": "springfurst",
+    "patches-source": "springfurst/morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instabridge-sweden-ab/nova-launcher",
+    "uptodown-dlurl": "https://nova-launcher.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw.launcher",
+    "apkpure-dlurl": "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
+  },
   "Cricbuzz-Paresh": {
     "patches-source": "Paresh-Maheshwari/paresh-patches",
     "patches-source-host": "gitlab",
     "brand": "Paresh",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.cricbuzz.android",
     "app-name": "Cricbuzz",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/cricbuzz-com/cricbuzz-live-cricket-scores-news",
@@ -806,7 +987,7 @@
     "patches-source": "Paresh-Maheshwari/paresh-patches",
     "patches-source-host": "gitlab",
     "brand": "Paresh",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.lumina.wallpapers",
     "app-name": "Lumina Wallpapers",
     "uptodown-dlurl": "https://lumina-walls.en.uptodown.com/android",
@@ -817,7 +998,7 @@
     "patches-source": "Paresh-Maheshwari/paresh-patches",
     "patches-source-host": "gitlab",
     "brand": "Paresh",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.eyecon.global",
     "app-name": "Eyecon",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/eyecon-phone-dialer-contacts/eyecon-caller-id-spam-block",
@@ -829,7 +1010,7 @@
     "patches-source": "Paresh-Maheshwari/paresh-patches",
     "patches-source-host": "gitlab",
     "brand": "Paresh",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.ticktick.task",
     "app-name": "TickTick",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/ticktick-limited/ticktick-to-do-list-with-reminder-day-planner",
@@ -841,11 +1022,197 @@
     "patches-source": "Paresh-Maheshwari/paresh-patches",
     "patches-source-host": "gitlab",
     "brand": "Paresh",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.overlook.android.fing",
     "app-name": "Fing",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/fing-limited/fing-network-tools",
     "uptodown-dlurl": "https://fing-network-tools.en.uptodown.com/android"
+  },
+  "Pinterest-binarymend": {
+    "enabled": true,
+    "pkg-name": "com.pinterest",
+    "app-name": "Pinterest",
+    "patches-source": "binarymend/morphe-patches",
+    "brand": "binarymend",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pinterest/pinterest-one-destination-for-a-world-of-inspiration",
+    "uptodown-dlurl": "https://pinterest.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pinterest/com.pinterest"
+  },
+  "Pinterest-browzomje": {
+    "enabled": true,
+    "pkg-name": "com.pinterest",
+    "app-name": "Pinterest",
+    "patches-source": "browzomje/browzomje-patches",
+    "brand": "browzomje",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pinterest/pinterest-one-destination-for-a-world-of-inspiration",
+    "uptodown-dlurl": "https://pinterest.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pinterest/com.pinterest",
+    "apkcombo-dlurl": "https://apkcombo.com/pinterest/com.pinterest"
+  },
+  "Pinterest-HushPinterest": {
+    "enabled": true,
+    "pkg-name": "com.pinterest",
+    "app-name": "Pinterest",
+    "patches-source": "SysAdminDoc/HushPinterest",
+    "brand": "HushPinterest",
+    "dpi": "480dpi",
+    "arch": "arm64-v8a",
+    "included-patches": "'Spoof signature for Google sign-in' 'GmsCore support'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pinterest/pinterest-one-destination-for-a-world-of-inspiration",
+    "uptodown-dlurl": "https://pinterest.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pinterest/com.pinterest",
+    "apkcombo-dlurl": "https://apkcombo.com/pinterest/com.pinterest"
+  },
+  "pixiv-DeVanced": {
+    "enabled": true,
+    "pkg-name": "jp.pxv.android",
+    "app-name": "pixiv",
+    "brand": "DeVanced",
+    "patches-source": "RookieEnough/De-Vanced",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pixiv-inc/pixiv",
+    "uptodown-dlurl": "https://pixiv.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pixiv/jp.pxv.android",
+    "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
+  },
+  "pixiv-Fripe070": {
+    "enabled": true,
+    "pkg-name": "jp.pxv.android",
+    "app-name": "pixiv",
+    "brand": "Fripe070",
+    "patches-source": "Fripe070/PixivPatches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pixiv-inc/pixiv",
+    "uptodown-dlurl": "https://pixiv.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pixiv/jp.pxv.android",
+    "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
+  },
+  "pixiv-Piracola": {
+    "enabled": true,
+    "pkg-name": "jp.pxv.android",
+    "app-name": "pixiv",
+    "brand": "Piracola",
+    "patches-source": "Piracola/Pixiv-Patched",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/pixiv-inc/pixiv",
+    "uptodown-dlurl": "https://pixiv.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/pixiv/jp.pxv.android",
+    "apkcombo-dlurl": "https://apkcombo.com/pixiv/jp.pxv.android"
+  },
+  "ProtonMail-hxreborn": {
+    "enabled": true,
+    "pkg-name": "ch.protonmail.android",
+    "app-name": "Proton Mail",
+    "brand": "hxreborn",
+    "patches-source": "hxreborn/morphe-patches",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/proton-technologies-ag/protonmail-encrypted-email",
+    "uptodown-dlurl": "https://protonmail.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/proton-mail-encrypted-email/ch.protonmail.android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-mail/ch.protonmail.android",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/ch.protonmail.android"
+  },
+  "ProtonMail-SatanMerde": {
+    "enabled": true,
+    "pkg-name": "ch.protonmail.android",
+    "app-name": "Proton Mail",
+    "patches-source": "SatanMerde/D-moniakPatches",
+    "brand": "SatanMerde",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/proton-technologies-ag/protonmail-encrypted-email",
+    "uptodown-dlurl": "https://protonmail.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/proton-mail-encrypted-email/ch.protonmail.android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-mail/ch.protonmail.android",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/ch.protonmail.android"
+  },
+  "ProtonMail-dhrubonai": {
+    "enabled": true,
+    "pkg-name": "ch.protonmail.android",
+    "app-name": "Proton Mail",
+    "patches-source": "dhrubonai/morphe-patches",
+    "brand": "dhrubonai",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/proton-technologies-ag/protonmail-encrypted-email",
+    "uptodown-dlurl": "https://protonmail.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/proton-mail-encrypted-email/ch.protonmail.android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-mail/ch.protonmail.android",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/ch.protonmail.android"
+  },
+  "ProtonMail-rushiranpise": {
+    "enabled": true,
+    "pkg-name": "ch.protonmail.android",
+    "app-name": "Proton Mail",
+    "patches-source": "rushiranpise/morphe-patches",
+    "brand": "rushiranpise",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/proton-technologies-ag/protonmail-encrypted-email",
+    "uptodown-dlurl": "https://protonmail.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/proton-mail-encrypted-email/ch.protonmail.android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-mail/ch.protonmail.android",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/ch.protonmail.android"
+  },
+  "ProtonVPN-hoodles": {
+    "enabled": true,
+    "pkg-name": "ch.protonvpn.android",
+    "app-name": "Proton VPN",
+    "patches-source": "hoo-dles/morphe-patches",
+    "brand": "hoodles",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/proton-technologies-ag/protonvpn-secure-and-free-vpn",
+    "uptodown-dlurl": "https://protonvpn.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
+  },
+  "ProtonVPN-hxreborn": {
+    "enabled": true,
+    "pkg-name": "ch.protonvpn.android",
+    "app-name": "Proton VPN",
+    "patches-source": "hxreborn/morphe-patches",
+    "brand": "hxreborn",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/proton-technologies-ag/protonvpn-secure-and-free-vpn",
+    "uptodown-dlurl": "https://protonvpn.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
+  },
+  "ProtonVPN-Paresh": {
+    "enabled": true,
+    "pkg-name": "ch.protonvpn.android",
+    "app-name": "Proton VPN",
+    "patches-source": "Paresh-Maheshwari/paresh-patches",
+    "patches-source-host": "gitlab",
+    "brand": "Paresh",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/proton-technologies-ag/protonvpn-secure-and-free-vpn",
+    "uptodown-dlurl": "https://protonvpn.en.uptodown.com/android",
+    "apkcombo-dlurl": "https://apkcombo.com/proton-vpn/ch.protonvpn.android"
+  },
+  "Reddit-Morphe": {
+    "enabled": true,
+    "pkg-name": "com.reddit.frontpage",
+    "app-name": "Reddit",
+    "patches-source": "MorpheApp/morphe-patches",
+    "brand": "Morphe",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/redditinc/reddit",
+    "uptodown-dlurl": "https://reddit-official-app.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/reddit-app/com.reddit.frontpage",
+    "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
+  },
+  "Reddit-Morphe-Experimental": {
+    "enabled": true,
+    "pkg-name": "com.reddit.frontpage",
+    "app-name": "Reddit",
+    "patches-source": "MorpheApp/morphe-patches",
+    "brand": "Morphe",
+    "build-mode": "both",
+    "variant": "Experimental",
+    "version": "exp",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/redditinc/reddit",
+    "uptodown-dlurl": "https://reddit-official-app.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/reddit-app/com.reddit.frontpage",
+    "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage"
+  },
+  "Reddit-adobo": {
+    "enabled": true,
+    "pkg-name": "com.reddit.frontpage",
+    "app-name": "Reddit",
+    "patches-source": "jkennethcarino/adobo",
+    "brand": "adobo",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/redditinc/reddit",
+    "uptodown-dlurl": "https://reddit-official-app.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/reddit-app/com.reddit.frontpage",
+    "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Cloudflare-WARP-rushiranpise": {
     "patches-source": "rushiranpise/morphe-patches",
@@ -1138,8 +1505,47 @@
     "uptodown-dlurl": "https://telegram-google-play-version.en.uptodown.com/android",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
   },
-  "TikTok-hushfeed": {
+  "Threads-chiggi": {
     "enabled": true,
+    "pkg-name": "com.instagram.barcelona",
+    "app-name": "Threads",
+    "patch-folder": "threads",
+    "patches-source": "durgesh0505/chiggi_morphe_patches",
+    "brand": "chiggi",
+    "arch": "arm64-v8a",
+    "excluded-patches": "'Change app name' 'Change package name'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/threads-an-instagram-app",
+    "uptodown-dlurl": "https://threads.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
+  },
+  "Threads-chiggi-Clone": {
+    "enabled": true,
+    "pkg-name": "com.instagram.barcelona",
+    "app-name": "Threads",
+    "patch-folder": "threads",
+    "patches-source": "durgesh0505/chiggi_morphe_patches",
+    "brand": "chiggi",
+    "variant": "Clone",
+    "arch": "arm64-v8a",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/threads-an-instagram-app",
+    "uptodown-dlurl": "https://threads.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
+  },
+  "Threads-HushThreads": {
+    "enabled": true,
+    "pkg-name": "com.instagram.barcelona",
+    "app-name": "Threads",
+    "patch-folder": "threads",
+    "patches-source": "SysAdminDoc/HushThreads",
+    "brand": "HushThreads",
+    "arch": "arm64-v8a",
+    "inclusive-patches": true,
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/threads-an-instagram-app",
+    "uptodown-dlurl": "https://threads.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
+  },
+  "TikTok-hushfeed": {
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "SysAdminDoc/hushfeed",
@@ -1153,7 +1559,7 @@
     "preferred-format": "apk"
   },
   "TikTok-hxreborn": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "hxreborn/hxreborn-tiktok-patches",
@@ -1164,7 +1570,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-icysymmetra": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "icysymmetra/tiktok-patches-for-morphe",
@@ -1175,7 +1581,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-kveld9": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "kveld9/kveld-morphe-patches",
@@ -1186,7 +1592,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTokLite-kurageno8156": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.ss.android.ugc.tiktok.lite",
     "app-name": "TikTok Lite",
     "patches-source": "kurageno8156-lgtm/tiktok-lite-patches",
@@ -1195,6 +1601,75 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/tiktok-pte-ltd/tiktok-lite-3",
     "uptodown-dlurl": "https://tiktok-lite-musically-go.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/tiktok-lite-app/com.ss.android.ugc.tiktok.lite"
+  },
+  "TraktTV-IMXEren": {
+    "enabled": true,
+    "pkg-name": "tv.trakt.trakt",
+    "app-name": "trakt.TV",
+    "brand": "IMXEren",
+    "patches-source-host": "gitlab",
+    "patches-source": "IMXEren/mix-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/trakt",
+    "uptodown-dlurl": "https://trakt.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt",
+    "apkcombo-dlurl": "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
+  },
+  "TraktTV-Proteus": {
+    "enabled": true,
+    "pkg-name": "tv.trakt.trakt",
+    "app-name": "trakt.TV",
+    "brand": "Proteus",
+    "patches-source": "ineednotitle/Proteus-Patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/trakt",
+    "uptodown-dlurl": "https://trakt.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt",
+    "apkcombo-dlurl": "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
+  },
+  "TraktTV-hyzor": {
+    "enabled": true,
+    "pkg-name": "tv.trakt.trakt",
+    "app-name": "trakt.TV",
+    "brand": "hyzor",
+    "patches-source": "hyzor/hyzor-morphe-patches",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/trakt",
+    "uptodown-dlurl": "https://trakt.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt",
+    "apkcombo-dlurl": "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
+  },
+  "Truecaller-Paresh": {
+    "enabled": true,
+    "pkg-name": "com.truecaller",
+    "app-name": "Truecaller",
+    "patches-source": "Paresh-Maheshwari/paresh-patches",
+    "patches-source-host": "gitlab",
+    "brand": "Paresh",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
+    "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
+  },
+  "Truecaller-bufferk": {
+    "enabled": true,
+    "pkg-name": "com.truecaller",
+    "app-name": "Truecaller",
+    "patches-source": "bufferk/morphe-patches",
+    "brand": "bufferk",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
+    "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
+  },
+  "Truecaller-heval99": {
+    "enabled": true,
+    "pkg-name": "com.truecaller",
+    "app-name": "Truecaller",
+    "brand": "heval99",
+    "patches-source": "heval99/Heval-Morphe-Patches",
+    "build-mode": "both",
+    "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
+    "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "YouTubeMusic-Morphe": {
     "enabled": false,
@@ -1227,7 +1702,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -1270,7 +1745,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-lavinhoque33": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",

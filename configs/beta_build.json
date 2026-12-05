@@ -1,7 +1,7 @@
 {
   "patches-version": "beta",
   "GooglePhotos-DeVanced": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "DeVanced",
@@ -11,7 +11,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -23,7 +23,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -80,8 +80,35 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram",
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
-  "TikTok-hxreborn": {
+  "Reddit-Morphe": {
     "enabled": true,
+    "pkg-name": "com.reddit.frontpage",
+    "app-name": "Reddit",
+    "patches-source": "MorpheApp/morphe-patches",
+    "brand": "Morphe",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/redditinc/reddit",
+    "uptodown-dlurl": "https://reddit-official-app.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/reddit-app/com.reddit.frontpage",
+    "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
+  },
+  "Reddit-Morphe-Experimental": {
+    "enabled": true,
+    "pkg-name": "com.reddit.frontpage",
+    "app-name": "Reddit",
+    "patches-source": "MorpheApp/morphe-patches",
+    "brand": "Morphe",
+    "build-mode": "both",
+    "variant": "Experimental",
+    "version": "exp",
+    "apkmirror-dlurl": "https://apkmirror.com/apk/redditinc/reddit",
+    "uptodown-dlurl": "https://reddit-official-app.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/reddit-app/com.reddit.frontpage",
+    "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage"
+  },
+  "TikTok-hxreborn": {
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "hxreborn/hxreborn-tiktok-patches",
@@ -92,7 +119,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-icysymmetra": {
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "icysymmetra/tiktok-patches-for-morphe",
@@ -101,6 +128,29 @@
     "uptodown-dlurl": "https://tiktok.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically",
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
+  },
+  "Truecaller-bufferk": {
+    "enabled": true,
+    "pkg-name": "com.truecaller",
+    "app-name": "Truecaller",
+    "patches-source": "bufferk/morphe-patches",
+    "brand": "bufferk",
+    "build-mode": "both",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
+    "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
+  },
+  "Truecaller-heval99": {
+    "enabled": true,
+    "pkg-name": "com.truecaller",
+    "app-name": "Truecaller",
+    "brand": "heval99",
+    "patches-source": "heval99/Heval-Morphe-Patches",
+    "build-mode": "both",
+    "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block",
+    "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "YouTubeMusic-Morphe": {
     "enabled": false,
