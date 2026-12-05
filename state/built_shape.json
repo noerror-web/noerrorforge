@@ -1498,6 +1498,79 @@
         "arch": "arm64-v8a",
         "build-mode": "apk"
       }
+    },
+    "GooglePhotos-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "GooglePhotos-AkashSriram": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Akash-Sriram/morphe-google-photos",
+        "brand": "AkashSriram",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "included-patches": "'GmsCore support'",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "GooglePhotos-AkashSriram-Unclone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Akash-Sriram/morphe-google-photos",
+        "brand": "AkashSriram",
+        "variant": "Unclone",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "patcher-args": "-e \"GmsCore support\" -OkeepOfficialPackageName=\"true\"",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/hxreborn-tiktok-patches",
+        "brand": "hxreborn",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-icysymmetra": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "icysymmetra/tiktok-patches-for-morphe",
+        "brand": "icysymmetra",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "arch": "both",
+        "build-mode": "apk"
+      }
     }
   }
 }

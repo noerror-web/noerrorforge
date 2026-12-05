@@ -854,6 +854,70 @@
         "apk",
         "module"
       ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm64-v8a": {
+      "hash": "baaa9ac333d6e80762619874eadfb60d",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm-v7a": {
+      "hash": "c2a381c1ea372d9c94c609c5a99fbaf2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1034681970-arm64-v8a": {
+      "hash": "b044575349192b5d20a612c018a617b7",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1034681970-arm-v7a": {
+      "hash": "38af671131582725d916bae8a8e15681",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.2.1.1030301731-arm64-v8a": {
+      "hash": "abefc22931c290fbc65fe4ea44ced794",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.2.1.1030301731-arm-v7a": {
+      "hash": "24cc5237a83da2e2d27664e1b05104fd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm64-v8a": {
+      "hash": "72434a95948add4d86582e178b5c9e41",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm-v7a": {
+      "hash": "cb4d5a8706b1e7cc54ca54bf5bb90807",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-arm64-v8a": {
+      "hash": "854e610210e2608529647acaf4caad4b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-arm-v7a": {
+      "hash": "fae88277385a2619e4bbe40962e6b1f4",
+      "kinds": [
+        "apk"
+      ]
     }
   }
 }

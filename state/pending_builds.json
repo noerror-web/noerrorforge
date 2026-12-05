@@ -180,56 +180,5 @@
       "cfg": "d6e1c77c57d6498983ed0fe36c88540b112b2ca4"
     }
   },
-  "beta": {
-    "GooglePhotos-DeVanced": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e9aecd9a75958c45038c99f22490a1d304c591db"
-    },
-    "GooglePhotos-AkashSriram": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "3142a8a54fba41e930a0bfc483b8cca39605553a"
-    },
-    "GooglePhotos-AkashSriram-Unclone": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "d1b0f94242f1f70b21ada7bf54dfd55a704bb8f4"
-    },
-    "TikTok-hxreborn": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "be14b4cb239c70215e824deb724b864f39305009"
-    },
-    "TikTok-icysymmetra": {
-      "reason": "new",
-      "arches": [
-        "arm-v7a",
-        "arm64-v8a"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "e29dc311fbe8391d898b5e5c5e550b717ba5d018"
-    }
-  }
+  "beta": {}
 }
