@@ -11,11 +11,20 @@
 "release/nova-launcher-hyzor-module-v90200-arm-v7a.zip": {
 "size": 64958186
 },
+"release/nova-launcher-hyzor-module-v90200-arm64-v8a.zip": {
+"size": 65089340
+},
 "release/nova-launcher-springfurst-module-v89700-arm-v7a.zip": {
 "size": 55446494
 },
 "release/nova-launcher-springfurst-module-v89700-arm64-v8a.zip": {
 "size": 55576025
+},
+"release/pocket-whip-hxreborn-v2.3-arm-v7a.apk": {
+"size": 66046643
+},
+"release/pocket-whip-hxreborn-v2.3-arm64-v8a.apk": {
+"size": 66046639
 },
 "release/proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
 "size": 53348737
@@ -64,6 +73,12 @@
 },
 "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
 "size": 57774116
+},
+"release/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
+"size": 68216224
+},
+"release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
+"size": 66601352
 },
 "release/youtube-music-morphe-v9.35.54-arm-v7a.apk": {
 "size": 63963655
