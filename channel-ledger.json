@@ -2,6 +2,9 @@
 "release/calm-rushiranpise-v6.102-arm-v7a.apk": {
 "size": 81857203
 },
+"release/calm-rushiranpise-v6.102-arm64-v8a.apk": {
+"size": 83188324
+},
 "release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
 "size": 59172661
 },
@@ -31,6 +34,9 @@
 },
 "release/pinterest-binarymend-v14.11.0-arm64-v8a.apk": {
 "size": 73384623
+},
+"release/pinterest-browzomje-v14.46.0-arm-v7a.apk": {
+"size": 86986806
 },
 "release/pinterest-browzomje-v14.46.0-arm64-v8a.apk": {
 "size": 79320145
@@ -110,8 +116,17 @@
 "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
 "size": 57774116
 },
+"release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
+"size": 83357220
+},
 "release/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
 "size": 68216224
+},
+"release/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
+"size": 87456328
+},
+"release/youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
+"size": 84124274
 },
 "release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
 "size": 66601352
