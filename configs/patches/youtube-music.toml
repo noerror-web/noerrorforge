@@ -1,3 +1,6 @@
+author = "noerror-web"
+author-page = "github.com/noerror-web/rvb"
+
 [YouTubeMusic-Morphe]
 enabled = true
 pkg-name = "com.google.android.apps.youtube.music"
@@ -29,43 +32,3 @@ apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
 uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
 apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-
-[YouTubeMusic-lavinhoque33]
-enabled = true
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-patches-source = "lavinhoque33/revanced-patches"
-brand = "lavinhoque33"
-build-mode = "both"
-patch-folder = "music"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
-apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
-apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-
-[YouTubeMusic-anddea]
-enabled = false
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-brand = "anddea"
-patches-version = "both"
-patches-source = "anddea/revanced-patches"
-cli-source = "Reseam/reseam"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
-apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
-apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-
-[YouTubeMusic-Reseam]
-enabled = false
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-brand = "Reseam"
-patches-source = "Reseam/patches"
-cli-source = "Reseam/reseam"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
-apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
-apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
-
-
