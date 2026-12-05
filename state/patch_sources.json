@@ -26,6 +26,15 @@
     "stable": "v2.17.0",
     "stable_date": "2026-11-30T11:00:15Z"
   },
+  "Entree3k/Morning-Entree-Patches": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "Entree3k/Morning-Entree-Patches",
+    "stable": "v1.22.0",
+    "stable_date": "2026-09-08T16:28:24Z"
+  },
   "Fripe070/PixivPatches": {
     "beta": "",
     "beta_date": "",
@@ -72,13 +81,22 @@
     "stable_date": "2026-11-17T14:59:22Z"
   },
   "PrathxmOp/Prathxm-Patches": {
-    "beta": "v1.22.0-dev.3",
-    "beta_date": "2026-12-05T13:46:24Z",
+    "beta": "v1.22.0-dev.4",
+    "beta_date": "2026-12-05T15:50:24Z",
     "blocked": false,
     "host": "github",
     "repo": "PrathxmOp/Prathxm-Patches",
     "stable": "v1.21.0",
     "stable_date": "2026-12-03T12:44:58Z"
+  },
+  "Quantro100/Morphe-patches": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "Quantro100/Morphe-patches",
+    "stable": "v1.0.7",
+    "stable_date": "2026-06-02T20:22:14Z"
   },
   "RookieEnough/De-Vanced": {
     "beta": "v1.6.6-dev.1",
@@ -206,6 +224,15 @@
     "stable": "v1.53.0",
     "stable_date": "2026-09-21T00:23:19Z"
   },
+  "balu100/GoogleDialerEnableCallRecording": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "balu100/GoogleDialerEnableCallRecording",
+    "stable": "v1.1.0",
+    "stable_date": "2026-10-14T15:38:10Z"
+  },
   "bearinmindcat/morphe-patches": {
     "beta": "",
     "beta_date": "",
@@ -260,6 +287,15 @@
     "stable": "v3.11.1",
     "stable_date": "2026-11-10T12:59:39Z"
   },
+  "debakarr/morphe-patches": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "debakarr/morphe-patches",
+    "stable": "v1.9.0",
+    "stable_date": "2026-10-12T11:19:43Z"
+  },
   "dh6k/morphe-patches": {
     "beta": "v1.10.0-dev.4",
     "beta_date": "2026-11-11T05:58:25Z",
@@ -296,6 +332,15 @@
     "stable": "v3.3.0",
     "stable_date": "2026-12-04T13:35:55Z"
   },
+  "heyymichii/michii-patches": {
+    "beta": "v1.2.0-dev.3",
+    "beta_date": "2026-10-17T18:25:13Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "heyymichii/michii-patches",
+    "stable": "v1.3.0",
+    "stable_date": "2026-11-05T18:28:03Z"
+  },
   "hoo-dles/morphe-patches": {
     "beta": "",
     "beta_date": "",
@@ -315,8 +360,8 @@
     "stable_date": "2026-09-27T18:29:23Z"
   },
   "hxreborn/morphe-patches": {
-    "beta": "v1.98.0-dev.3",
-    "beta_date": "2026-12-04T22:49:49Z",
+    "beta": "v1.98.0-dev.4",
+    "beta_date": "2026-12-05T17:40:26Z",
     "blocked": false,
     "host": "github",
     "repo": "hxreborn/morphe-patches",
@@ -359,6 +404,15 @@
     "stable": "5c71688-4.7.0",
     "stable_date": "2026-12-03T16:56:29Z"
   },
+  "jasonwu1994/Gboard-patches": {
+    "beta": "v4.7.0-dev.4",
+    "beta_date": "2026-12-02T19:57:49Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "jasonwu1994/Gboard-patches",
+    "stable": "v4.7.0",
+    "stable_date": "2026-12-02T21:01:01Z"
+  },
   "jkennethcarino/adobo": {
     "beta": "v2.0.0-dev.9",
     "beta_date": "2026-11-21T12:27:48Z",
@@ -367,6 +421,24 @@
     "repo": "jkennethcarino/adobo",
     "stable": "v2.0.1",
     "stable_date": "2026-11-21T17:19:34Z"
+  },
+  "jordanwoodson/lurk-morphe-patches": {
+    "beta": "v1.25.0-dev.1",
+    "beta_date": "2026-12-04T15:49:06Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "jordanwoodson/lurk-morphe-patches",
+    "stable": "v1.24.0",
+    "stable_date": "2026-12-04T15:15:00Z"
+  },
+  "kiraio-moe/Lain-Patches": {
+    "beta": "v1.4.0-dev.3",
+    "beta_date": "2026-08-20T05:17:35Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "kiraio-moe/Lain-Patches",
+    "stable": "v1.3.0",
+    "stable_date": "2026-07-12T15:14:45Z"
   },
   "kurageno8156-lgtm/tiktok-lite-patches": {
     "beta": "v1.2.4-dev.1",
@@ -395,6 +467,42 @@
     "stable": "v1.60.0",
     "stable_date": "2026-12-05T14:09:56Z"
   },
+  "liongalahad/nuviotv-morphe-patches": {
+    "beta": "v1.0.0-beta.3",
+    "beta_date": "2026-12-02T00:45:13Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "liongalahad/nuviotv-morphe-patches",
+    "stable": "",
+    "stable_date": ""
+  },
+  "lokesh-sparrow/loki-patches": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "lokesh-sparrow/loki-patches",
+    "stable": "v3.8.0",
+    "stable_date": "2026-12-04T19:40:11Z"
+  },
+  "mvaishak/letterboxd-morphe-patches": {
+    "beta": "v3.1.0-dev.2",
+    "beta_date": "2026-11-22T02:00:33Z",
+    "blocked": false,
+    "host": "github",
+    "repo": "mvaishak/letterboxd-morphe-patches",
+    "stable": "v3.1.1",
+    "stable_date": "2026-11-26T03:54:43Z"
+  },
+  "mwbra130/Retro-Bowl-College": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": false,
+    "host": "github",
+    "repo": "mwbra130/Retro-Bowl-College",
+    "stable": "v0.0.2",
+    "stable_date": "2026-11-28T23:11:42Z"
+  },
   "newuser7171/telegram-morphe-patches-": {
     "beta": "",
     "beta_date": "",
@@ -421,6 +529,15 @@
     "repo": "revenge-mod/revenge-xposed",
     "stable": "1904",
     "stable_date": "2026-10-24T06:56:50Z"
+  },
+  "riky-dev/morphe-patches": {
+    "beta": "",
+    "beta_date": "",
+    "blocked": true,
+    "host": "github",
+    "repo": "riky-dev/morphe-patches",
+    "stable": "",
+    "stable_date": ""
   },
   "rushiranpise/morphe-patches": {
     "beta": "v1.23.1-dev.1",

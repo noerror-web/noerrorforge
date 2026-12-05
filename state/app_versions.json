@@ -916,5 +916,245 @@
       "pixiv-Piracola"
     ],
     "version": "6.206.0"
+  },
+  "AdGuard-hoodles": {
+    "keys": [
+      "AdGuard-hoodles"
+    ],
+    "version": "4.16.1"
+  },
+  "AdGuard-rushiranpise-Nightly": {
+    "keys": [
+      "AdGuard-rushiranpise-Nightly"
+    ],
+    "version": "4.16.1"
+  },
+  "AliExpress-Quantro100": {
+    "keys": [
+      "AliExpress-Quantro100"
+    ],
+    "version": "8.180.6"
+  },
+  "AliExpress-hxreborn": {
+    "keys": [
+      "AliExpress-hxreborn"
+    ],
+    "version": "8.180.6"
+  },
+  "AppSales-Entree3k": {
+    "keys": [
+      "AppSales-Entree3k"
+    ],
+    "version": "13.0"
+  },
+  "CalcNote-binarymend": {
+    "keys": [
+      "CalcNote-binarymend"
+    ],
+    "version": "2.25.112"
+  },
+  "CapCut-durgesh0505": {
+    "keys": [
+      "CapCut-durgesh0505"
+    ],
+    "version": "20.5.0"
+  },
+  "CapCut-riky": {
+    "keys": [
+      "CapCut-riky"
+    ],
+    "version": "20.5.0"
+  },
+  "Duolingo-hoodles": {
+    "keys": [
+      "Duolingo-hoodles"
+    ],
+    "version": "6.106.7"
+  },
+  "Duolingo-hyzor": {
+    "keys": [
+      "Duolingo-hyzor"
+    ],
+    "version": "6.106.7"
+  },
+  "FairEmail-heval99": {
+    "keys": [
+      "FairEmail-heval99"
+    ],
+    "version": "1.2343"
+  },
+  "Flipkart-debakarr": {
+    "keys": [
+      "Flipkart-debakarr"
+    ],
+    "version": "7.6"
+  },
+  "FolderSync-hooman": {
+    "keys": [
+      "FolderSync-hooman"
+    ],
+    "version": "4.17.0"
+  },
+  "FolderSync-hyzor": {
+    "keys": [
+      "FolderSync-hyzor"
+    ],
+    "version": "4.17.0"
+  },
+  "GoogleKeyboard-jasonwu1994": {
+    "keys": [
+      "GoogleKeyboard-jasonwu1994"
+    ],
+    "version": "18.8.3.1022711984"
+  },
+  "GoogleKeyboard-jasonwu1994-Clone": {
+    "keys": [
+      "GoogleKeyboard-jasonwu1994-Clone"
+    ],
+    "version": "18.8.3.1022711984"
+  },
+  "GooglePhone-balu100": {
+    "keys": [
+      "GooglePhone-balu100"
+    ],
+    "version": "248.0.1022333004-go"
+  },
+  "GooglePhone-hooman": {
+    "keys": [
+      "GooglePhone-hooman"
+    ],
+    "version": "248.0.1022333004-go"
+  },
+  "Hermit-Lain": {
+    "keys": [
+      "Hermit-Lain"
+    ],
+    "version": "32.1.1"
+  },
+  "Hermit-mwbra130": {
+    "keys": [
+      "Hermit-mwbra130"
+    ],
+    "version": "32.1.1"
+  },
+  "Letterboxd-mvaishak": {
+    "keys": [
+      "Letterboxd-mvaishak"
+    ],
+    "version": "3.6.12"
+  },
+  "Letterboxd-mvaishak-MaterialYou": {
+    "keys": [
+      "Letterboxd-mvaishak-MaterialYou"
+    ],
+    "version": "3.6.12"
+  },
+  "LinkedIn-lokesh": {
+    "keys": [
+      "LinkedIn-lokesh"
+    ],
+    "version": "4.1.1278"
+  },
+  "LinkedIn-michii": {
+    "keys": [
+      "LinkedIn-michii"
+    ],
+    "version": "4.1.1278"
+  },
+  "MacroDroid-Paresh": {
+    "keys": [
+      "MacroDroid-Paresh"
+    ],
+    "version": "6.2.9"
+  },
+  "MacroDroid-rushiranpise": {
+    "keys": [
+      "MacroDroid-rushiranpise"
+    ],
+    "version": "6.2.9"
+  },
+  "Meesho-debakarr": {
+    "keys": [
+      "Meesho-debakarr"
+    ],
+    "version": "30.2"
+  },
+  "NiagaraLauncher-Entree3k": {
+    "keys": [
+      "NiagaraLauncher-Entree3k"
+    ],
+    "version": "1.16.37"
+  },
+  "Nuvio-liongalahad-AndroidTV": {
+    "keys": [
+      "Nuvio-liongalahad-AndroidTV"
+    ],
+    "version": "1.1.1"
+  },
+  "Nuvio-liongalahad-AndroidTV-Clone": {
+    "keys": [
+      "Nuvio-liongalahad-AndroidTV-Clone"
+    ],
+    "version": "1.1.1"
+  },
+  "Sofascore-heval99": {
+    "keys": [
+      "Sofascore-heval99"
+    ],
+    "version": "26.11.23"
+  },
+  "Symfonium-binarymend": {
+    "keys": [
+      "Symfonium-binarymend"
+    ],
+    "version": "15.1.0"
+  },
+  "Twitch-Lurk": {
+    "keys": [
+      "Twitch-Lurk"
+    ],
+    "version": "32.3.0"
+  },
+  "Twitch-ajstrick81-AndroidTV": {
+    "keys": [
+      "Twitch-ajstrick81-AndroidTV"
+    ],
+    "version": "13.0.0.3"
+  },
+  "Twitch-hooman": {
+    "keys": [
+      "Twitch-hooman"
+    ],
+    "version": "32.3.0"
+  },
+  "Twitter-Piko": {
+    "keys": [
+      "Twitter-Piko"
+    ],
+    "version": "12.48.1-prod.01"
+  },
+  "Twitter-Piko-MaterialYou": {
+    "keys": [
+      "Twitter-Piko-MaterialYou"
+    ],
+    "version": "12.48.1-prod.01"
+  },
+  "Twitter-Piko-NewX": {
+    "keys": [
+      "Twitter-Piko-NewX"
+    ],
+    "version": "12.48.1-prod.01"
+  },
+  "aCalendar-binarymend": {
+    "keys": [
+      "aCalendar-binarymend"
+    ],
+    "version": "2.9.6"
+  },
+  "aCalendar-hxreborn": {
+    "keys": [
+      "aCalendar-hxreborn"
+    ],
+    "version": "2.9.6"
   }
 }

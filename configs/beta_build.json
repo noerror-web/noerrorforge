@@ -1,7 +1,8 @@
 {
   "patches-version": "beta",
   "GooglePhotos-DeVanced": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "DeVanced",
@@ -11,7 +12,8 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -23,7 +25,8 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -35,7 +38,8 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "Instagram-brosssh": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "brosssh/morphe-patches",
@@ -45,7 +49,8 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-brosssh-Clone": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "variant": "Clone",
@@ -80,7 +85,63 @@
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram",
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
+  "GoogleKeyboard-jasonwu1994": {
+    "patches-source": "jasonwu1994/Gboard-patches",
+    "brand": "jasonwu1994",
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.google.android.inputmethod.latin",
+    "app-name": "Google Keyboard",
+    "build-mode": "both",
+    "excluded-patches": "'Package Rename'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/gboard",
+    "uptodown-dlurl": "https://gboard-go.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/gboard-the-google-keyboard-app/com.google.android.inputmethod.latin",
+    "apkcombo-dlurl": "https://apkcombo.com/gboard/com.google.android.inputmethod.latin",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.google.android.inputmethod.latin"
+  },
+  "GoogleKeyboard-jasonwu1994-Clone": {
+    "patches-source": "jasonwu1994/Gboard-patches",
+    "brand": "jasonwu1994",
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.google.android.inputmethod.latin",
+    "app-name": "Google Keyboard",
+    "variant": "Clone",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/google-inc/gboard",
+    "uptodown-dlurl": "https://gboard-go.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/gboard-the-google-keyboard-app/com.google.android.inputmethod.latin",
+    "apkcombo-dlurl": "https://apkcombo.com/gboard/com.google.android.inputmethod.latin",
+    "archive-dlurl": "https://archive.org/download/geologically/apks/com.google.android.inputmethod.latin"
+  },
+  "Nuvio-liongalahad-AndroidTV": {
+    "patches-source": "liongalahad/nuviotv-morphe-patches",
+    "brand": "liongalahad",
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.nuvio.tv",
+    "app-name": "Nuvio",
+    "variant": "Android TV",
+    "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
+    "excluded-patches": "'Side-by-side installation'",
+    "github-dlurl": "https://github.com/NuvioMedia/NuvioTV",
+    "github-regex": "app-full-universal-release\\.apk"
+  },
+  "Nuvio-liongalahad-AndroidTV-Clone": {
+    "patches-source": "liongalahad/nuviotv-morphe-patches",
+    "brand": "liongalahad",
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.nuvio.tv",
+    "app-name": "Nuvio",
+    "variant": "Android TV",
+    "sub-variant": "Clone",
+    "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
+    "github-dlurl": "https://github.com/NuvioMedia/NuvioTV",
+    "github-regex": "app-full-universal-release\\.apk"
+  },
   "Reddit-Morphe": {
+    "arch": "all",
     "enabled": true,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
@@ -94,6 +155,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Reddit-Morphe-Experimental": {
+    "arch": "all",
     "enabled": true,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
@@ -108,7 +170,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage"
   },
   "TikTok-hxreborn": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "hxreborn/hxreborn-tiktok-patches",
@@ -119,7 +182,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-icysymmetra": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "icysymmetra/tiktok-patches-for-morphe",
@@ -130,6 +194,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "Truecaller-bufferk": {
+    "arch": "all",
     "enabled": true,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
@@ -141,6 +206,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
+    "arch": "all",
     "enabled": true,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
@@ -152,8 +218,48 @@
     "uptodown-dlurl": "https://truecaller.en.uptodown.com/android",
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
+  "Twitter-Piko": {
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.twitter.android",
+    "app-name": "Twitter",
+    "patches-source": "crimera/piko",
+    "build-mode": "both",
+    "brand": "Piko",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
+    "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
+  },
+  "Twitter-Piko-MaterialYou": {
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.twitter.android",
+    "app-name": "Twitter",
+    "variant": "Material You",
+    "patches-source": "crimera/piko",
+    "build-mode": "both",
+    "brand": "Piko",
+    "included-patches": "'Bring back twitter' 'Dynamic color'",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter/",
+    "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
+  },
+  "Twitter-Piko-NewX": {
+    "arch": "all",
+    "enabled": true,
+    "pkg-name": "com.twitter.android",
+    "app-name": "Twitter",
+    "brand": "Piko",
+    "variant": "NewX",
+    "version": "new",
+    "patches-source": "crimera/piko",
+    "apkmirror-dlurl": "https://www.apkmirror.com/apk/x-corp/twitter",
+    "uptodown-dlurl": "https://twitter.en.uptodown.com/android",
+    "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
+  },
   "YouTubeMusic-Morphe": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -167,7 +273,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-Morphe-Experimental": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -183,7 +290,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -197,7 +305,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-Morphe-Experimental": {
-    "enabled": false,
+    "arch": "all",
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",

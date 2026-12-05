@@ -52,6 +52,13 @@
       "shared": "1c29accc9255fcf425f6651eea76d7d3"
     }
   },
+  "balu100/googledialerenablecallrecording": {
+    "beta": {},
+    "stable": {
+      "com.google.android.dialer": "e6347d7f68a9bda9bcd98b8530702879",
+      "shared": "a7dca3f12acb91329db36432eef357de"
+    }
+  },
   "bearinmindcat/morphe-patches": {
     "beta": {},
     "stable": {
@@ -115,6 +122,14 @@
       "shared": "0a00b99b1db2284e02de7fc0da0a6b5d"
     }
   },
+  "debakarr/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.flipkart.android": "82fd8370540c5f2ef8c07382238f0950",
+      "com.meesho.supply": "7a9a82f28d5e224a2449c58f49a5665f",
+      "shared": "830fd34752c620fcaba824d5ea0a214e"
+    }
+  },
   "dh6k/morphe-patches": {
     "beta": {},
     "stable": {
@@ -137,6 +152,14 @@
       "shared": "17913a7ed506ebb80de04aa98b70bf48"
     }
   },
+  "entree3k/morning-entree-patches": {
+    "beta": {},
+    "stable": {
+      "bitpit.launcher": "db88293dac51bb753deefa3122bda5e7",
+      "net.tsapps.appsales": "a1f7b55a50346d1b78515a28f7fb48d0",
+      "shared": "429cf9adc1a48161baa574e5278115c3"
+    }
+  },
   "fripe070/pixivpatches": {
     "beta": {},
     "stable": {
@@ -149,6 +172,13 @@
     "stable": {
       "com.brave.browser": "b1bae0f1079c7f05081ab23d0e09fa49",
       "shared": "e2ce18c964409cf0dc4f91bc4ef85543"
+    }
+  },
+  "heyymichii/michii-patches": {
+    "beta": {},
+    "stable": {
+      "com.linkedin.android": "9192bedc7a4fa37eadb324e8fe4db339",
+      "shared": "3d14bd460d712e88a7ab80afd48cd175"
     }
   },
   "hxreborn/hxreborn-tiktok-patches": {
@@ -209,11 +239,35 @@
     "beta": {},
     "stable": {}
   },
+  "jasonwu1994/gboard-patches": {
+    "beta": {
+      "com.google.android.inputmethod.latin": "de317a5e8fcba59e30381b80df91c1f9",
+      "shared": "95c3b51bd5e88323b3a6da883148955a"
+    },
+    "stable": {
+      "com.google.android.inputmethod.latin": "315e48a486eb3b5d19ea7a7ba6b1d34e",
+      "shared": "0af357354b88341b01ad98a9e1225d4d"
+    }
+  },
   "jkennethcarino/adobo": {
     "beta": {},
     "stable": {
       "com.reddit.frontpage": "7edce35afeb830bf89611fca6f1eafc5",
       "shared": "901232ada5d0e3142e1f08be0a83ab5f"
+    }
+  },
+  "jordanwoodson/lurk-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "shared": "607beab51fd69f0bda3d395ac13217e2",
+      "tv.twitch.android.app": "22a9a4b9ad93c760561af4fdec9c51a1"
+    }
+  },
+  "kiraio-moe/lain-patches": {
+    "beta": {},
+    "stable": {
+      "com.chimbori.hermitcrab": "a411ab5f559bb480d2dd4c48fc6a5f2c",
+      "shared": "6059b2f6ef193d832695e5afa25ee19a"
     }
   },
   "kurageno8156-lgtm/tiktok-lite-patches": {
@@ -228,6 +282,20 @@
       "shared": "1e38e0a0f01f989e46d113c418478879"
     }
   },
+  "liongalahad/nuviotv-morphe-patches": {
+    "beta": {
+      "com.nuvio.tv": "cf66265ab9e6a5258719de67781fb427",
+      "shared": "00f151afab19ee3036857568a69cac14"
+    },
+    "stable": {}
+  },
+  "lokesh-sparrow/loki-patches": {
+    "beta": {},
+    "stable": {
+      "com.linkedin.android": "043ddb27c8a80e91ad84d15168956934",
+      "shared": "3ec2fb95706b3cd5f1cf047db44e3536"
+    }
+  },
   "morpheapp/morphe-patches": {
     "beta": {
       "com.google.android.apps.youtube.music": "3c1a01737e620c9b04cc23fc63ec65c9",
@@ -238,6 +306,20 @@
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
       "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
       "shared": "62c3208c5c00e15c74714d1564e62458"
+    }
+  },
+  "mvaishak/letterboxd-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.letterboxd.letterboxd": "aa8cce220b9b6c074adb75624d538493",
+      "shared": "c9b415e5dde5f9c078c68863d52cf677"
+    }
+  },
+  "mwbra130/retro-bowl-college": {
+    "beta": {},
+    "stable": {
+      "com.chimbori.hermitcrab": "fafe0e66c123bfe74086c0164a0eba37",
+      "shared": "ed64f9493e2d263bbf379cf0a42c6805"
     }
   },
   "newuser7171/telegram-morphe-patches-": {
@@ -269,6 +351,13 @@
     "stable": {
       "com.chess": "57939a8096857364214851562bd4b503",
       "shared": "af397fbb9e164098e892d226e0b66ac7"
+    }
+  },
+  "quantro100/morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.alibaba.aliexpresshd": "db1739d61bbc548a390d6c39dcf6f2f9",
+      "shared": "29ccc7f8306a556542e4d41b869adf94"
     }
   },
   "raincord/rainxposed": {
