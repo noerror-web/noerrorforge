@@ -2,7 +2,7 @@
   "patches-version": "beta",
   "GooglePhotos-DeVanced": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "DeVanced",
@@ -89,7 +89,7 @@
     "patches-source": "jasonwu1994/Gboard-patches",
     "brand": "jasonwu1994",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.inputmethod.latin",
     "app-name": "Google Keyboard",
     "build-mode": "both",
@@ -104,7 +104,7 @@
     "patches-source": "jasonwu1994/Gboard-patches",
     "brand": "jasonwu1994",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.inputmethod.latin",
     "app-name": "Google Keyboard",
     "variant": "Clone",
@@ -118,7 +118,7 @@
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -131,7 +131,7 @@
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -142,7 +142,7 @@
   },
   "Reddit-Morphe": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -156,7 +156,7 @@
   },
   "Reddit-Morphe-Experimental": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -171,7 +171,7 @@
   },
   "TikTok-hxreborn": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "hxreborn/hxreborn-tiktok-patches",
@@ -183,7 +183,7 @@
   },
   "TikTok-icysymmetra": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "icysymmetra/tiktok-patches-for-morphe",
@@ -195,7 +195,7 @@
   },
   "Truecaller-bufferk": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "patches-source": "bufferk/morphe-patches",
@@ -207,7 +207,7 @@
   },
   "Truecaller-heval99": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
     "brand": "heval99",
@@ -220,7 +220,7 @@
   },
   "Twitter-Piko": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -232,7 +232,7 @@
   },
   "Twitter-Piko-MaterialYou": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "variant": "Material You",
@@ -246,7 +246,7 @@
   },
   "Twitter-Piko-NewX": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
@@ -259,7 +259,7 @@
   },
   "YouTubeMusic-Morphe": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -274,7 +274,7 @@
   },
   "YouTubeMusic-Morphe-Experimental": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -291,7 +291,7 @@
   },
   "YouTube-Morphe": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -306,7 +306,7 @@
   },
   "YouTube-Morphe-Experimental": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
