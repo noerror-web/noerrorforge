@@ -26,6 +26,9 @@
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
 },
+"release/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
+"size": 93121760
+},
 "release/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
 "size": 90921835
 },
@@ -89,14 +92,23 @@
 "release/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
 "size": 62526807
 },
+"release/reddit-adobo-v2026.47.0-arm-v7a.apk": {
+"size": 92251276
+},
 "release/reddit-adobo-v2026.47.0-arm64-v8a.apk": {
 "size": 91752672
 },
 "release/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
 "size": 89905828
 },
+"release/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
+"size": 94570446
+},
 "release/reddit-morphe-v2026.40.0-arm-v7a.apk": {
 "size": 90160618
+},
+"release/reddit-morphe-v2026.40.0-arm64-v8a.apk": {
+"size": 92470754
 },
 "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
 "size": 50908006
@@ -142,6 +154,9 @@
 },
 "release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
 "size": 83357220
+},
+"release/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
+"size": 93736379
 },
 "release/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
 "size": 68216224
