@@ -14,11 +14,20 @@
 "release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
 "size": 97248987
 },
+"release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 109149623
+},
 "release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
 "size": 97002338
 },
+"release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 108902974
+},
 "release/google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
 "size": 97183451
+},
+"release/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 109100471
 },
 "release/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk": {
 "size": 91007695
@@ -167,11 +176,17 @@
 "release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
 "size": 54769614
 },
+"release/truecaller-bufferk-v26.10.6-arm-v7a.apk": {
+"size": 114161295
+},
 "release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
 "size": 106074998
 },
 "release/truecaller-heval99-v26.46.7-arm64-v8a.apk": {
 "size": 107778908
+},
+"release/truecaller-paresh-v26.10.6-arm-v7a.apk": {
+"size": 114210447
 },
 "release/tubi-ajstrick81-android-tv-v10.40.5000-all.apk": {
 "size": 63236559
