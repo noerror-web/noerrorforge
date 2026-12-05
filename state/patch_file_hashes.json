@@ -1,4 +1,72 @@
 {
+  "ajstrick81/morphe-androidtv-patches": {
+    "beta": {},
+    "stable": {
+      "com.amazon.amazonvideo.livingroom": "81440eb78f2e6e9ffe7f3f034163557b",
+      "com.disney.disneyplus": "4ba5a3cd364db671e4c6ece7feb0df9b",
+      "com.netflix.ninja": "e1649ccf15e214224a23a5519304b8a5",
+      "com.peacocktv.peacockandroid": "acac5ec0210ac75ae77b93c38f4a37d3",
+      "com.tubitv": "4b847b918a76f03cf1bd13c0c87cfedb",
+      "com.univision.prendetv": "709c9f7d3dce9242c350c8fa37599181",
+      "com.wbd.hbomax": "a867c12ba2eefc76604c74d03a4f4fd4",
+      "shared": "47ade64c0212669b1126990c7d102374",
+      "tv.pluto.android": "acd0c0ffef0b29f75340794d46e0e1c9"
+    }
+  },
+  "arandomhooman/hoomans-morphe-patches": {
+    "beta": {},
+    "stable": {
+      "com.adobe.reader": "eab937553954116a13d220032965c949",
+      "com.camerasideas.instashot": "78c9f84c54e3f8b32ceaf574d2e6c76a",
+      "com.overdevs.at4k": "aacadc3b9c4bb1abc93ef1fec3d23400",
+      "com.paget96.batteryguru": "9fad4e56a6eacf6894b23807c4106137",
+      "com.realbyteapps.moneymanagerfree": "b9e5b1df052f0ce024a4baa510b9ea61",
+      "com.todoist": "286fac8822df6e6d81a6431dc6ced576",
+      "com.tumblr": "dcc3993223d4d6aa8bc7942eca4b18dd",
+      "shared": "419b00daa7dd52bf4dfb8d8d2f279b24"
+    }
+  },
+  "aunali321/revancedexperiments": {
+    "beta": {},
+    "stable": {
+      "com.instagram.android": "ff2d1822f9ce7a3cbef9c47effbd2b1f",
+      "org.telegram.messenger": "15b1a310f52541ae1e311491cf1ca092",
+      "org.telegram.messenger.web": "15b1a310f52541ae1e311491cf1ca092",
+      "shared": "1c29accc9255fcf425f6651eea76d7d3"
+    }
+  },
+  "brosssh/morphe-patches": {
+    "beta": {
+      "com.instagram.android": "c964a1c3f7d643bebcb3c27e4b86487c",
+      "shared": "e8477a3349f8bb6238d3bdfde82b803b"
+    },
+    "stable": {
+      "com.instagram.android": "efab2a964a11129ee3e218a482255ae3",
+      "shared": "e8477a3349f8bb6238d3bdfde82b803b"
+    }
+  },
+  "crimera/piko": {
+    "beta": {
+      "com.instagram.android": "9c2eeb167efdff30f769f46ca3e93d0a",
+      "shared": "3a18882ec98a70e8dda70aeffdc83f13"
+    },
+    "stable": {
+      "com.instagram.android": "c13b67ded64f5888dbca1c35c14977ad",
+      "shared": "0a00b99b1db2284e02de7fc0da0a6b5d"
+    }
+  },
+  "instafel/pc-rel": {
+    "beta": {},
+    "stable": {}
+  },
+  "lavinhoque33/revanced-patches": {
+    "beta": {},
+    "stable": {
+      "com.google.android.apps.youtube.music": "e60ca5c5ab207e11dfa058da80a52726",
+      "com.google.android.youtube": "a1de73fae629873a55827440e6563d99",
+      "shared": "d4fa9631b26d8abdd66f7b652adc475d"
+    }
+  },
   "morpheapp/morphe-patches": {
     "beta": {
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
@@ -9,6 +77,23 @@
       "com.google.android.apps.youtube.music": "49a817d732fa7186b9aae7335a91c857",
       "com.google.android.youtube": "a19d3f234a75c5570956a6f9a8c63c9a",
       "shared": "62c3208c5c00e15c74714d1564e62458"
+    }
+  },
+  "newuser7171/telegram-morphe-patches-": {
+    "beta": {},
+    "stable": {
+      "org.telegram.messenger": "ef339c5b3af321490258dc438d7d7939",
+      "org.telegram.messenger.web": "ef339c5b3af321490258dc438d7d7939",
+      "org.telegram.plus": "ef339c5b3af321490258dc438d7d7939",
+      "shared": "28852793c8ee778cf991bca994ae43fc"
+    }
+  },
+  "paresh-maheshwari/paresh-patches": {
+    "beta": {},
+    "stable": {
+      "org.telegram.messenger.web": "d590bc2abddd94ca5c49a27aa191abfc",
+      "org.telegram.plus": "abb92126213b44e2d638188fe926c99e",
+      "shared": "5b84fc998e5bc59f64763778f064cd4f"
     }
   },
   "rushiranpise/morphe-patches": {
@@ -32,6 +117,21 @@
       "it.mirko.beta": "11406f13d03be74117db959c5b2559f6",
       "org.hola.play": "dfa21e9a6594658071677df882af8676",
       "shared": "3feee68e9fca7acb1461160dc0edc12a"
+    }
+  },
+  "sysadmindoc/hushgram": {
+    "beta": {},
+    "stable": {
+      "com.instagram.android": "e9ff997695c82ecf9c14e36bd5d71de4",
+      "shared": "c4316b8f8cd561d11d9cf573c51fa5d2"
+    }
+  },
+  "sysadmindoc/hushtelegram": {
+    "beta": {},
+    "stable": {
+      "org.telegram.messenger": "7eae1537c0a3b29160234b67771598cc",
+      "org.telegram.messenger.web": "1b930e36c9252e310e90a8b494fe3736",
+      "shared": "b7ef1a9bd0f79556a6ab1143e1bfd448"
     }
   }
 }

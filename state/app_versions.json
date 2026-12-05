@@ -226,5 +226,227 @@
       "YouTubeMusic-Morphe-Experimental"
     ],
     "version": "9.47.53"
+  },
+  "AT4KLauncher-hooman-AndroidTV": {
+    "keys": [
+      "AT4KLauncher-hooman-AndroidTV"
+    ],
+    "version": "1.4"
+  },
+  "AdobeAcrobat-hooman": {
+    "keys": [
+      "AdobeAcrobat-hooman"
+    ],
+    "version": "26.12.0"
+  },
+  "BatteryGuru-hooman": {
+    "keys": [
+      "BatteryGuru-hooman"
+    ],
+    "version": "2.5.1.2"
+  },
+  "DisneyPlus-ajstrick81-AndroidTV": {
+    "keys": [
+      "DisneyPlus-ajstrick81-AndroidTV"
+    ],
+    "version": "26.22.0+rc3-2026.12.02"
+  },
+  "HBOMax-ajstrick81-AndroidTV": {
+    "keys": [
+      "HBOMax-ajstrick81-AndroidTV"
+    ],
+    "version": "22.2.0.77"
+  },
+  "InShot-hooman": {
+    "keys": [
+      "InShot-hooman"
+    ],
+    "version": "2.250.1556"
+  },
+  "Instagram-Aunali321": {
+    "keys": [
+      "Instagram-Aunali321"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-HushGram": {
+    "keys": [
+      "Instagram-HushGram"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-HushGram-Clone": {
+    "keys": [
+      "Instagram-HushGram-Clone"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-InstaFel": {
+    "keys": [
+      "Instagram-InstaFel"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-InstaFel-Clone": {
+    "keys": [
+      "Instagram-InstaFel-Clone"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-Piko": {
+    "keys": [
+      "Instagram-Piko"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-Piko-Clone": {
+    "keys": [
+      "Instagram-Piko-Clone"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-brosssh": {
+    "keys": [
+      "Instagram-brosssh"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "Instagram-brosssh-Clone": {
+    "keys": [
+      "Instagram-brosssh-Clone"
+    ],
+    "version": "457.0.0.55.73"
+  },
+  "MoneyManager-hooman": {
+    "keys": [
+      "MoneyManager-hooman"
+    ],
+    "version": "4.13.3 GF"
+  },
+  "Netflix-ajstrick81-AndroidTV": {
+    "keys": [
+      "Netflix-ajstrick81-AndroidTV"
+    ],
+    "version": "13.2.4 build 28901"
+  },
+  "Peacock-ajstrick81-AndroidTV": {
+    "keys": [
+      "Peacock-ajstrick81-AndroidTV"
+    ],
+    "version": "7.11.200"
+  },
+  "PlusMessenger-Paresh": {
+    "keys": [
+      "PlusMessenger-Paresh"
+    ],
+    "version": "13.2.2.1"
+  },
+  "PlusMessenger-newuser7171": {
+    "keys": [
+      "PlusMessenger-newuser7171"
+    ],
+    "version": "13.2.2.1"
+  },
+  "PlutoTV-ajstrick81-AndroidTV": {
+    "keys": [
+      "PlutoTV-ajstrick81-AndroidTV"
+    ],
+    "version": "17.5.0"
+  },
+  "PrimeVideo-ajstrick81-AndroidTV": {
+    "keys": [
+      "PrimeVideo-ajstrick81-AndroidTV"
+    ],
+    "version": "6.24.15+v16.0.1.422-allAbis"
+  },
+  "PrimeVideo-ajstrick81-AndroidTV-Clone": {
+    "keys": [
+      "PrimeVideo-ajstrick81-AndroidTV-Clone"
+    ],
+    "version": "6.24.15+v16.0.1.422-allAbis"
+  },
+  "Telegram-Aunali321-FOSS": {
+    "keys": [
+      "Telegram-Aunali321-FOSS"
+    ],
+    "version": "13.4.2"
+  },
+  "Telegram-Aunali321-GooglePlay": {
+    "keys": [
+      "Telegram-Aunali321-GooglePlay"
+    ],
+    "version": "13.4.4"
+  },
+  "Telegram-HushTelegram-FOSS": {
+    "keys": [
+      "Telegram-HushTelegram-FOSS"
+    ],
+    "version": "13.4.2"
+  },
+  "Telegram-HushTelegram-GooglePlay": {
+    "keys": [
+      "Telegram-HushTelegram-GooglePlay"
+    ],
+    "version": "13.4.4"
+  },
+  "Telegram-Paresh-FOSS": {
+    "keys": [
+      "Telegram-Paresh-FOSS"
+    ],
+    "version": "13.4.2"
+  },
+  "Telegram-newuser7171-FOSS": {
+    "keys": [
+      "Telegram-newuser7171-FOSS"
+    ],
+    "version": "13.4.2"
+  },
+  "Telegram-newuser7171-GooglePlay": {
+    "keys": [
+      "Telegram-newuser7171-GooglePlay"
+    ],
+    "version": "13.4.4"
+  },
+  "Telegram-rushiranpise-GooglePlay": {
+    "keys": [
+      "Telegram-rushiranpise-GooglePlay"
+    ],
+    "version": "13.4.4"
+  },
+  "Todoist-hooman": {
+    "keys": [
+      "Todoist-hooman"
+    ],
+    "version": "v11474"
+  },
+  "Tubi-ajstrick81-AndroidTV": {
+    "keys": [
+      "Tubi-ajstrick81-AndroidTV"
+    ],
+    "version": "10.48.5000"
+  },
+  "Tumblr-hooman": {
+    "keys": [
+      "Tumblr-hooman"
+    ],
+    "version": "47.4.1.100"
+  },
+  "ViX-ajstrick81-AndroidTV": {
+    "keys": [
+      "ViX-ajstrick81-AndroidTV"
+    ],
+    "version": "4.53.0_tv"
+  },
+  "YouTube-lavinhoque33": {
+    "keys": [
+      "YouTube-lavinhoque33"
+    ],
+    "version": "21.49.124"
+  },
+  "YouTubeMusic-lavinhoque33": {
+    "keys": [
+      "YouTubeMusic-lavinhoque33"
+    ],
+    "version": "9.47.53"
   }
 }

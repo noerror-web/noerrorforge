@@ -1,4 +1,401 @@
 {
-  "stable": {},
-  "beta": {}
+  "stable": {
+    "DisneyPlus-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "bd4ac9c66917ef5fc952ac857876cc4813c28cfe"
+    },
+    "PrimeVideo-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "89f709e2b2bbf00d144c18587ee1bf0e3011c79e"
+    },
+    "PrimeVideo-ajstrick81-AndroidTV-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "be0f89a7c3eac330fd19ff13d0c30987e8f86529"
+    },
+    "HBOMax-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b05183f09fc960ee34c1e99b197dd619b45283bb"
+    },
+    "Peacock-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e5bf97ae0e3574dd35d94e74b116a5e3b92bae4a"
+    },
+    "Tubi-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "af51472ca79eca1a01d3fb5815f27cd91ecc85f6"
+    },
+    "ViX-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "13480de7849acf1430d7699daa544a216320c4ef"
+    },
+    "PlutoTV-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e79b820586840c6bc0201635e7bf4e6756a29ca9"
+    },
+    "Netflix-ajstrick81-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f9424803dc8297c2cb13010711f46eda2969fae8"
+    },
+    "BatteryGuru-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a837d4663e0fb11954438b68bbd391c3566d1267"
+    },
+    "MoneyManager-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ab7a4d11c8558925cd94cdb223b3f508ac53954d"
+    },
+    "AT4KLauncher-hooman-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "all"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7bac758f01960b998ba80785b457d3ebdb287a92"
+    },
+    "AdobeAcrobat-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ccd2e4f6bed8a60bd34922312a52e7a6cef4be93"
+    },
+    "InShot-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ba4de20bfeda4e9291969eae7ba230f0ea09ef5c"
+    },
+    "Todoist-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "78f0aef821c469d9a673b5b2e275008d1966ca1d"
+    },
+    "Tumblr-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "21b1ef76841c1fa8c16721bce7bd536ea85a26e9"
+    },
+    "Instagram-Aunali321": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "685cb004159b207705c81cda9c53ab8af5e7cfcf"
+    },
+    "Instagram-brosssh": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5738ed64f9f0f4c69574269e38c175671c8dd953"
+    },
+    "Instagram-brosssh-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4174c12cc943029bc8720c6a42a49ab01c750f46"
+    },
+    "Instagram-InstaFel": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "60895a20f827eba314889bdb42d3498d8b7a88b5"
+    },
+    "Instagram-InstaFel-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4d1a39efaface545516aecba45e2e2dce44df6b6"
+    },
+    "Instagram-Piko": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "de4794c58fa674e95360a2689f4e870a42076f52"
+    },
+    "Instagram-Piko-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8ed281c860d9209d96d83c821e8b3472202ea2ff"
+    },
+    "Instagram-HushGram": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "47e38ef3ba1b5997988fe5a5954eb938faf0b467"
+    },
+    "Instagram-HushGram-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f1a9c337b2239c373a87330c8eaf1592b2de551f"
+    },
+    "Telegram-Aunali321-GooglePlay": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3fdb4b0177fe97de8148cc4c13898b7825f10c5b"
+    },
+    "Telegram-Aunali321-FOSS": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "1adc4281494fd7a984f45cb3de663824af5e445e"
+    },
+    "Telegram-Paresh-FOSS": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "96b64fcb34009e11b610d688505c5303d74fb5bc"
+    },
+    "PlusMessenger-Paresh": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4e64a7dadfd2cbfc27683fd8031a128bc65bcf93"
+    },
+    "Telegram-rushiranpise-GooglePlay": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "abbe02393dceca9911facd46fd680f95c15bfae4"
+    },
+    "Telegram-newuser7171-GooglePlay": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "59f2b1f4b2dbc1fac45af6d69076f74f09be32bd"
+    },
+    "Telegram-newuser7171-FOSS": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b5ef07ddf30fa64a0708b14c48e57e9f37e58cfb"
+    },
+    "PlusMessenger-newuser7171": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f9d1d4c0dae272524370cb86afba6c2e25d7b53d"
+    },
+    "Telegram-HushTelegram-FOSS": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ffeeae566139a787a40742323ed7ac1bf6bdad3f"
+    },
+    "Telegram-HushTelegram-GooglePlay": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "aca642b52d6806d922278baa0749fc99e6a573a9"
+    },
+    "YouTubeMusic-lavinhoque33": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f8a5f1eb721bcba86ffc45f6639bb2aebb6e4a3f"
+    },
+    "YouTube-lavinhoque33": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e13661a23e6ac443d73db9fea9ce9e698bdeed8e"
+    }
+  },
+  "beta": {
+    "Instagram-brosssh": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5738ed64f9f0f4c69574269e38c175671c8dd953"
+    },
+    "Instagram-brosssh-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4174c12cc943029bc8720c6a42a49ab01c750f46"
+    },
+    "Instagram-Piko": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "de4794c58fa674e95360a2689f4e870a42076f52"
+    },
+    "Instagram-Piko-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8ed281c860d9209d96d83c821e8b3472202ea2ff"
+    }
+  }
 }
