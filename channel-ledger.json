@@ -1,4 +1,7 @@
 {
+"release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
+"size": 126965632
+},
 "release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
 "size": 119291734
 },
@@ -31,6 +34,15 @@
 },
 "release/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
 "size": 109100471
+},
+"release/google-photos-akashsriram-v8.3.0.1032258758-arm-v7a.apk": {
+"size": 129487970
+},
+"release/google-photos-akashsriram-v8.3.0.1034681970-arm-v7a.apk": {
+"size": 129557602
+},
+"release/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk": {
+"size": 127073410
 },
 "release/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk": {
 "size": 91007695
@@ -202,6 +214,9 @@
 },
 "release/viber-devanced-v26.1.2.0-arm-v7a.apk": {
 "size": 117768230
+},
+"release/viber-devanced-v26.1.2.0-arm64-v8a.apk": {
+"size": 123629516
 },
 "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
 "size": 51012252
