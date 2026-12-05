@@ -1,6 +1,3 @@
-author = "noerror-web"
-author-page = "github.com/noerror-web/rvb"
-
 [YouTube-Morphe]
 enabled = true
 pkg-name = "com.google.android.youtube"
@@ -32,3 +29,44 @@ apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
 apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
+
+[YouTube-lavinhoque33]
+enabled = true
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+patches-source = "lavinhoque33/revanced-patches"
+brand = "lavinhoque33"
+build-mode = "both"
+patch-folder = "youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
+
+[YouTube-anddea]
+enabled = false
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+brand = "anddea"
+patches-version = "both"
+patches-source = "anddea/revanced-patches"
+cli-source = "Reseam/reseam"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
+
+[YouTube-Reseam]
+enabled = false
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+brand = "Reseam"
+patches-source = "Reseam/patches"
+cli-source = "Reseam/reseam"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
+apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
+
+
+
