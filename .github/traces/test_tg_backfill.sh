@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Gate for tg_backfill_releases.py — the release-page -> channel backfill.
+#
+# Offline: --plan selects from a fixture asset list and a fixture "already in
+# the channel" list, so what is asserted is the selection contract that keeps a
+# re-dispatch from reposting 50 GB: the size floor, the skip of existing
+# filenames, smallest-first order, and a hard failure when the run has no repo.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
+ROOT="$PWD"
+t=$(mktemp -d)
+trap 'rm -rf "$t"' EXIT
+
+fail=0
+passed=0
+ok() { passed=$((passed + 1)); }
+bad() {
+	echo "FAIL: $*"
+	fail=$((fail + 1))
+}
+
+cat >"$t/assets.json" <<'JSON'
+[
+ {"tag": "260001", "name": "small-app-v1.0-arm64-v8a.apk",     "size": 5000000,  "url": "u1"},
+ {"tag": "260001", "name": "medium-app-v2.0-arm64-v8a.apk",    "size": 60000000, "url": "u2"},
+ {"tag": "260002", "name": "already-posted-v3.0-arm-v7a.apk",  "size": 300000000, "url": "u3"},
+ {"tag": "260003", "name": "huge-app-v4.0-armeabi-v7a.apk",    "size": 600000000, "url": "u4"}
+]
+JSON
+printf 'already-posted-v3.0-arm-v7a.apk\n' >"$t/existing.txt"
+
+plan=$(python3 .github/scripts/tg_backfill_releases.py --plan \
+	--assets "$t/assets.json" --existing "$t/existing.txt" 2>&1) || bad "--plan exited non-zero"
+
+grep -qF "would post medium-app-v2.0-arm64-v8a.apk (60.0 MB)" <<<"$plan" && ok ||
+	bad "the 60 MB asset is missing from the plan"
+grep -qF "would post huge-app-v4.0-armeabi-v7a.apk (600.0 MB)" <<<"$plan" && ok ||
+	bad "the 600 MB asset is missing from the plan"
+grep -qF "small-app-v1.0-arm64-v8a.apk" <<<"$plan" && bad "an asset below the size floor was planned" || ok
+grep -qF "already-posted-v3.0-arm-v7a.apk" <<<"$plan" && bad "an asset already in the channel was planned" || ok
+grep -qx "plan: 2 of 4 asset(s), 0.66 GB" <<<"$plan" && ok || bad "plan summary is wrong: $(grep '^plan:' <<<"$plan")"
+
+# smallest first, so a short window finishes the most files
+first=$(grep -m1 "^would post" <<<"$plan")
+[[ "$first" == *medium-app* ]] && ok || bad "plan is not smallest-first (first: $first)"
+
+capped=$(python3 .github/scripts/tg_backfill_releases.py --plan \
+	--assets "$t/assets.json" --existing "$t/existing.txt" --max-files 1 2>&1)
+grep -qF "plan: 1 of 4 asset(s)" <<<"$capped" && ok || bad "--max-files did not cap the plan"
+grep -qF "huge-app" <<<"$capped" && bad "--max-files did not stop after the first asset" || ok
+
+everything=$(python3 .github/scripts/tg_backfill_releases.py --plan \
+	--assets "$t/assets.json" --min-mb 0 2>&1)
+grep -qF "plan: 4 of 4 asset(s)" <<<"$everything" && ok || bad "--min-mb 0 did not select everything"
+
+# a live run with nothing configured must fail loudly, not silently do nothing
+if out=$(env -u GH_REPO -u GITHUB_TOKEN python3 .github/scripts/tg_backfill_releases.py 2>&1); then
+	bad "a live run without GH_REPO exited zero"
+else
+	grep -qF "GH_REPO is not set" <<<"$out" && ok || bad "missing-repo message not printed"
+fi
+
+if python3 .github/scripts/tg_backfill_releases.py --plan >/dev/null 2>&1; then
+	bad "--plan without --assets exited zero"
+else
+	ok
+fi
+
+echo "$passed passed, $fail failed"
+[ "$fail" -eq 0 ]

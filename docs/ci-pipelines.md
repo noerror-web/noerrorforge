@@ -413,6 +413,18 @@ bot an admin that may post), optional `vars.TG_CHANNEL_TOPIC_ID` and
 `vars.TG_CHANNEL_URL`. Switching back is removing the variable — nothing is
 migrated, and files already in the channel stay there.
 
+### Backfilling the release page (`backfill-channel.yml`)
+
+Switching `PUBLISH_APKS_TO` only changes what *new* builds do; the assets already
+on the release page stay there. `backfill-channel.yml` is a manual dispatch that
+walks them one at a time with `tg_backfill_releases.py` — only assets at or above
+`min_mb` (default **50**, the cloud Bot API ceiling, which is why this runs on a
+runner with MTProto access rather than through `api.telegram.org`), smallest
+first, skipping any filename already in the channel. That skip *is* the resume
+pointer: a dispatch that exhausts `max_minutes` or the job timeout is continued
+by the next one, with no ledger to keep. Gate:
+`.github/traces/test_tg_backfill.sh` (offline `--plan` selection).
+
 ## Cleanup (`cleanup.yml`)
 
 1. `ophub/delete-releases-workflows` deletes releases and tags, keeping the newest

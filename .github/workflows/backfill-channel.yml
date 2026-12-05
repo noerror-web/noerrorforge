@@ -1,0 +1,88 @@
+name: Backfill channel
+
+# One-off / resumable backfill: upload the release assets that already exist on
+# the release page into the Telegram channel. Needs MTProto, which a runner has
+# and the cloud Bot API does not (it refuses anything over 50 MB).
+#
+# Resumable by construction: a filename already in the channel is skipped, so
+# re-dispatching after the time budget runs out continues where it stopped.
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_mb:
+        description: "Only assets at least this large (MB)"
+        required: false
+        default: "50"
+      max_files:
+        description: "Stop after N uploads (0 = no limit)"
+        required: false
+        default: "0"
+      max_minutes:
+        description: "Stop starting uploads after N minutes (0 = no limit)"
+        required: false
+        default: "300"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backfill-channel
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install Telethon
+        run: python3 -m pip install --disable-pip-version-check telethon==1.36.0
+
+      - name: Post the missing assets, one at a time
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_CHANNEL_ID: ${{ vars.TG_CHANNEL_ID }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/tg_backfill_releases.py \
+            --min-mb "${{ inputs.min_mb }}" \
+            --max-files "${{ inputs.max_files }}" \
+            --max-minutes "${{ inputs.max_minutes }}"
+
+      - name: Report the remaining backlog
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, urllib.request
+          repo = os.environ["GH_REPO"]
+          tok = os.environ["GITHUB_TOKEN"]
+          total = 0
+          page = 1
+          while True:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}")
+              req.add_header("Authorization", f"Bearer {tok}")
+              rel = json.load(urllib.request.urlopen(req))
+              if not rel:
+                  break
+              for r in rel:
+                  total += len(r["assets"])
+              page += 1
+          print(f"release assets on the release page: {total}")
+          PY
