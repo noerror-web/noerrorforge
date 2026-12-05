@@ -28,6 +28,11 @@ on:
       # real against a stubbed curl and asserts the sections a maintainer reads, so a change
       # to it must run the suite rather than only surface in the next build's notification.
       - ".github/scripts/build_report_failures.sh"
+      # Every send site reaches its chat and topic through notify_targets.sh, and
+      # test_notify_targets.sh drives the real release notifier against a stubbed curl:
+      # a change to the guard can misroute or drop a topic on all notification paths.
+      - ".github/scripts/notify_targets.sh"
+      - ".github/scripts/build_notify_telegram.sh"
       # The GitHub build log is tested by test_build_log_gh.sh with a stubbed gh.
       - ".github/scripts/build_notify_gh.sh"
       - ".github/scripts/notify_gh.sh"
@@ -72,5 +77,6 @@ jobs:
           bash .github/traces/test_archive_mirror.sh
           bash .github/traces/test_archive_pages.sh
           bash .github/traces/test_failure_report.sh
+          bash .github/traces/test_notify_targets.sh
           bash .github/traces/test_build_log_gh.sh
           bash .github/traces/test_version_watch.sh

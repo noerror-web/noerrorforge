@@ -483,6 +483,18 @@ fork with no token still exits 0 quietly) and after each script's own "nothing t
 send" early exit, so a clean run never fails over config nobody needed; a failed
 drain leaves its queue lines on the branch for the next attempt.
 
+**A private chat has no topics, and the chat id says which rule applies.**
+`TG_CHAT_ID` may be a bot's DM with one user instead of a group, and then no
+`TG_THREAD_*` is configured: Telegram gives a private chat a positive integer id and a
+group, supergroup or channel a negative one, so `tg_set_thread_args` reads the id
+rather than a separate "mode" variable that could contradict it. A positive id sends
+without `message_thread_id` — and reports a topic that is set anyway as ignored, since
+Telegram rejects the field there — while any other id keeps the forum rule above and
+refuses to send without one. Every send site appends the topic through that one
+function, so no two sites can disagree about it. In `build_notify_telegram.sh` the
+broadcast channel is a mirror, not a target: `TG_CHAT_ID_BROADCAST` unset means this
+repo mirrors the release note nowhere, the same skip an unset Discord webhook gets.
+
 ### Discord mirror (`notify_discord.sh`)
 
 Telegram is the author of every notification body and stays the result the run reports
@@ -515,7 +527,8 @@ Two rules that are easy to get wrong and are enforced in the library, not at the
   propagates the failure and the step shows red.
 
 An unset webhook is a **skip**, not a configuration error — unlike `TG_CHAT_ID`, whose
-absence is an error precisely because a *default* chat exists to be wrong about. Here the
+absence is an error precisely because a *default* chat exists to be wrong about, and like
+`TG_CHAT_ID_BROADCAST`, the optional channel mirror. Here the
 URL is both the destination and the credential, so there is nothing to guess: no channel
 means that sink is not mirrored, and a fork holding neither credential stays silent. The
 URL therefore lives in repository **secrets** (it carries its token), never in a variable

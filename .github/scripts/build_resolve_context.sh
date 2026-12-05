@@ -30,7 +30,7 @@ fi
 if [ "$IS_BETA" = true ]; then
   echo "IS_PRERELEASE=true" >> "$GITHUB_OUTPUT"
   echo "TG_THREAD_ID=${TG_THREAD_BETA-}" >> "$GITHUB_OUTPUT"
-  [ -n "${TG_THREAD_BETA-}" ] || echo "::warning::TG_THREAD_BETA is not set; the Notify telegram step will refuse to send."
+  [ -n "${TG_THREAD_BETA-}" ] || echo "::warning::TG_THREAD_BETA is not set; the Notify telegram step will refuse to send unless TG_CHAT_ID is a private chat (a DM needs no topic)."
   echo "TITLE_SUFFIX= (Pre-release)" >> "$GITHUB_OUTPUT"
   echo "ARCHIVE_TAG=beta" >> "$GITHUB_OUTPUT"
 else

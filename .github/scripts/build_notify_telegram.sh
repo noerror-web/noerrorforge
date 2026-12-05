@@ -32,13 +32,14 @@ if [ ! -f "$BUILD_FILE" ]; then
   exit 1
 fi
 
-# The group post needs its topic (the chat is a forum - a threadless send would
-# land in General) and the broadcast channel is a second, separate target, so all
-# three are required before anything goes out.
+# The chat is required from repo variables only (see notify_targets.sh). So is its
+# topic when the chat is a forum, but a private chat has none: tg_set_thread_args
+# owns that decision. The broadcast channel is a mirror sink, not a target — unset
+# means this repo has no channel to mirror the note to, the same skip an unset
+# Discord webhook gets.
 tg_require_targets \
-  "TG_CHAT_ID=${TG_CHAT_ID:-}" \
-  "TG_THREAD_ID=${TG_THREAD_ID:-}" \
-  "TG_CHAT_ID_BROADCAST=${TG_CHAT_ID_BROADCAST:-}" || exit 1
+  "TG_CHAT_ID=${TG_CHAT_ID:-}" || exit 1
+tg_set_thread_args "${TG_CHAT_ID}" "${TG_THREAD_ID:-}" TG_THREAD_ID || exit 1
 
 BODY="$(sed \
   -e 's/&/&amp;/g; s/</\&lt;/g; s/>/\&gt;/g' \
@@ -72,14 +73,16 @@ send_chunk() {
     --data-urlencode "disable_web_page_preview=true" \
     --data-urlencode "text=${text}" \
     --data-urlencode "chat_id=${TG_CHAT_ID}" \
-    --data-urlencode "message_thread_id=${TG_THREAD_ID}" \
+    "${TG_CURL_THREAD[@]}" \
     "https://api.telegram.org/bot${TG_TOKEN}/sendMessage"
-  curl -s -X POST \
-    --data-urlencode "parse_mode=HTML" \
-    --data-urlencode "disable_web_page_preview=true" \
-    --data-urlencode "text=${text}" \
-    --data-urlencode "chat_id=${TG_CHAT_ID_BROADCAST}" \
-    "https://api.telegram.org/bot${TG_TOKEN}/sendMessage"
+  if [ -n "${TG_CHAT_ID_BROADCAST:-}" ]; then
+    curl -s -X POST \
+      --data-urlencode "parse_mode=HTML" \
+      --data-urlencode "disable_web_page_preview=true" \
+      --data-urlencode "text=${text}" \
+      --data-urlencode "chat_id=${TG_CHAT_ID_BROADCAST}" \
+      "https://api.telegram.org/bot${TG_TOKEN}/sendMessage"
+  fi
 }
 
 while IFS= read -r -d "$PACK_RS" CHUNK; do

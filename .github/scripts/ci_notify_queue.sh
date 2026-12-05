@@ -298,8 +298,8 @@ if [ "$ngrp" = 0 ]; then
 fi
 
 tg_require_targets \
-	"TG_CHAT_ID=${TG_CHAT_ID:-}" \
-	"TG_THREAD_NOTIFY=${TG_THREAD_NOTIFY:-}" || exit 1
+	"TG_CHAT_ID=${TG_CHAT_ID:-}" || exit 1
+tg_set_thread_args "${TG_CHAT_ID}" "${TG_THREAD_NOTIFY:-}" TG_THREAD_NOTIFY || exit 1
 
 # ---- Assemble the message: group header, then its app blocks sorted by key ----
 CHUNK=""
@@ -319,7 +319,7 @@ send_chunk() {
 		--data-urlencode "disable_web_page_preview=true" \
 		--data-urlencode "text=${text}" \
 		--data-urlencode "chat_id=${TG_CHAT_ID}" \
-		--data-urlencode "message_thread_id=${TG_THREAD_NOTIFY}" \
+		"${TG_CURL_THREAD[@]}" \
 		"https://api.telegram.org/bot${TG_TOKEN}/sendMessage")
 	# Telegram answers HTTP 200 with {"ok":false} for some errors; the body decides.
 	if ! grep -q '"ok":true' <<<"$resp"; then

@@ -60,8 +60,8 @@ if [ "${new_count:-0}" -eq 0 ] && [ "${chg_count:-0}" -eq 0 ]; then
 fi
 
 tg_require_targets \
-	"TG_CHAT_ID=${TG_CHAT_ID:-}" \
-	"TG_THREAD_ANNOUNCE=${TG_THREAD_ANNOUNCE:-}" || exit 1
+	"TG_CHAT_ID=${TG_CHAT_ID:-}" || exit 1
+tg_set_thread_args "${TG_CHAT_ID}" "${TG_THREAD_ANNOUNCE:-}" TG_THREAD_ANNOUNCE || exit 1
 
 NL=$'\n'
 WEB_LINK="${WEBSITE_LINK:-}"
@@ -251,10 +251,10 @@ curl -s -X POST \
 	--data-urlencode "disable_web_page_preview=true" \
 	--data-urlencode "text=${MSG}" \
 	--data-urlencode "chat_id=${TG_CHAT_ID}" \
-	--data-urlencode "message_thread_id=${TG_THREAD_ANNOUNCE}" \
+	"${TG_CURL_THREAD[@]}" \
 	"https://api.telegram.org/bot${TG_TOKEN}/sendMessage" >/dev/null || true
 
-echo "Announcement sent (${new_count:-0} new, ${chg_count:-0} changed) to topic ${TG_THREAD_ANNOUNCE}."
+echo "Announcement sent (${new_count:-0} new, ${chg_count:-0} changed) to chat ${TG_CHAT_ID}."
 
 # Mirror after the summary line, so the Telegram result is always reported first.
 discord_send "${DISCORD_WEBHOOK_GITHUB_LOG:-}" "$MSG"

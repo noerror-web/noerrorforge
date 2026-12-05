@@ -33,8 +33,8 @@ fi
 # fails this step instead of posting to a handle hardcoded in the workflow (see
 # notify_targets.sh).
 tg_require_targets \
-	"TG_CHAT_ID=${TG_CHAT_ID:-}" \
-	"TG_THREAD_ID=${TG_THREAD_ID:-}" || exit 1
+	"TG_CHAT_ID=${TG_CHAT_ID:-}" || exit 1
+tg_set_thread_args "${TG_CHAT_ID}" "${TG_THREAD_ID:-}" TG_THREAD_ID || exit 1
 
 MSG="$(render_message)"
 
@@ -43,7 +43,7 @@ curl -s -X POST \
 	--data-urlencode "disable_web_page_preview=true" \
 	--data-urlencode "text=${MSG}" \
 	--data-urlencode "chat_id=${TG_CHAT_ID}" \
-	--data-urlencode "message_thread_id=${TG_THREAD_ID}" \
+	"${TG_CURL_THREAD[@]}" \
 	"https://api.telegram.org/bot${TG_TOKEN}/sendMessage"
 
 # Mirror last: the generic alert is the least important message in the system and a

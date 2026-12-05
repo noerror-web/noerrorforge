@@ -70,10 +70,11 @@ if [ -z "$MSG_BODY" ] && [ -z "$APP_UPDATES_MSG" ]; then
 fi
 
 # Required from repo variables only - see notify_targets.sh for why there is no
-# built-in handle or topic here.
+# built-in handle or topic here. The topic is required for a forum chat and omitted
+# for a private chat, which has no topics.
 tg_require_targets \
-  "TG_CHAT_ID=${TG_CHAT_ID:-}" \
-  "TG_THREAD_CI=${TG_THREAD_CI:-}" || exit 1
+  "TG_CHAT_ID=${TG_CHAT_ID:-}" || exit 1
+tg_set_thread_args "${TG_CHAT_ID}" "${TG_THREAD_CI:-}" TG_THREAD_CI || exit 1
 
 NL=$'\n'
 FULL_MSG=""
@@ -107,7 +108,7 @@ curl -s -X POST \
   --data-urlencode "disable_web_page_preview=true" \
   --data-urlencode "text=${FULL_MSG}" \
   --data-urlencode "chat_id=${TG_CHAT_ID}" \
-  --data-urlencode "message_thread_id=${TG_THREAD_CI}" \
+  "${TG_CURL_THREAD[@]}" \
   "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" > /dev/null
 
 # The Discord mirror of the same text, last so a mirror failure can never hide the
