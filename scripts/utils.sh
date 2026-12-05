@@ -7152,7 +7152,7 @@ build_rv() {
 		base_template=$(mktemp -d -p "$TEMP_DIR")
 		cp -a $MODULE_TEMPLATE_DIR/. "$base_template"
 		local upj
-		upj=$(update_json_path "${args[module_prop_name]}" "${DEF_AUTHOR_NAME:-nullcpy}")
+		upj=$(update_json_path "${args[module_prop_name]}" "${DEF_AUTHOR_NAME:-noerror-web}")
 
 		module_config "$base_template" "$final_pkg_name" "$version_f" "$arch"
 
@@ -7166,7 +7166,7 @@ build_rv() {
 			"${args[module_prop_name]}" \
 			"${app_name} ${brand_display}" \
 			"${version_f} (patches ${patches_ver})" \
-			"${DEF_AUTHOR_NAME:-nullcpy}" \
+			"${DEF_AUTHOR_NAME:-noerror-web}" \
 			"${app_name} ${brand_display} module" \
 			"https://raw.githubusercontent.com/${GITHUB_REPOSITORY-}/update/${upj}" \
 			"$base_template"
