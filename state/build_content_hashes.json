@@ -1,1 +1,32 @@
-{}
+{
+  "stable": {
+    "youtube-music-morphe-v9.35.54-arm64-v8a": {
+      "hash": "53867285be5d9a664010aecfb11a2a33",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-arm-v7a": {
+      "hash": "d63ae5929236de18b15544e228aa1f3f",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-arm64-v8a": {
+      "hash": "d9726ca9b2392a2f8ef7a7480c38eecc",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-arm-v7a": {
+      "hash": "ea2fece15131693e8362c3b9df5b52d6",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    }
+  }
+}
