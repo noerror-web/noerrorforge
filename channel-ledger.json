@@ -32,6 +32,12 @@
 "release/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk": {
 "size": 131407655
 },
+"release/discord-rain-v356.11-Stable-arm64-v8a.apk": {
+"size": 280049093
+},
+"release/discord-revenge-v356.11-Stable-arm64-v8a.apk": {
+"size": 280282570
+},
 "release/discord-venus-v351.11-Stable-all.apk": {
 "size": 260595732
 },
@@ -43,6 +49,9 @@
 },
 "release/facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
 "size": 131563549
+},
+"release/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk": {
+"size": 306689670
 },
 "release/facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
 "size": 135879199
@@ -148,6 +157,9 @@
 },
 "release/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
 "size": 201536274
+},
+"release/instagram-piko-module-v452.1.0.53.64-arm64-v8a.zip": {
+"size": 299818926
 },
 "release/instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
 "size": 169675404
@@ -355,6 +367,9 @@
 },
 "release/youtube-morphe-experimental-v21.47.483-arm64-v8a.apk": {
 "size": 154243938
+},
+"release/youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
+"size": 272566268
 },
 "release/youtube-morphe-v21.35.448-arm-v7a.apk": {
 "size": 123045324
