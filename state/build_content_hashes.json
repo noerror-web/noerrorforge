@@ -1528,6 +1528,139 @@
         "apk",
         "module"
       ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-all": {
+      "hash": "1b4769077d80002e51a96d596358d148",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.2.1.1030301731-all": {
+      "hash": "d9ebaa762930ed5b8cc81d315cdb388e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1034681970-all": {
+      "hash": "9ad65d1ad175d1e8113788b5e5b7cb02",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-keyboard-jasonwu1994-v18.5.4.993608717-release-arm64-v8a-all": {
+      "hash": "a846026c4f64f7d58810abd6393f7cd4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "nuvio-liongalahad-android-tv-v1.1.1-all": {
+      "hash": "e8688219ed3a6c8770f8e0aa115c9b4b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-all": {
+      "hash": "263993a80f776fc5a4cbf0baef298387",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nuvio-liongalahad-android-tv-clone-v1.1.1-all": {
+      "hash": "2f2d3c6e07fba93620e3873be168683e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-all": {
+      "hash": "2178ecb8aee33f2f29fe262b1d768414",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-all": {
+      "hash": "b05fb3cb37f434bdcd23e1ade2d20139",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-all": {
+      "hash": "b5d97028046aae159b4ef24b958f4c5c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-all": {
+      "hash": "dd96cb7a8ee99f1b32ffdad05e904f54",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-all": {
+      "hash": "549fe3f87aad1994ba73db7d1ac3b266",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-all": {
+      "hash": "64a19cc47b6a363e744b57518deac3be",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-v12.19.1-release.0-all": {
+      "hash": "a90c44c027307493d7427a991ffcc248",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-material-you-v12.19.1-release.0-all": {
+      "hash": "88f1f5c1128b14b54ebdb822db2a1d92",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-newx-v12.46.1-prod.01-all": {
+      "hash": "ffb867d39db67c348ef1ca8bd4ea503d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-all": {
+      "hash": "a94891dfd5e1c17cb48bfd36345a52d6",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-all": {
+      "hash": "aadc813cbe77f5d99738807582704eda",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.47.52-all": {
+      "hash": "4b14702099c0ceab4408d8d19fa061b2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.47.483-all": {
+      "hash": "8ed4df3b00020ee9eed758973610baca",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   }
 }

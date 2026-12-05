@@ -2223,6 +2223,7 @@
   "beta": {
     "YouTubeMusic-Morphe": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2232,12 +2233,13 @@
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
         "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "YouTubeMusic-Morphe-Experimental": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2248,13 +2250,14 @@
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
         "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both",
         "version": "exp"
       }
     },
     "YouTube-Morphe": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2264,12 +2267,13 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "YouTube-Morphe-Experimental": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2280,7 +2284,7 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both",
         "version": "exp"
       }
@@ -2345,6 +2349,7 @@
     },
     "GooglePhotos-DeVanced": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2353,12 +2358,13 @@
         "brand": "DeVanced",
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "GooglePhotos-AkashSriram": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2368,12 +2374,13 @@
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
         "included-patches": "'GmsCore support'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "GooglePhotos-AkashSriram-Unclone": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2384,12 +2391,13 @@
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
         "patcher-args": "-e \"GmsCore support\" -OkeepOfficialPackageName=\"true\"",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "TikTok-hxreborn": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2398,12 +2406,13 @@
         "brand": "hxreborn",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "TikTok-icysymmetra": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2412,12 +2421,13 @@
         "brand": "icysymmetra",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Reddit-Morphe": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2426,12 +2436,13 @@
         "brand": "Morphe",
         "app-name": "Reddit",
         "pkg-name": "com.reddit.frontpage",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "Reddit-Morphe-Experimental": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2441,13 +2452,14 @@
         "variant": "Experimental",
         "app-name": "Reddit",
         "pkg-name": "com.reddit.frontpage",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both",
         "version": "exp"
       }
     },
     "Truecaller-bufferk": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2456,12 +2468,13 @@
         "brand": "bufferk",
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
       }
     },
     "Truecaller-heval99": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2471,8 +2484,113 @@
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
         "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "both"
+      }
+    },
+    "GoogleKeyboard-jasonwu1994": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "jasonwu1994/Gboard-patches",
+        "brand": "jasonwu1994",
+        "app-name": "Google Keyboard",
+        "pkg-name": "com.google.android.inputmethod.latin",
+        "excluded-patches": "'Package Rename'",
+        "arch": "all",
+        "build-mode": "both"
+      }
+    },
+    "GoogleKeyboard-jasonwu1994-Clone": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "jasonwu1994/Gboard-patches",
+        "brand": "jasonwu1994",
+        "variant": "Clone",
+        "app-name": "Google Keyboard",
+        "pkg-name": "com.google.android.inputmethod.latin",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "Nuvio-liongalahad-AndroidTV": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "liongalahad/nuviotv-morphe-patches",
+        "brand": "liongalahad",
+        "variant": "Android TV",
+        "app-name": "Nuvio",
+        "pkg-name": "com.nuvio.tv",
+        "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
+        "excluded-patches": "'Side-by-side installation'",
+        "arch": "all",
+        "build-mode": "apk",
+        "github-regex": "app-full-universal-release\\.apk"
+      }
+    },
+    "Nuvio-liongalahad-AndroidTV-Clone": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "liongalahad/nuviotv-morphe-patches",
+        "brand": "liongalahad",
+        "variant": "Android TV",
+        "sub-variant": "Clone",
+        "app-name": "Nuvio",
+        "pkg-name": "com.nuvio.tv",
+        "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
+        "arch": "all",
+        "build-mode": "apk",
+        "github-regex": "app-full-universal-release\\.apk"
+      }
+    },
+    "Twitter-Piko": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "app-name": "Twitter",
+        "pkg-name": "com.twitter.android",
+        "arch": "all",
+        "build-mode": "both"
+      }
+    },
+    "Twitter-Piko-MaterialYou": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "variant": "Material You",
+        "app-name": "Twitter",
+        "pkg-name": "com.twitter.android",
+        "included-patches": "'Bring back twitter' 'Dynamic color'",
+        "arch": "all",
+        "build-mode": "both"
+      }
+    },
+    "Twitter-Piko-NewX": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "crimera/piko",
+        "brand": "Piko",
+        "variant": "NewX",
+        "app-name": "Twitter",
+        "pkg-name": "com.twitter.android",
+        "arch": "all",
+        "build-mode": "apk",
+        "version": "new"
       }
     }
   }

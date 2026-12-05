@@ -1514,203 +1514,27 @@
     }
   },
   "beta": {
-    "GooglePhotos-DeVanced": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "67bfa98976d081e4a304c6642a326b8a242f9abd"
-    },
-    "GooglePhotos-AkashSriram": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "4837de23a63d5dab59a4592d0bf29db1aedbe77e"
-    },
-    "GooglePhotos-AkashSriram-Unclone": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "cfd8aa4fcca14ddd54e31f4411d5e7c1087917f5"
-    },
     "Instagram-brosssh": {
-      "reason": "config",
+      "reason": "retry",
       "arches": [
         "all"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "8b77c38c48b58fd4c8203f916d0e3296bf4836f5"
+      "cfg": "8b77c38c48b58fd4c8203f916d0e3296bf4836f5",
+      "run": 47551405553,
+      "ts": "2026-12-05T18:39:41Z"
     },
     "Instagram-brosssh-Clone": {
-      "reason": "config",
+      "reason": "retry",
       "arches": [
         "all"
       ],
-      "attempts": 0,
+      "attempts": 1,
       "parked": false,
-      "cfg": "ad2d6154452c224dd5790b42df91bfbe2704f1d4"
-    },
-    "GoogleKeyboard-jasonwu1994": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "c9087134169c06ac514b4f273e447dbd659fa60d"
-    },
-    "GoogleKeyboard-jasonwu1994-Clone": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "3fc1ff6143645b4ae6211dab12cc5793b194a7df"
-    },
-    "Nuvio-liongalahad-AndroidTV": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "7426aef8cdb583e9d3f3a88d796d304e9e6d40c1"
-    },
-    "Nuvio-liongalahad-AndroidTV-Clone": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "eb065d4a70b9685d78e65ffb7aac20c9ab7155c1"
-    },
-    "Reddit-Morphe": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "ee4a852e2e9f197cc4c2d1db5d9e40f785227090"
-    },
-    "Reddit-Morphe-Experimental": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "d2d052725266f09c37e8f4547241108ea651384a"
-    },
-    "TikTok-hxreborn": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "3135aea91ca1837c7ca0d3deff2ee6300e57a5e0"
-    },
-    "TikTok-icysymmetra": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "8b34ad9a2a740a0ed43ebaad2e7265276b71ceb5"
-    },
-    "Truecaller-bufferk": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "08cd9a0ed0d4f26fa37e636e8b3747ef4a0c63aa"
-    },
-    "Truecaller-heval99": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "72316a837dfc5826e9e574503378b5fa32e6987f"
-    },
-    "Twitter-Piko": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "87e3084ae42a69ffc1d3c44e0e918e459785eec8"
-    },
-    "Twitter-Piko-MaterialYou": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "a4075163f9ad86ee1ae9d3ebe7fe7f96b2059a2b"
-    },
-    "Twitter-Piko-NewX": {
-      "reason": "new",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "bad57d7e13a7d7ed3c378a9d4147b3c6a13ca0b1"
-    },
-    "YouTubeMusic-Morphe": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "c6cf4add64191ab0a1eefe71b9020bc434bd7e2b"
-    },
-    "YouTubeMusic-Morphe-Experimental": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "ef5a4d2e3e35019edc9329d6ba69df0aa8135b56"
-    },
-    "YouTube-Morphe": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "7990d27b59a89e6f1b54f4d0528fd238002ebe80"
-    },
-    "YouTube-Morphe-Experimental": {
-      "reason": "config",
-      "arches": [
-        "all"
-      ],
-      "attempts": 0,
-      "parked": false,
-      "cfg": "9493273992f42bd8af2192c98556ba3720ba1dab"
+      "cfg": "ad2d6154452c224dd5790b42df91bfbe2704f1d4",
+      "run": 47551405553,
+      "ts": "2026-12-05T18:39:41Z"
     }
   }
 }
