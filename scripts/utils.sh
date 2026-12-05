@@ -1155,10 +1155,10 @@ get_highest_ver() {
 	done <<<"$vers"
 
 	if [ -n "$valid_vers" ]; then
-		sort -s -t- -k1,1Vr <<<"$valid_vers" | head -1
+		sort -s -t- -k1,1Vr <<<"$valid_vers" | sed -n 1p
 	else
 		# Fallback to sorting all versions descending if no semvers validated
-		sort -s -t- -k1,1Vr <<<"$vers" | head -1
+		sort -s -t- -k1,1Vr <<<"$vers" | sed -n 1p
 	fi
 }
 sort_vers() {
@@ -1173,9 +1173,9 @@ sort_vers() {
 	done <<<"$vers"
 
 	if [ -n "$valid_vers" ]; then
-		sort -s -t- -k1,1Vr <<<"$valid_vers" | head -2
+		sort -s -t- -k1,1Vr <<<"$valid_vers" | sed -n 1,2p
 	else
-		sort -s -t- -k1,1Vr <<<"$vers" | head -2
+		sort -s -t- -k1,1Vr <<<"$vers" | sed -n 1,2p
 	fi
 }
 semver_validate() {
