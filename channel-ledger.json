@@ -1,44 +1,56 @@
 {
-  "release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
-    "size": 59172661
-  },
-  "release/eyecon-paresh-v4.2026.04.05.1300-arm64-v8a.apk": {
-    "size": 60040991
-  },
-  "release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
-    "size": 52471236
-  },
-  "release/proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
-    "size": 55018857
-  },
-  "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
-    "size": 50908006
-  },
-  "release/telegram-hushtelegram-google-play-v13.3.1-arm-v7a.apk": {
-    "size": 50423554
-  },
-  "release/telegram-hushtelegram-google-play-v13.3.1-arm64-v8a.apk": {
-    "size": 51701498
-  },
-  "release/telegram-paresh-foss-v12.9.2-arm-v7a.apk": {
-    "size": 51858310
-  },
-  "release/telegram-paresh-foss-v12.9.2-arm64-v8a.apk": {
-    "size": 52566914
-  },
-  "release/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
-    "size": 60999233
-  },
-  "release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
-    "size": 54564826
-  },
-  "release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
-    "size": 54769614
-  },
-  "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
-    "size": 51012252
-  },
-  "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
-    "size": 57774116
-  }
+"release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
+"size": 59172661
+},
+"release/eyecon-paresh-v4.2026.04.05.1300-arm64-v8a.apk": {
+"size": 60040991
+},
+"release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
+"size": 52471236
+},
+"release/nova-launcher-springfurst-module-v89700-arm-v7a.zip": {
+"size": 55446494
+},
+"release/nova-launcher-springfurst-module-v89700-arm64-v8a.zip": {
+"size": 55576025
+},
+"release/proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
+"size": 53348737
+},
+"release/proton-mail-satanmerde-v7.12.4-arm-v7a.apk": {
+"size": 52076210
+},
+"release/proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+"size": 55018857
+},
+"release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
+"size": 50908006
+},
+"release/telegram-hushtelegram-google-play-v13.3.1-arm-v7a.apk": {
+"size": 50423554
+},
+"release/telegram-hushtelegram-google-play-v13.3.1-arm64-v8a.apk": {
+"size": 51701498
+},
+"release/telegram-paresh-foss-v12.9.2-arm-v7a.apk": {
+"size": 51858310
+},
+"release/telegram-paresh-foss-v12.9.2-arm64-v8a.apk": {
+"size": 52566914
+},
+"release/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
+"size": 60999233
+},
+"release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
+"size": 54564826
+},
+"release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
+"size": 54769614
+},
+"release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
+"size": 51012252
+},
+"release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
+"size": 57774116
+}
 }
