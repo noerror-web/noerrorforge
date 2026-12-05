@@ -1,75 +1,65 @@
-<div align="center"><a href="https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md"><img src="https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/banner-support.svg" alt="Support Palestine" style="width: 100%;"></a></div>
+# NoErrorForge
 
-# NullForge
+An automated builder for patched Android apps — YouTube and YouTube Music on the
+[Morphe](https://github.com/MorpheApp/morphe-patches) engine — running entirely on
+GitHub Actions. Every time the patch engine or the app ships a new version, this
+repository rebuilds, signs and publishes installable artifacts on its own.
 
-Automatically builds and publishes APKs & Magisk/KernelSU Modules whenever new patches are released.
+## Downloads
 
-## 🔗 Links
+Everything is published under **[Releases](../../releases)**:
 
-- 🌐 [Download Builds](https://nullcpy.github.io/nullstore)
-- 🗄️ [Build Archive](https://nullcpy.github.io/archive)
-- 💬 [Signal Group](https://signal.group/#CjQKIIDpf91TwJUxU6LZkmkAI0u3RcxDGhXWg9A8iHSppTZlEhC4n8INU0LQJ4KEhkHb5U44)
-- 📫 [Discord Server](https://discord.gg/d4VHpybpQq)
-- 👥 [Telegram Group](https://t.me/nullstoretg)
-- 📣 [Telegram Channel](https://t.me/s/nullstore_updates)
-- ❤️ [Donate](https://fahim-ahmed05.github.io/donate)
-- 🐞 [Report an Issue](https://github.com/nullcpy/rvb/issues/new/choose)
+| File | What it is |
+| --- | --- |
+| `youtube-morphe-v<ver>-<arch>.apk` | YouTube, patched and signed |
+| `youtube-morphe-module-v<ver>-<arch>.zip` | Magisk / KernelSU module (replaces the stock app in place) |
+| `youtube-music-morphe-v<ver>-<arch>.apk` | YouTube Music, patched and signed |
+| `youtube-music-morphe-module-v<ver>-<arch>.zip` | Magisk / KernelSU module for YouTube Music |
 
-## 📊 Stats
+Pick the architecture your phone uses — `arm64-v8a` for almost every modern
+device, `arm-v7a` for older 32-bit ones. Install the APK directly, or flash the
+module if you want the stock app replaced without losing its data.
 
-<p align="left">
-  <a href="https://github.com/nullcpy/nullcpy.github.io"><img alt="Website stars" src="https://img.shields.io/github/stars/nullcpy/nullcpy.github.io?label=Website%20Stars&style=flat&color=007ec6"></a>
-  <a href="https://github.com/nullcpy/rvb"><img alt="Builder stars" src="https://img.shields.io/github/stars/nullcpy/rvb?label=Builder%20Stars&style=flat&color=007ec6"></a>
-  <a href="https://nullcpy.github.io/nullstore"><img alt="Downloads" src="https://img.shields.io/github/downloads/nullcpy/rvb/total?label=Downloads&style=flat&color=007ec6"></a>
-  <a href="https://github.com/nullcpy/archive/releases"><img alt="Archive Downloads" src="https://img.shields.io/github/downloads/nullcpy/archive/total?label=Archive%20Downloads&style=flat&color=007ec6"></a>
-  <a href="https://github.com/nullcpy/rvb"><img alt="GitHub visitors" src="https://visitor-badge.laobi.icu/badge?page_id=nullcpy.rvb&left_text=GitHub%20Visitors&right_color=%23007ec6&format=true"></a>
-</p>
+Builds are signed with a project key. Updating over an existing install works
+while the key stays the same; moving between different builders' APKs requires
+an uninstall first.
 
-## 🤝 Support the Project
+## How it works
 
-Building, testing, and maintaining these automated workflows takes a significant amount of time. If this builder has saved you time or made your life easier, any support is hugely appreciated!
+- A scheduled **CI** workflow runs every ~4 hours. It polls the patch source and
+  the app's published versions.
+- When something changed, it builds every requested app/architecture, signs the
+  result, and attaches it to a dated release.
+- A **Cleanup** pass prunes old artifacts, and failures are reported without
+  stopping the other apps.
+- `main` holds code only. Configs, watcher state and build metadata live on the
+  `data` branch, and are committed back by the bot after each run.
 
-- **❤️ [Donate](https://fahim-ahmed05.github.io/donate)** if you can.
-- **⭐ Star this repository** (This is a huge help!)
-- **📢 Share the project** with others who might find it useful.
+## Adding apps
 
-Thank you to everyone who helps keep this project alive!
+Edit a file in `configs/patches/` on the `data` branch — one TOML table per app:
 
-> [!NOTE]
->
-> 🌐 **[Visit Download Website](https://nullcpy.github.io/nullstore)**
->
-> For the best experience, please download from the website. It features:
->
-> - 📱 **The complete list of every supported app.**
-> - 📦 Clear separation between **Stable**, **Beta** and **Variant** builds.
-> - 🏷️ Beautifully organized version numbers and download tracking.
-> - 🔄 Step-by-step instructions on how to set up automatic updates using **Obtainium** and easy **Add to Obtainium** button.
->
-> **🤖 Fully Automated Builds**
->
-> All APKs and modules in this repository are 100% automated. Direct each request to the right place:
->
-> - 🐞 **Requests & issues → GitHub.** **[Open an Issue](https://github.com/nullcpy/rvb/issues/new/choose)** to **request a new app**, **request a patch**, or **report a problem** (an app fails to build, a download link is broken, the catalog looks wrong). Not comfortable with GitHub? Raise it on **[Discord](https://discord.gg/d4VHpybpQq)** instead. If a **feature inside a specific patch** is misbehaving (e.g., ads still showing), file it in the **respective patch developer's repository** so the fix reaches everyone.
-> - 💬 **Everything else → Discord.** Install help, general questions, and community chat all happen on the **[Discord server](https://discord.gg/d4VHpybpQq)**.
-> - 📣 **Announcements** are posted on **[Discord](https://discord.gg/d4VHpybpQq)**; only **major** updates are also posted on the **GitHub**.
+```toml
+[YouTube-Morphe]
+enabled = true
+pkg-name = "com.google.android.youtube"
+app-name = "YouTube"
+patches-source = "MorpheApp/morphe-patches"
+brand = "Morphe"
+patches-version = "stable"
+build-mode = "both"
+apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
+```
 
-## 📚 Documentation
+See `CONFIG.md` for every option, and `docs/` for the pipeline internals.
 
-Everything about **how this project works** lives in [**`docs/`**](docs/): the
-architecture, what each CI stage does, where every file and branch lives, how these
-releases feed the download website, and how to set up a local build or contribute.
+## Upstream
 
-- Start here → [docs/README.md](docs/README.md)
-- Adding or changing an app → [docs/contributing.md](docs/contributing.md)
-- AI agents → [docs/ai-context.md](docs/ai-context.md) and [AGENTS.md](AGENTS.md)
-- App/patch configuration reference → [CONFIG.md](CONFIG.md)
+This project is a derivative of [nullcpy/rvb](https://github.com/nullcpy/rvb)
+(GPL-3.0) with its own branding, config and signing identity. Code updates from
+upstream are pulled in automatically through the `sync-upstream` workflow and
+reviewed as ordinary commits on `main`.
 
-## 💖 Credits & Acknowledgements
+## License
 
-This automated builder would not be possible without the incredible work and dedication of the open-source Android community. A massive thank you to:
-
-- **[peternmuller](https://github.com/peternmuller)**, **[nvbangg](https://github.com/nvbangg/revanced-morphe-builder)**, and **[j-hc](https://github.com/j-hc)** for their phenomenal foundational build scripts, CI/CD pipelines, and automation logic that power the core of this repository.
-- **The Patch Maintainers:** Huge appreciation to the development teams behind **ReVanced**, **MorpheApp**, **Anddea**, **RVX**, **Piko**, **De-Vanced**, and all the other independent developers who spend countless hours reverse-engineering, updating, and keeping these patches alive for everyone.
-
-_If you enjoy using these builds, please consider starring their upstream repositories and supporting the original patch developers!_
+GPL-3.0. See [LICENSE](LICENSE).

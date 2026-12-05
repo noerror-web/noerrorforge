@@ -66,8 +66,8 @@ DEF_DPI=$(toml_get "$main_config_t" dpi) || DEF_DPI="nodpi anydpi auto"
 DEF_PREFERRED_FORMAT=$(toml_get "$main_config_t" preferred-format) || DEF_PREFERRED_FORMAT=""
 DEF_ARCH=$(toml_get "$main_config_t" arch) || DEF_ARCH="both"
 DEF_BUILD_MODE=$(toml_get "$main_config_t" build-mode) || DEF_BUILD_MODE="apk"
-DEF_AUTHOR_NAME=$(toml_get "$main_config_t" author) || DEF_AUTHOR_NAME="nullcpy"
-DEF_AUTHOR_PAGE=$(toml_get "$main_config_t" author-page) || DEF_AUTHOR_PAGE="github.com/nullcpy/rvb"
+DEF_AUTHOR_NAME=$(toml_get "$main_config_t" author) || DEF_AUTHOR_NAME="noerror-web"
+DEF_AUTHOR_PAGE=$(toml_get "$main_config_t" author-page) || DEF_AUTHOR_PAGE="github.com/noerror-web/noerrorforge"
 # Concurrent table builds. The ONLY knob is the PARALLEL_JOBS env set in
 # .github/workflows/build.yml — it is not read from any config file.
 # 1 (default) keeps the historical fully-sequential path untouched.

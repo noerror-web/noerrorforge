@@ -164,7 +164,7 @@ def main():
     tail.append("• Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases/latest) or [MicroG](https://github.com/ReVanced/GmsCore/releases/latest), required for Google APKs.  ")
     tail.append("• Use [Zygisk Detach](https://github.com/j-hc/zygisk-detach) to stop Play Store from updating Modules.  ")
     tail.append("")
-    gh_repo = os.environ.get("GITHUB_REPOSITORY") or "nullcpy/rvb"
+    gh_repo = os.environ.get("GITHUB_REPOSITORY") or "noerror-web/noerrorforge"
     # No built-in link values: a written-in fallback named one specific page or
     # chat, so after a rename or a site move every release body kept advertising a
     # dead link and nothing failed. Each entry now comes from its repo variable

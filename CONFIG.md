@@ -27,8 +27,8 @@ cli-source-host = "github"                       # source host for cli: "github"
 # options like cli-source can also set per app
 brand = "Morphe"                     # patch brand/engine identity (e.g. "ReVanced Advanced", "Piko", "Morphe", "Android TV"). default: patches-source owner.
 
-author = "nullcpy"                   # module author name. default: "nullcpy"
-author-page = "github.com/nullcpy/rvb" # module author page/link printed during installation. default: "github.com/nullcpy/rvb"
+author = "noerror-web"                   # module author name. default: "noerror-web"
+author-page = "github.com/noerror-web/noerrorforge" # module author page/link printed during installation. default: "github.com/noerror-web/noerrorforge"
 
 patches-version = "stable"  # 'stable', 'beta', 'both', or a version number. default: "stable"
 cli-version = "stable"      # 'stable', 'beta', or a version number. default: "stable"
