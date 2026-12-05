@@ -38,13 +38,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.11"
-
       - name: Install Telethon
-        run: python3 -m pip install --disable-pip-version-check telethon==1.36.0
+        run: python3 -m pip install --disable-pip-version-check --quiet "telethon>=1.36,<2" cryptg
 
       - name: Post the missing assets, one at a time
         env:
