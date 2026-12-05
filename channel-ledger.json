@@ -1,4 +1,7 @@
 {
+"release/calm-rushiranpise-v6.102-arm-v7a.apk": {
+"size": 81857203
+},
 "release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
 "size": 59172661
 },
@@ -31,6 +34,9 @@
 },
 "release/pinterest-browzomje-v14.46.0-arm64-v8a.apk": {
 "size": 79320145
+},
+"release/pinterest-hushpinterest-v14.45.0-arm64-v8a.apk": {
+"size": 81906465
 },
 "release/plus-messenger-paresh-v12.9.2.0-arm-v7a.apk": {
 "size": 68569936
@@ -110,7 +116,16 @@
 "release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
 "size": 66601352
 },
+"release/youtube-music-morphe-experimental-v9.47.52-arm64-v8a.apk": {
+"size": 79630680
+},
+"release/youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
+"size": 79622583
+},
 "release/youtube-music-morphe-v9.35.54-arm-v7a.apk": {
 "size": 63963655
+},
+"release/youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
+"size": 82122419
 }
 }
