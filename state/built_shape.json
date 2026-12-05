@@ -1374,6 +1374,275 @@
         "arch": "both",
         "build-mode": "apk"
       }
+    },
+    "BraveBrowser-dh6k-Beta": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "dh6k/morphe-patches",
+        "brand": "dh6k",
+        "variant": "Beta",
+        "app-name": "Brave Browser",
+        "pkg-name": "com.brave.browser_beta",
+        "arch": "both",
+        "build-mode": "apk",
+        "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+      }
+    },
+    "BraveBrowser-dh6k-Nightly": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "dh6k/morphe-patches",
+        "brand": "dh6k",
+        "variant": "Nightly",
+        "app-name": "Brave Browser",
+        "pkg-name": "com.brave.browser_nightly",
+        "arch": "both",
+        "build-mode": "apk",
+        "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+      }
+    },
+    "BraveBrowser-kveld9": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kveld9/kveld-morphe-patches",
+        "brand": "kveld9",
+        "app-name": "Brave Browser",
+        "pkg-name": "com.brave.browser",
+        "arch": "both",
+        "build-mode": "apk",
+        "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+      }
+    },
+    "BraveBrowser-heval99": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "heval99/Heval-Morphe-Patches",
+        "brand": "heval99",
+        "app-name": "Brave Browser",
+        "pkg-name": "com.brave.browser",
+        "included-patches": "'Disable ads' 'Disable telemetry' 'Hide promotional prompts'",
+        "arch": "both",
+        "build-mode": "apk",
+        "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
+      }
+    },
+    "GooglePhotos-DeVanced": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RookieEnough/De-Vanced",
+        "brand": "DeVanced",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "GooglePhotos-rushiranpise": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "included-patches": "'AMOLED dark theme' 'Change package name' 'Enable DCIM folders backup control' 'Fix DCIM folder classification'",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "GooglePhotos-AkashSriram": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Akash-Sriram/morphe-google-photos",
+        "brand": "AkashSriram",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "included-patches": "'GmsCore support'",
+        "arch": "both",
+        "build-mode": "both"
+      }
+    },
+    "GooglePhotos-AkashSriram-Unclone": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Akash-Sriram/morphe-google-photos",
+        "brand": "AkashSriram",
+        "variant": "Unclone",
+        "app-name": "Google Photos",
+        "pkg-name": "com.google.android.apps.photos",
+        "patcher-args": "-e \"GmsCore support\" -OkeepOfficialPackageName=\"true\"",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Cricbuzz-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "Cricbuzz",
+        "pkg-name": "com.cricbuzz.android",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "LuminaWallpapers-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "Lumina Wallpapers",
+        "pkg-name": "com.lumina.wallpapers",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Eyecon-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "Eyecon",
+        "pkg-name": "com.eyecon.global",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TickTick-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "TickTick",
+        "pkg-name": "com.ticktick.task",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "Fing-Paresh": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "Fing",
+        "pkg-name": "com.overlook.android.fing",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-hushfeed": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "SysAdminDoc/hushfeed",
+        "brand": "hushfeed",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "excluded-patches": "'Remove unused language packs' 'Change app name'",
+        "inclusive-patches": "true",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-hxreborn": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/hxreborn-tiktok-patches",
+        "brand": "hxreborn",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-icysymmetra": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "icysymmetra/tiktok-patches-for-morphe",
+        "brand": "icysymmetra",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTok-kveld9": {
+      "arches": [
+        "arm-v7a",
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kveld9/kveld-morphe-patches",
+        "brand": "kveld9",
+        "app-name": "TikTok",
+        "pkg-name": "com.zhiliaoapp.musically",
+        "arch": "both",
+        "build-mode": "apk"
+      }
+    },
+    "TikTokLite-kurageno8156": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "kurageno8156-lgtm/tiktok-lite-patches",
+        "brand": "kurageno8156",
+        "app-name": "TikTok Lite",
+        "pkg-name": "com.ss.android.ugc.tiktok.lite",
+        "arch": "all",
+        "build-mode": "apk"
+      }
     }
   },
   "beta": {

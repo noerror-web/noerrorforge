@@ -514,28 +514,28 @@
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm64-v8a": {
-      "hash": "3312b657913e56823f660f69fb1d4385",
+      "hash": "da2886650cffc544c32b21c2b7ece951",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-music-lavinhoque33-v9.40.51-arm-v7a": {
-      "hash": "1f4ed7488972a46b095ac3414bf10e9b",
+      "hash": "949c8a9071c8e74011c0961942cd1fa6",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-lavinhoque33-v21.39.525-arm64-v8a": {
-      "hash": "fb0a6336cececaf4e5f9fa5c4e4a0e54",
+      "hash": "2a51041247420173346c02af3a89b0ea",
       "kinds": [
         "apk",
         "module"
       ]
     },
     "youtube-lavinhoque33-v21.39.525-arm-v7a": {
-      "hash": "31426e3cd843683d7438ca179845eaf6",
+      "hash": "13eb46cb45a1f0492aa019b957bddaa6",
       "kinds": [
         "apk",
         "module"
@@ -756,6 +756,190 @@
     },
     "proton-pass-hxreborn-v1.43.0-arm-v7a": {
       "hash": "ce6d0eae658b689da3258d401abf8f7e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-beta-v1.102.61-arm-v7a": {
+      "hash": "1e7bd08ddedc24db69b6202f1938ce85",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-nightly-v1.103.5-arm64-v8a": {
+      "hash": "a2307f9685eaabacac80bda45d7ddf0c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-beta-v1.102.61-arm64-v8a": {
+      "hash": "d24dd3cf22894a0d0866df6631232200",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-heval99-v1.100.59-arm64-v8a": {
+      "hash": "8343b7686779ca99188d28496b2a9fe5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-nightly-v1.103.5-arm-v7a": {
+      "hash": "3b430351e7e505378a91b31e42571e93",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-heval99-v1.100.59-arm-v7a": {
+      "hash": "807411625005631b38cda0e425ecbce6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm64-v8a": {
+      "hash": "c45a5f4846e64ee5f3eb3b03f559c526",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-arm-v7a": {
+      "hash": "ffebe4dcd84610c599ce31501138e6b2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a": {
+      "hash": "9cef2b1f06b006065a1b52cb00e692d2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a": {
+      "hash": "949d12bc7f10ca52f8f3e97e187ae99d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a": {
+      "hash": "7d3ca129056b9c140bcd7bd8a9fc9dc6",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-arm-v7a": {
+      "hash": "f2df3a39b8aa1cbe96784cfd177456c9",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a": {
+      "hash": "de700fdc471783f0b0756aa1812ad6bd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.0.0.1011730683-arm-v7a": {
+      "hash": "1c16cdd4c74056cded7d4f0c491a1e5c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "cricbuzz-paresh-v16.02.05-arm64-v8a": {
+      "hash": "24f56a2a60338482a8cc7a48c6a70981",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "cricbuzz-paresh-v16.02.05-arm-v7a": {
+      "hash": "dce4419fd1751c84f7404d12500bef42",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "lumina-wallpapers-paresh-v1.0.2.4-arm64-v8a": {
+      "hash": "67bf076be7552073e58c9a1e753ef96b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "eyecon-paresh-v4.2026.04.05.1300-arm64-v8a": {
+      "hash": "2364a15611a4799d12303353054a6398",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "eyecon-paresh-v4.2026.04.05.1300-arm-v7a": {
+      "hash": "6d0e482631d2f1b031c806de9e328873",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "lumina-wallpapers-paresh-v1.0.2.4-arm-v7a": {
+      "hash": "41f166f01f702453fb01d680e41cd1af",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ticktick-paresh-v8.2.4.0-arm-v7a": {
+      "hash": "35c3afb1efea39f94668d82ff237196a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ticktick-paresh-v8.2.4.0-arm64-v8a": {
+      "hash": "2fb6eedd7c2633f635262c7971a94e96",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fing-paresh-v12.12.0-arm64-v8a": {
+      "hash": "328940756b8a7b30c1605d0b8a95a782",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fing-paresh-v12.12.0-arm-v7a": {
+      "hash": "8024f89b394a30054cff5d05fab5f8bb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hushfeed-v48.0.4-arm64-v8a": {
+      "hash": "aba3dd19356e3dcea57535e126b8aa2a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hushfeed-v48.0.4-arm-v7a": {
+      "hash": "77f819787b9f06fc42545d9c66ef17ad",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm64-v8a": {
+      "hash": "5fa526678b85a9cdae2532bd585f3fa8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-arm-v7a": {
+      "hash": "1f8afe0c8c5433e69f3d037f2e6f0c44",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-arm64-v8a": {
+      "hash": "348ac80fc3b82f6415c03defff1c41f0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-arm-v7a": {
+      "hash": "95b404befafbb612fb761937c91b75aa",
       "kinds": [
         "apk"
       ]
