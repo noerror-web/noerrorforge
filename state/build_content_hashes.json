@@ -27,6 +27,208 @@
         "apk",
         "module"
       ]
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm-v7a": {
+      "hash": "4adedf9156cc6b0d11a6b02a58987d1d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a": {
+      "hash": "86b9d46dd5576fa742cddb8f5fe4d0e8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ninja-vpn-rushiranpise-v1.4.7-arm64-v8a": {
+      "hash": "996ca43900b0b14454a36c2b7bdb4618",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushiranpise-v21.1.15-3-rc-arm64-v8a": {
+      "hash": "2b01cdd2d41b1c3af9c83b2f909e1236",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "windscribe-vpn-rushiranpise-v4.3.2360-all": {
+      "hash": "65f328a3486917b6dbd474ab1aeb10d1",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushiranpise-v21.1.15-3-rc-arm-v7a": {
+      "hash": "84e737d73f2c93b416d4c03a01131710",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "beta-maniac-rushiranpise-v0.11.0-arm64-v8a": {
+      "hash": "b6ddcf7b2aef8234e64b1cca2598a739",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "the-weather-channel-rushiranpise-v16.26.0-arm64-v8a": {
+      "hash": "0ef6388877b322a48f909c7ab6cfa686",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "the-weather-channel-rushiranpise-v16.26.0-arm-v7a": {
+      "hash": "0db585c8d6a4c93f299eb24306f4b4b4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "beta-maniac-rushiranpise-v0.11.0-arm-v7a": {
+      "hash": "b6ddcf7b2aef8234e64b1cca2598a739",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-casts-rushiranpise-v8.16-arm64-v8a": {
+      "hash": "5cc370601c65e4973855382f36e95c22",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-casts-rushiranpise-v8.16-arm-v7a": {
+      "hash": "850b25d25a32221d7d96223aa53b8c03",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "rar-rushiranpise-v7.23.build134-arm64-v8a": {
+      "hash": "00e4e8bcf32cb029f00aef7865a16b6b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm64-v8a": {
+      "hash": "174d7fb305fb958ebe1d84743026aad5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-arm-v7a": {
+      "hash": "367c175bb27cf4bf9e07a3e73e125352",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "calm-rushiranpise-v6.102-arm64-v8a": {
+      "hash": "1514e45ff7b530f6b56b7bd6adc6cf5a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm64-v8a": {
+      "hash": "68aabe3980d58e0bacc1e08e339a50d6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm-v7a": {
+      "hash": "b32b083c6fe7aeab5a831331b5ff496a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "calm-rushiranpise-v6.102-arm-v7a": {
+      "hash": "e1bdd12251210dd761c41d63b9f7dd87",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "send-files-to-tv-rushiranpise-v1.4.22-arm64-v8a": {
+      "hash": "47647e9be6a833529e32c1c40acd1c02",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "send-files-to-tv-rushiranpise-v1.4.22-arm-v7a": {
+      "hash": "164facb607380091a84c1e0a75eb3745",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "rar-rushiranpise-v7.23.build134-arm-v7a": {
+      "hash": "aea03a3bff8e420d87e9cc7e59de2e72",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "citymapper-rushiranpise-v11.60-arm64-v8a": {
+      "hash": "c157060900f10b93c56e9b70cf996d77",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "citymapper-rushiranpise-v11.60-arm-v7a": {
+      "hash": "42df037b2fe02980e3f278813aa860d2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "adobe-scan-rushiranpise-v26.08.01-arm64-v8a": {
+      "hash": "959671c12dc881e860cc7e7d1c89ed4b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "termius-rushiranpise-v7.11.2-arm64-v8a": {
+      "hash": "7e4764c3ae03403ccf71b9794850c262",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a": {
+      "hash": "c620006e7acf4679a53f2a34b418b527",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a": {
+      "hash": "f0a54286d2092d5eb03444854f7d8daf",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "termius-rushiranpise-v7.11.2-arm-v7a": {
+      "hash": "36dfd06d348caea6fa71f293d74c6f99",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.47.52-arm64-v8a": {
+      "hash": "3a2410a61c404b4e9b06dcf3a4138d10",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.47.52-arm-v7a": {
+      "hash": "1cfc5f35c58fae4352694326bcf0ad4e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.47.483-arm64-v8a": {
+      "hash": "381162010112cef0525dd4030006cd92",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.47.483-arm-v7a": {
+      "hash": "6c08d726eb12595e337ca56fc73636a2",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   }
 }
