@@ -23,6 +23,9 @@
 "release/calm-rushiranpise-v6.102-arm64-v8a.apk": {
 "size": 83188324
 },
+"release/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk": {
+"size": 212893213
+},
 "release/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk": {
 "size": 131407655
 },
@@ -104,11 +107,17 @@
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
 },
+"release/instagram-aunali321-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 190434852
+},
 "release/instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a.apk": {
 "size": 146426502
 },
 "release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
 "size": 142740102
+},
+"release/instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 185739404
 },
 "release/instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
 "size": 185616524
@@ -122,8 +131,14 @@
 "release/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
 "size": 170220172
 },
+"release/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
+"size": 201536274
+},
 "release/instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
 "size": 169675404
+},
+"release/instagram-piko-v456.0.0.53.78-arm64-v8a.apk": {
+"size": 201044695
 },
 "release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
 "size": 101591672
