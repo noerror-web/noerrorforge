@@ -943,6 +943,376 @@
       "kinds": [
         "apk"
       ]
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm-v7a": {
+      "hash": "849e7575c4b9219151f3291adc924b2c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-hyzor-v4.10.27-googleplay-arm64-v8a": {
+      "hash": "9e1a5ede101c4a47bd085145c534ae40",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-arm64-v8a": {
+      "hash": "adca87091ed69586d9ad99ae5261313f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-hyzor-v4.10.27-googleplay-arm-v7a": {
+      "hash": "c88964be714b1f25a6c3c0ad7ec8fd82",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-quwis-v4.10.27-googleplay-arm64-v8a": {
+      "hash": "7ff1ab2523a74deea62f04c08ff1147b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-quwis-v4.10.27-googleplay-arm-v7a": {
+      "hash": "02accd0cc918dfa1a6a020715295883e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "discord-venus-v351.11-Stable-all": {
+      "hash": "76fd6cd0317598969c36a778adadd729",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "6d592c2a9920a59e51777f8009e27634",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a": {
+      "hash": "86cf38bdc019c72f6ef4bc1957671f03",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "c650fba7bf8be358d708ae1e58452914",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a": {
+      "hash": "38dd025f00bd420ef54f12e4a1722d1c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm64-v8a": {
+      "hash": "2203c52129b6a01c313041c347d3e667",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a": {
+      "hash": "04b900e4b64ce7e3b8421af9804700ae",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a": {
+      "hash": "2654acab08960d65e4e179b01789e480",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-devanced-v586.0.0.55.92-arm-v7a": {
+      "hash": "9f068cf80a82d1a42db03d78c22ef30b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm64-v8a": {
+      "hash": "711713e3183b08f59e9f29d8e478c851",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "messenger-rushiranpise-v576.0.0.47.92-arm-v7a": {
+      "hash": "20799d590e4e35dbd2734d8d7fd557c8",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nova-launcher-hyzor-v90200-arm64-v8a": {
+      "hash": "87840beb98b70808d7e9f3910d92dfe4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "nova-launcher-hyzor-v90200-arm-v7a": {
+      "hash": "650f407391b0056a37db843be4978d35",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "nova-launcher-springfurst-v89700-arm64-v8a": {
+      "hash": "5b99d5f9bab927124103364ef51926a8",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "nova-launcher-springfurst-v89700-arm-v7a": {
+      "hash": "36ac21796955c0ef49f49bd71679e810",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "pinterest-browzomje-v14.46.0-arm64-v8a": {
+      "hash": "eca76239f992201058e56071990f3ed6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-browzomje-v14.46.0-arm-v7a": {
+      "hash": "0246c84569adbc57ca9046c9392c4d61",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-binarymend-v14.11.0-arm64-v8a": {
+      "hash": "e1868efe1df7ab43a5fcc29d2d28557d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-binarymend-v14.11.0-arm-v7a": {
+      "hash": "2a3bdc341f0f3aa872a17637cccbb50a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-hushpinterest-v14.45.0-arm64-v8a": {
+      "hash": "67b4ed18ebb5c5b3ac522e2c7335befe",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm64-v8a": {
+      "hash": "5fa034518ed2088850b62a7ced1b9736",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-arm-v7a": {
+      "hash": "56f40b1a6b04f6cb358b09e5d93e4410",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-fripe070-v6.196.0-arm64-v8a": {
+      "hash": "322abb71e3e6e02d57198bdf7ebfe687",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-piracola-v6.203.0-arm64-v8a": {
+      "hash": "2e821efab83ef7a2db47a03209f9a44f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-fripe070-v6.196.0-arm-v7a": {
+      "hash": "440b86fe6b027d440407b91ce06463f3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-piracola-v6.203.0-arm-v7a": {
+      "hash": "8a37e7ab0689c2dc3d8572a25ed76be7",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-hxreborn-v7.12.11-arm64-v8a": {
+      "hash": "7fe8f19ffbb6a3881a00be0aad14ecf0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-hxreborn-v7.12.11-arm-v7a": {
+      "hash": "68c4ce9b29031b6bbfa104c361bcfe45",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-satanmerde-v7.12.4-arm64-v8a": {
+      "hash": "a67be06c140af97e6072d3e9a03bfe75",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-satanmerde-v7.12.4-arm-v7a": {
+      "hash": "b2958909dac1c7787f13b5772993f35e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm-v7a": {
+      "hash": "09400cd958ba770dcdecacf6daca1d1c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-arm64-v8a": {
+      "hash": "98684ca96b0755df595a7d6acec48158",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm64-v8a": {
+      "hash": "e460666b8e6bc60dd6f921816c565568",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-arm-v7a": {
+      "hash": "5e5166828010d35014d2f018647e0f5e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm64-v8a": {
+      "hash": "cdc39a39bb6b90f953b1cf3d23e13d80",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-adobo-v2026.47.0-arm64-v8a": {
+      "hash": "f90941a47eb48aa6a01cbb39e6c357f0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-arm-v7a": {
+      "hash": "006aab5d5914c15963f59ed8b4639726",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-adobo-v2026.47.0-arm-v7a": {
+      "hash": "c836a41d05896fdab346c32c9111ae44",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "threads-chiggi-v434.0.0.41.74-arm64-v8a": {
+      "hash": "153723c339fcd63372a9a7bfa34999e0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "threads-chiggi-clone-v434.0.0.41.74-arm64-v8a": {
+      "hash": "ed110474fc064b68b28b82528f83ce06",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-imxeren-v3.19.0-arm64-v8a": {
+      "hash": "e7b386bf697dcb9d8e1cf9c523a33a97",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "threads-hushthreads-v455.0.0.55.72-arm64-v8a": {
+      "hash": "61e7aae1f6c8f439349fd311a2358f97",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-proteus-v3.26.1-arm64-v8a": {
+      "hash": "b304d81f5a827816b21d2241791c9cae",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-proteus-v3.26.1-arm-v7a": {
+      "hash": "e306748eba1a4dbf161c9e0437f479b0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.31.0-arm64-v8a": {
+      "hash": "b5f4cf14df0eae013ecff1c2b9c7ec94",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.31.0-arm-v7a": {
+      "hash": "4994ed853dd3976c6b1d2043697fc032",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-paresh-v26.10.6-arm64-v8a": {
+      "hash": "9d07105e70c72b515c9191e90341ec1b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "trakt-tv-imxeren-v3.19.0-arm-v7a": {
+      "hash": "73f8459c59b8c960e5c79b8b2c82c14f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-paresh-v26.10.6-arm-v7a": {
+      "hash": "4ab40a51a4ed09d21132297ab9b03e29",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-arm64-v8a": {
+      "hash": "0af02981839e73ca0d03176b265a650b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-arm-v7a": {
+      "hash": "94ec72479e40fd000443db429db3c338",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm64-v8a": {
+      "hash": "27aef294a735442a65ba6a5d6c87dba5",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-arm-v7a": {
+      "hash": "4b9a7c7551a0320fb995afe61816aa8d",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   },
   "beta": {
