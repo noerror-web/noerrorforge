@@ -1313,18 +1313,6 @@
         "apk",
         "module"
       ]
-    },
-    "chess-com-prathxm-v4.10.29-googleplay-all": {
-      "hash": "eca03d99332ae7dcd8c677fd60828bc5",
-      "kinds": [
-        "apk"
-      ]
-    },
-    "pocket-casts-rushiranpise-v8.16-all": {
-      "hash": "dc09cd3954318e29826ec3b7fc6a7853",
-      "kinds": [
-        "apk"
-      ]
     }
   },
   "beta": {
