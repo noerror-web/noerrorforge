@@ -1,4 +1,10 @@
 {
+"release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
+"size": 52471236
+},
+"release/proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+"size": 55018857
+},
 "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
 "size": 50908006
 },
@@ -10,6 +16,15 @@
 },
 "release/telegram-paresh-foss-v12.9.2-arm-v7a.apk": {
 "size": 51858310
+},
+"release/telegram-paresh-foss-v12.9.2-arm64-v8a.apk": {
+"size": 52566914
+},
+"release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
+"size": 54564826
+},
+"release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
+"size": 54769614
 },
 "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
 "size": 51012252
