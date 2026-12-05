@@ -1313,6 +1313,755 @@
         "apk",
         "module"
       ]
+    },
+    "automate-bholeykabhakt-v1.54.0-play-all": {
+      "hash": "ee3b17e0c4dac0b991748b5200dfd039",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "vpnify-bholeykabhakt-v2.2.9-all": {
+      "hash": "b6af89d51950fcd6bc61084000f0d3c0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "speedtest-bholeykabhakt-v7.1.4-all": {
+      "hash": "6397d2307894797bc8708256cf49419d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "backdrops-bholeykabhakt-v6.6-all": {
+      "hash": "f9a175316675757b7600a099039c5900",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshorts-bholeykabhakt-v6.13.04-all": {
+      "hash": "14d5f7d9446a3da8928c36eb88a419ff",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "appsales-entree3k-v12.3-all": {
+      "hash": "882d1640f70d352ac8cd1ace071a25ab",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "acalendar-binarymend-v2.9.6-all": {
+      "hash": "813125e2da5a7026c5f483a02f5633e5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "acalendar-hxreborn-v2.9.6-all": {
+      "hash": "31679abcbc78d8fed02bf5e418e66faa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "adguard-rushiranpise-nightly-v4.14.68-all": {
+      "hash": "c8b3c149e8e8cc6199db4252e75bddad",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-v6.24.7+v16.0.0.332-allAbis-all": {
+      "hash": "d39e1353cbacda63a396f1c08923e1a6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "prime-video-ajstrick81-android-tv-clone-v6.24.13+v16.0.1.93-allAbis-all": {
+      "hash": "fc1139c83677fc0eecacd11c212cc930",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "aliexpress-quantro100-v8.162.8-all": {
+      "hash": "e92cfa7154a1137cd99d839ab2f3c067",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "symfonium-binarymend-v14.0.0-all": {
+      "hash": "f8e254692afcbb8a13f2080eba96462a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "aliexpress-hxreborn-v8.180.1-all": {
+      "hash": "cac96b58a0f2c3d2e9ea7cf31a1214aa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-nightly-v1.103.5-all": {
+      "hash": "03bdc07f0502d5f35c7f4d1a73cb3f0f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "capcut-durgesh0505-v20.0.0-all": {
+      "hash": "9e12255f091b4fdbcea42f06860b9987",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-prathxm-v4.10.29-googleplay-all": {
+      "hash": "d4efd0b824b2baee1cdb08c900705838",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-hyzor-v4.10.27-googleplay-all": {
+      "hash": "7e69256ba97c70820a4f2e2629a99136",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "chess-com-quwis-v4.10.27-googleplay-all": {
+      "hash": "b061423b264c8ca8ec63e6bf79794f4a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-dh6k-beta-v1.102.61-all": {
+      "hash": "d44edcf993c17d2c0f49ad4b238a5cdb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "meesho-debakarr-v29.6-all": {
+      "hash": "ff724b3ce5f33d3855218d87d224cd49",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "brave-browser-heval99-v1.100.59-all": {
+      "hash": "dc011751d21c42c463704299373b2ca9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "photomath-devanced-v8.48.0-all": {
+      "hash": "d243cdf5cd297638513d129acbea42e7",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "viber-devanced-v26.1.2.0-all": {
+      "hash": "7dc5874b5322d67551903205e54fbc27",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "microsoft-lens-devanced-v16.0.19628.20008-all": {
+      "hash": "b85831b591976e9505c6c7a483fbe63f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "strava-devanced-v477.14-all": {
+      "hash": "6e506f3d169471869693132b69a8b0e9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "duolingo-hyzor-v6.104.5-all": {
+      "hash": "35ff837861bd6cfce894a0ef6dc1e6b6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-andrewliang25-v577.0.0.50.72-all": {
+      "hash": "dcf49f6007ec44a6dc62bcd222e082e3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "foldersync-hooman-v4.12.0-all": {
+      "hash": "57002150b1fcca0fb2ce356336be46a0",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "foldersync-hyzor-v4.17.0-all": {
+      "hash": "6735066b98333139a0b6664aa3134d73",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "facebook-devanced-v580.0.0.51.74-all": {
+      "hash": "25a6ab35fb4e5ba4c5912e1b994741cd",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-v26.44.06.1006895251-all": {
+      "hash": "033d4b69c2949fba4f5370e6f10608e6",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-all": {
+      "hash": "a0da3f382b334320dadf36aaaffb8d10",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-all": {
+      "hash": "0a64e15d6c5da9928286658b281d8d60",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-phone-hooman-v161.0.726587057-downloadable-all": {
+      "hash": "309053620d159de1fc3c89bf2e09dea5",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-devanced-v7.92.0.977185651-all": {
+      "hash": "ee6b3a89827b9e9c61de04eb698b162e",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-rushiranpise-v7.98.0.1001971222-all": {
+      "hash": "6f1ef36433258041733deb313c3c8ffc",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-photos-akashsriram-v8.3.0.1032258758-all": {
+      "hash": "db9a89899d981334f3f80c161d76bdf1",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-photos-akashsriram-unclone-v8.0.0.1011730683-all": {
+      "hash": "837a0a30057e49072861f5fc46d64d62",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "hermit-lain-v31.6.1-all": {
+      "hash": "cd0422646693bec2c19c0363d3a61011",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "hermit-mwbra130-v31.8.0-all": {
+      "hash": "34cc76a0f5cc83ac51ff9129a71cc6fa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fairemail-heval99-v1.2343-all": {
+      "hash": "476743e943eaf8554792661e6ad8a0b9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "sofascore-heval99-v26.11.23-all": {
+      "hash": "3687f595dba978f8886d9719e5325afb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "battery-guru-hooman-v2.5.0.6-all": {
+      "hash": "aa14c7dcdb1acd9a7aaa26b9ec8a6c1b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "money-manager-hooman-v4.11.1GF-all": {
+      "hash": "af0633d2fda234fa9f47e2d818c2e188",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "inshot-hooman-v2.214.1539-all": {
+      "hash": "e66baa9770275b2ab61c4eb99a041d96",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tumblr-hooman-v45.8.0.110-all": {
+      "hash": "8caa2849e9ba6b3ad8c3e0297e85cb66",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.72.0-all": {
+      "hash": "424961811f2a5311f252a4e949bafc9c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-whip-hxreborn-v2.3-all": {
+      "hash": "f1533e0a973d8d3b33a06e8f7b5192a2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "atvtools-hxreborn-v1.3.2-all": {
+      "hash": "1e23de5be37a6576176e004520693ec2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "todoist-hooman-v12190-all": {
+      "hash": "be02335b6f3f020e9df6d5d668884ab9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "terabox-hxreborn-v4.30.0-all": {
+      "hash": "6ca8ea88d4031e82ee17ca63bee25344",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-pass-hxreborn-v1.43.0-all": {
+      "hash": "c04f40c6d25fb7b1a03432d27dd9d80c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "instagram-aunali321-v457.0.0.55.73-all": {
+      "hash": "aee6b29c454a7ca2f16475736d60785d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-keyboard-jasonwu1994-v18.5.4.993608717-release-arm64-v8a-all": {
+      "hash": "a66230601d0f48117934ffeb35cc11a4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "letterboxd-mvaishak-v3.6.9-all": {
+      "hash": "96836912329314e829db50ba2bc0aacf",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "google-keyboard-jasonwu1994-clone-v18.5.4.993608717-release-arm64-v8a-all": {
+      "hash": "7c9a1267536328881cc5a25536cf76ec",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "letterboxd-mvaishak-material-you-v3.6.9-all": {
+      "hash": "6414357776b927277b52e4204ab3fcba",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "macrodroid-rushiranpise-v5.66.9-all": {
+      "hash": "05856f225f3816bd549e36fbc26a749c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "macrodroid-paresh-v5.62.11-all": {
+      "hash": "53fcc4c8be439a6cf97b23f6236006f7",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "linkedin-michii-v4.1.1261-all": {
+      "hash": "6dba487e2bbb47d10765921641539044",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-lokesh-v4.1.1276-all": {
+      "hash": "cc54f9002ba1fffd3b48ea2eec9e24f6",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "nova-launcher-hyzor-v90200-all": {
+      "hash": "cb47f23cc467b358b8d8ec3b6773ed67",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "nova-launcher-springfurst-v89700-all": {
+      "hash": "37b6615da66e088a0d90a00ab725c12b",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "cricbuzz-paresh-v16.02.05-all": {
+      "hash": "6f32d12b584e99b4c000fd0cd9ddd531",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "lumina-wallpapers-paresh-v1.0.2.4-all": {
+      "hash": "389be6ab2adf9d96691cf6e3cc7841f3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "eyecon-paresh-v4.2026.04.05.1300-all": {
+      "hash": "40036824147a1ffb20cb529bb7bc797a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "ticktick-paresh-v8.2.4.0-all": {
+      "hash": "1baf549ef8f61cb86ea4f7dd35356868",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "fing-paresh-v12.12.0-all": {
+      "hash": "9e795ad6a70838b74e2fdfdffa8a564f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-binarymend-v14.11.0-all": {
+      "hash": "d64b017873ed72539cb5c6f31cab34df",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-devanced-v6.202.1-all": {
+      "hash": "42e6820e31eebf0987f6abd76b7db911",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pinterest-browzomje-v14.46.0-all": {
+      "hash": "5f78f53897a3e08974b7d0d7bfbae999",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-fripe070-v6.196.0-all": {
+      "hash": "9a69c20c08182cb8123e03b68548148c",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pixiv-piracola-v6.203.0-all": {
+      "hash": "729d9259550e2cc6a2e0ba1f6be06809",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-hxreborn-v7.12.11-all": {
+      "hash": "eca63d73088c3a8b7f76b9601ddb66ed",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-satanmerde-v7.12.4-all": {
+      "hash": "e3415c94764dfd2170af0b117cdb9dd5",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-all": {
+      "hash": "881b59649bc108c034ebedcd2f2e1a18",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-v2026.40.0-all": {
+      "hash": "c5cd23f6496cb3ed5396d0e704200150",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-adobo-v2026.47.0-all": {
+      "hash": "00c63a9f814d426e0da10b9d3fab81d9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-all": {
+      "hash": "cb4075e2d81a2ffc15911b934dba5c09",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "cloudflare-warp-rushiranpise-v6.38.11-all": {
+      "hash": "7090a6f23c1279df81e365ce3e685c41",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "accuweather-rushiranpise-v21.1.15-3-rc-all": {
+      "hash": "183688df24d2304a8d89e4066c2405cc",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "the-weather-channel-rushiranpise-v16.26.0-all": {
+      "hash": "5699e633541e99a9f6d9b7ad6cab02ee",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "beta-maniac-rushiranpise-v0.11.0-all": {
+      "hash": "b6ddcf7b2aef8234e64b1cca2598a739",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-casts-rushiranpise-v8.16-all": {
+      "hash": "dc09cd3954318e29826ec3b7fc6a7853",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "rar-rushiranpise-v7.23.build134-all": {
+      "hash": "6885e7c3d42eebb8a841bef2b7b10083",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-india-rushiranpise-v32.19.0.300-all": {
+      "hash": "27e439ee4afa7a7d1c65d0d3b932a76d",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "bluetooth-keyboard-mouse-rushiranpise-v6.23.1-all": {
+      "hash": "4580d19b79141dd23810715f019727ce",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "calm-rushiranpise-v6.102-all": {
+      "hash": "0b50cb58ad4d7243982c1bffe602e0c4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "send-files-to-tv-rushiranpise-v1.4.22-all": {
+      "hash": "4670eef92cf87fafbfb8cdbd86cc1a03",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "citymapper-rushiranpise-v11.60-all": {
+      "hash": "82bc7d954dd69815bb00b4db774d5a27",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "amazon-shopping-rushiranpise-v32.19.0.100-all": {
+      "hash": "e8cd946c2ba35f0b025e202e07bd9877",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "termius-rushiranpise-v7.11.2-all": {
+      "hash": "c748d26181718d92107aacaa72c73f54",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-paresh-foss-v12.9.2-all": {
+      "hash": "693c8d40ed184ef2d7c3280c85568b60",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-google-play-v13.4.4-all": {
+      "hash": "71d81efc7cf1c8b56e4309c6fbd94be9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-aunali321-foss-v13.4.4-all": {
+      "hash": "da8fec8020f2683eda9718a3105e9f4e",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "plus-messenger-paresh-v12.9.2.0-all": {
+      "hash": "332c69110ee795e956a58375246571d3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-rushiranpise-google-play-v12.10.1-all": {
+      "hash": "dcb5316e3463bc382f5b112481e992f4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-foss-v13.3.1-all": {
+      "hash": "b4d9f1ef02317433d5daf18413dc2394",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-google-play-v13.3.1-all": {
+      "hash": "2c187c6bacc20679733508457eec8028",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hushfeed-v48.0.4-all": {
+      "hash": "449d273b866e44341a91a833fb5e57e1",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-imxeren-v3.19.0-all": {
+      "hash": "6bdcc80ac1dc10f0e7ebbf43f039719f",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-hxreborn-v46.2.3-all": {
+      "hash": "c2a3ed310c4de6f2d25f370e28c808da",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-proteus-v3.26.1-all": {
+      "hash": "77545afd88541625167e2dbb08be9cda",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "trakt-tv-hyzor-v3.31.0-all": {
+      "hash": "e35737a2589e7cac885b15b839d354d3",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "tiktok-icysymmetra-v47.4.3-all": {
+      "hash": "ce76d30bd628601ac14fc7d48af65edb",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "truecaller-paresh-v26.10.6-all": {
+      "hash": "6c10f0710014a9d41f89275e355fce82",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-bufferk-v26.10.6-all": {
+      "hash": "dd96cb7a8ee99f1b32ffdad05e904f54",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "truecaller-heval99-v26.46.7-all": {
+      "hash": "0e86efc33710049dc7ea5001c26cd9d7",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitch-hooman-v30.7.2-all": {
+      "hash": "4b791e6dafd4f68db2662038eeaab2ed",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitch-ajstrick81-android-tv-v13.0.0.2-all": {
+      "hash": "0b922ba50478ea064f43abd3b8fbb851",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitch-lurk-v32.3.0-all": {
+      "hash": "8a1325a1e2b5dbafd05486b45120de24",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-v12.19.1-release.0-all": {
+      "hash": "6fa53df606850e37629d19f00ffc7d98",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-material-you-v12.19.1-release.0-all": {
+      "hash": "d1f3b0a893be0104de62c6b896dc1312",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-newx-v12.19.1-release.0-all": {
+      "hash": "6fa53df606850e37629d19f00ffc7d98",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-all": {
+      "hash": "535ed1e93d0eac113bd8d33a109a8eb4",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-lavinhoque33-v9.40.51-all": {
+      "hash": "9e6a147ec3fbe3df7b4f56d22d14c1a8",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-all": {
+      "hash": "3c8f4675f797d9ecf78608127a1affff",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.47.52-all": {
+      "hash": "dd79caded4ee9c73a65554046c252468",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.47.483-all": {
+      "hash": "b7025e0c574a7c8bbf76ee57763b4aea",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-lavinhoque33-v21.39.525-all": {
+      "hash": "5c125c9bcff75e28882cdf72b712f2bc",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   },
   "beta": {
