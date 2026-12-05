@@ -11,6 +11,9 @@
 "release/eyecon-paresh-v4.2026.04.05.1300-arm64-v8a.apk": {
 "size": 60040991
 },
+"release/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk": {
+"size": 91007695
+},
 "release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
 "size": 52471236
 },
@@ -22,6 +25,9 @@
 },
 "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
 "size": 89903340
+},
+"release/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
+"size": 90921835
 },
 "release/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
 "size": 70427243
@@ -83,8 +89,14 @@
 "release/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
 "size": 62526807
 },
+"release/reddit-adobo-v2026.47.0-arm64-v8a.apk": {
+"size": 91752672
+},
 "release/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
 "size": 89905828
+},
+"release/reddit-morphe-v2026.40.0-arm-v7a.apk": {
+"size": 90160618
 },
 "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
 "size": 50908006
@@ -139,6 +151,9 @@
 },
 "release/youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
 "size": 84124274
+},
+"release/youtube-music-morphe-experimental-module-v9.47.52-arm64-v8a.zip": {
+"size": 90395255
 },
 "release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
 "size": 66601352
