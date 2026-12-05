@@ -159,6 +159,15 @@ assert tgstub.max_inflight >= 2, f"--workers 3 never overlapped (max {tgstub.max
 assert len(FakeLedger.entries) == len(assets), f"ledger holds {len(FakeLedger.entries)} of 6"
 assert all(m == "application/vnd.android.package-archive" for m in tgstub.mimes), \
     f"document mime type lost: {set(tgstub.mimes)}"
+
+# --max-files must count uploads, not candidates: with the three smallest already
+# in the channel, a cap of 2 has to reach the next two, not spend itself skipping.
+sizes = [50.4, 50.9, 51.0, 51.7, 52.5]
+catalogue = [{"tag": "r", "name": f"app{i}.apk", "size": int(s * 1e6)}
+             for i, s in enumerate(sizes)]
+known = {"app0.apk", "app1.apk", "app2.apk"}
+got = [a["name"] for a in mod.select(catalogue, 50, known, 2)]
+assert got == ["app3.apk", "app4.apk"], f"cap spent on posted files: {got}"
 print("live path ok")
 PY
 out=$(PYTHONPATH="$t/stub" python3 "$t/live.py" 2>&1) || bad "the stubbed live run failed: $out"

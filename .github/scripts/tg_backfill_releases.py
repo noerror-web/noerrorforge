@@ -135,7 +135,7 @@ async def async_imports():
     return TelegramClient, FloodWaitError, RPCError, MemorySession, DocumentAttributeFilename
 
 
-async def run_live(picked, token, stop_at, part_kb=512.0, workers=3):
+async def run_live(picked, token, stop_at, part_kb=512.0, workers=3, ledger=None):
     api_id = os.environ.get("TG_API_ID", "").strip()
     api_hash = os.environ.get("TG_API_HASH", "").strip()
     bot_token = os.environ.get("TG_TOKEN", "").strip()
@@ -153,7 +153,7 @@ async def run_live(picked, token, stop_at, part_kb=512.0, workers=3):
                             device_model="noerrorforge-backfill", system_version="GitHub Actions",
                             app_version="1", connection_retries=3, retry_delay=3, timeout=120)
     await client.start(bot_token=bot_token)
-    ledger = ledger_mod.Ledger.load()
+    ledger = ledger if ledger is not None else ledger_mod.Ledger.load()
     counts = {"posted": 0, "skipped": 0, "failed": 0}
     cursor = 0
     stopped = False
@@ -269,12 +269,17 @@ def main(argv):
         print(f"::error::--workers {args.workers} must be at least 1", file=sys.stderr)
         return 2
     assets = fetch_assets(repo, token)
-    picked = select(assets, args.min_mb, (), args.max_files)
-    print(f"{len(assets)} release asset(s); {len(picked)} at or above {args.min_mb:g} MB to post")
+    # The ledger skip has to happen before --max-files, or a capped run spends its
+    # whole budget on files that are already in the channel.
+    ledger = ledger_mod.Ledger.load()
+    known = {key.split("/", 1)[1] for key in ledger.entries if key.startswith("release/")}
+    picked = select(assets, args.min_mb, known, args.max_files)
+    print(f"{len(assets)} release asset(s), {len(known)} already in the channel; "
+          f"{len(picked)} at or above {args.min_mb:g} MB to post")
     if not picked:
         return 0
     stop_at = time.time() + args.max_minutes * 60 if args.max_minutes > 0 else 0
-    return asyncio.run(run_live(picked, token, stop_at, args.part_kb, args.workers))
+    return asyncio.run(run_live(picked, token, stop_at, args.part_kb, args.workers, ledger))
 
 
 if __name__ == "__main__":
