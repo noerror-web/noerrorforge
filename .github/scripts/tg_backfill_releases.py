@@ -75,11 +75,18 @@ def fetch_assets(repo, token):
 def select(assets, min_mb, existing=(), max_files=0):
     """Size floor first, then what is not already posted, smallest first.
 
+    The same filename shows up in several releases (a rebuild republishes it), so
+    the list is deduplicated by filename before anything else: posting one name
+    twice puts two identical documents in the channel.
+
     Smallest first so a short window finishes the most files; max_files is
     applied after the skip so it counts uploads, not candidates.
     """
     floor = min_mb * 1000 * 1000
-    picked = [a for a in assets if a["size"] >= floor and a["name"] not in existing]
+    unique = {}
+    for asset in assets:
+        unique.setdefault(asset["name"], asset)
+    picked = [a for a in unique.values() if a["size"] >= floor and a["name"] not in existing]
     picked.sort(key=lambda a: (a["size"], a["name"]))
     if max_files > 0:
         picked = picked[:max_files]
@@ -210,7 +217,7 @@ def main(argv):
         if args.existing:
             existing = {line.strip() for line in open(args.existing) if line.strip()}
         picked = select(assets, args.min_mb, existing, args.max_files)
-        print_plan(picked, len(assets))
+        print_plan(picked, len({a["name"] for a in assets}))
         return 0
 
     repo = os.environ.get("GH_REPO") or ""
