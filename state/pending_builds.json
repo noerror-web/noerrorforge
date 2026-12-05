@@ -150,22 +150,22 @@
       "arches": [
         "all"
       ],
-      "attempts": 2,
-      "parked": false,
+      "attempts": 3,
+      "parked": true,
       "cfg": "8b77c38c48b58fd4c8203f916d0e3296bf4836f5",
-      "run": 47565511956,
-      "ts": "2026-12-05T20:47:43Z"
+      "run": 47578684057,
+      "ts": "2026-12-05T23:18:43Z"
     },
     "Instagram-brosssh-Clone": {
       "reason": "retry",
       "arches": [
         "all"
       ],
-      "attempts": 2,
-      "parked": false,
+      "attempts": 3,
+      "parked": true,
       "cfg": "ad2d6154452c224dd5790b42df91bfbe2704f1d4",
-      "run": 47565511956,
-      "ts": "2026-12-05T20:47:43Z"
+      "run": 47578684057,
+      "ts": "2026-12-05T23:18:43Z"
     }
   }
 }
