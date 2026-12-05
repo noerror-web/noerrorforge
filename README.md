@@ -56,9 +56,10 @@ See `CONFIG.md` for every option, and `docs/` for the pipeline internals.
 ## Upstream
 
 This project is a derivative of [nullcpy/rvb](https://github.com/nullcpy/rvb)
-(GPL-3.0) with its own branding, config and signing identity. Code updates from
-upstream are pulled in automatically through the `sync-upstream` workflow and
-reviewed as ordinary commits on `main`.
+(GPL-3.0) with its own branding, config and signing identity. Upstream code
+changes are merged into `main` by the scheduled `sync-upstream` workflow; if
+upstream edits the same lines this repo branded, the merge stops and files an
+issue rather than forcing a resolution.
 
 ## License
 

@@ -1,0 +1,89 @@
+name: Sync upstream
+
+# Pulls code changes from nullcpy/rvb into this repository's main branch.
+# Branding commits live on main, so a clean merge is normal; if upstream touches
+# the same lines we branded, the job stops and opens an issue instead of forcing.
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Configure git
+        run: |
+          git config user.name "NoErrorForge sync"
+          git config user.email "sync@users.noreply.github.com"
+          git remote add upstream https://github.com/nullcpy/rvb.git
+          git fetch --no-tags upstream main
+
+      - name: Merge upstream
+        id: merge
+        run: |
+          if git merge-base --is-ancestor upstream/main HEAD; then
+            echo "already up to date"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if git merge --no-ff --no-edit upstream/main; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            git merge --abort || true
+            echo "changed=conflict" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+
+      - name: Push merged main
+        if: steps.merge.outputs.changed == 'true'
+        id: push
+        run: |
+          if git push origin HEAD:main 2>/tmp/push.err; then
+            echo "pushed"
+          else
+            cat /tmp/push.err
+            if grep -q "workflows" /tmp/push.err; then
+              echo "blocked_by_workflow_scope=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            exit 1
+          fi
+
+      - name: Report blocked workflow updates
+        if: steps.push.outputs.blocked_by_workflow_scope == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          body=$(printf '%s\n\n%s\n\n%s\n' \
+            "Upstream changed files under \`.github/workflows/\`, and \`GITHUB_TOKEN\` may not update workflow files." \
+            "Add a fine-grained token (Contents: read/write, Workflows: read/write) as the \`SYNC_TOKEN\` secret, then re-run this workflow." \
+            "The merge is left uncommitted on the runner; nothing was pushed.")
+          gh issue create --title "Upstream sync blocked: workflow files" --body "$body" || true
+
+      - name: Report merge conflict
+        if: steps.merge.outputs.changed == 'conflict'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          body=$(printf '%s\n\n%s\n' \
+            "Merging \`nullcpy/rvb\` into \`main\` conflicts with this repository's branding commits." \
+            "Resolve locally: \`git fetch https://github.com/nullcpy/rvb.git main && git merge FETCH_HEAD\`, then push. Re-run this workflow afterwards.")
+          gh issue create --title "Upstream sync conflict" --body "$body" || true
