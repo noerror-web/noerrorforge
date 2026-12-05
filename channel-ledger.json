@@ -1,4 +1,7 @@
 {
+"release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
+"size": 119291734
+},
 "release/calm-rushiranpise-v6.102-arm-v7a.apk": {
 "size": 81857203
 },
@@ -179,6 +182,9 @@
 "release/truecaller-bufferk-v26.10.6-arm-v7a.apk": {
 "size": 114161295
 },
+"release/truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
+"size": 122193529
+},
 "release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
 "size": 106074998
 },
@@ -188,14 +194,23 @@
 "release/truecaller-paresh-v26.10.6-arm-v7a.apk": {
 "size": 114210447
 },
+"release/truecaller-paresh-v26.10.6-arm64-v8a.apk": {
+"size": 122242681
+},
 "release/tubi-ajstrick81-android-tv-v10.40.5000-all.apk": {
 "size": 63236559
+},
+"release/viber-devanced-v26.1.2.0-arm-v7a.apk": {
+"size": 117768230
 },
 "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
 "size": 51012252
 },
 "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
 "size": 57774116
+},
+"release/youtube-morphe-v21.35.448-arm-v7a.apk": {
+"size": 123045324
 },
 "release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
 "size": 83357220
