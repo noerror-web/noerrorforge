@@ -13,5 +13,8 @@
 },
 "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
 "size": 51012252
+},
+"selftest/ledger-write": {
+"ok": true
 }
 }
