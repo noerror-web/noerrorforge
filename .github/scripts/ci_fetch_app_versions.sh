@@ -71,7 +71,7 @@ while IFS='|' read -r group app; do
     # under `set -u`. `table` stays unset here: it only adds the table name to that
     # filter inside build_rv, where it is a visible local of its own.
     eval "$(jq -r -s --arg app "$app" '
-        add | .[$app] // {} | to_entries
+        add | (.[$app] // {}) | if type == "object" then . else {} end | to_entries
         | map("args[" + (.key | gsub("-"; "_")) + "]=" + (.value | tostring | @sh))
         | "declare -A args=(); " + join("; ")' "${CONFIG_INPUTS[@]}")"
 
