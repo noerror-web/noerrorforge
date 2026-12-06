@@ -2964,6 +2964,7 @@
     },
     "Instagram-brosssh": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2972,12 +2973,13 @@
         "brand": "brosssh",
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Instagram-brosssh-Clone": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -2988,7 +2990,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'Clone'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
