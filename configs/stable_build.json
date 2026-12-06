@@ -102,7 +102,7 @@
   },
   "aCalendar-hxreborn": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.withouthat.acalendar",
     "app-name": "aCalendar",
     "patches-source": "hxreborn/morphe-patches",
@@ -261,7 +261,7 @@
   },
   "AliExpress-hxreborn": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.alibaba.aliexpresshd",
     "app-name": "AliExpress",
     "brand": "hxreborn",
@@ -1078,7 +1078,7 @@
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.michaldrabik.showly2",
     "app-name": "Showly",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/trakt/showly",
@@ -1090,7 +1090,7 @@
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "dev.vodik7.atvtools",
     "app-name": "atvTools",
     "apkpure-dlurl": "https://apkpure.com/atvtools/dev.vodik7.atvtools",
@@ -1100,7 +1100,7 @@
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.greenstone.pocketwhip",
     "app-name": "Pocket Whip",
     "uptodown-dlurl": "https://com-greenstone-pocketwhip.en.uptodown.com/android",
@@ -1111,7 +1111,7 @@
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.dubox.drive",
     "app-name": "TeraBox",
     "patch-folder": "terabox",
@@ -1123,7 +1123,7 @@
     "patches-source": "hxreborn/morphe-patches",
     "brand": "hxreborn",
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "proton.android.pass",
     "app-name": "Proton Pass",
     "patch-folder": "protonpass",
@@ -1386,7 +1386,7 @@
   },
   "LinkedIn-michii": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "michii",
@@ -1397,7 +1397,7 @@
   },
   "LinkedIn-lokesh": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.linkedin.android",
     "app-name": "LinkedIn",
     "brand": "lokesh",
@@ -1585,7 +1585,7 @@
   },
   "ProtonMail-hxreborn": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonmail.android",
     "app-name": "Proton Mail",
     "brand": "hxreborn",
@@ -1648,7 +1648,7 @@
   },
   "ProtonVPN-hxreborn": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "ch.protonvpn.android",
     "app-name": "Proton VPN",
     "patches-source": "hxreborn/morphe-patches",
@@ -2004,7 +2004,7 @@
   },
   "Telegram-HushTelegram-FOSS": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger.web",
     "app-name": "Telegram",
     "variant": "FOSS",
@@ -2016,7 +2016,7 @@
   },
   "Telegram-HushTelegram-GooglePlay": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "org.telegram.messenger",
     "app-name": "Telegram",
     "variant": "Google Play",
@@ -2052,7 +2052,7 @@
     "apkpure-dlurl": "https://apkpure.com/threads-app/com.instagram.barcelona"
   },
   "Threads-HushThreads": {
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.instagram.barcelona",
     "app-name": "Threads",
     "patch-folder": "threads",
@@ -2066,7 +2066,7 @@
   },
   "TikTok-hushfeed": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "SysAdminDoc/hushfeed",
@@ -2238,7 +2238,7 @@
   },
   "Twitter-Piko": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "patches-source": "crimera/piko",
@@ -2250,7 +2250,7 @@
   },
   "Twitter-Piko-MaterialYou": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "variant": "Material You",
@@ -2264,7 +2264,7 @@
   },
   "Twitter-Piko-NewX": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
     "brand": "Piko",
@@ -2309,7 +2309,7 @@
   },
   "YouTubeMusic-lavinhoque33": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2355,7 +2355,7 @@
   },
   "YouTube-lavinhoque33": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
