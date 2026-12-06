@@ -376,7 +376,7 @@
   },
   "ChessDotCom-Prathxm": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.chess",
     "app-name": "Chess.com",
     "brand": "Prathxm",
@@ -1792,7 +1792,7 @@
     "patches-source": "rushiranpise/morphe-patches",
     "brand": "rushiranpise",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "au.com.shiftyjelly.pocketcasts",
     "app-name": "Pocket Casts",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/automattic-inc/pocket-casts",
