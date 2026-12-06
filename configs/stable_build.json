@@ -1523,7 +1523,7 @@
   },
   "Pinterest-browzomje": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.pinterest",
     "app-name": "Pinterest",
     "patches-source": "browzomje/browzomje-patches",
@@ -2066,7 +2066,7 @@
   },
   "TikTok-hushfeed": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
     "patches-source": "SysAdminDoc/hushfeed",
@@ -2309,7 +2309,7 @@
   },
   "YouTubeMusic-lavinhoque33": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "lavinhoque33/revanced-patches",
@@ -2355,7 +2355,7 @@
   },
   "YouTube-lavinhoque33": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "lavinhoque33/revanced-patches",
