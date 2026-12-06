@@ -266,11 +266,17 @@
 "release/nova-launcher-hyzor-module-v90200-arm64-v8a.zip": {
 "size": 65089340
 },
+"release/nova-launcher-hyzor-v90200-arm64-v8a.apk": {
+"size": 43732139
+},
 "release/nova-launcher-springfurst-module-v89700-arm-v7a.zip": {
 "size": 55446494
 },
 "release/nova-launcher-springfurst-module-v89700-arm64-v8a.zip": {
 "size": 55576025
+},
+"release/nova-launcher-springfurst-v89700-arm64-v8a.apk": {
+"size": 36224357
 },
 "release/peacock-ajstrick81-android-tv-v7.10.102-all.apk": {
 "size": 9252816
@@ -295,6 +301,12 @@
 },
 "release/pixiv-devanced-v6.202.1-arm64-v8a.apk": {
 "size": 32295553
+},
+"release/pixiv-fripe070-v6.196.0-arm64-v8a.apk": {
+"size": 34393353
+},
+"release/pixiv-piracola-v6.203.0-arm64-v8a.apk": {
+"size": 33557683
 },
 "release/plus-messenger-paresh-v12.9.2.0-arm-v7a.apk": {
 "size": 68569936
