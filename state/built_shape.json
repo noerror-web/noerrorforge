@@ -11,7 +11,7 @@
         "brand": "hoodles",
         "app-name": "WPS Office",
         "pkg-name": "cn.wps.moffice_eng",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -26,7 +26,7 @@
         "brand": "hoodles",
         "app-name": "Wallcraft",
         "pkg-name": "com.wallpaperscraft.wallpaper",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -41,7 +41,7 @@
         "brand": "hoodles",
         "app-name": "Icon Packer",
         "pkg-name": "cn.ommiao.iconpacker",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -56,7 +56,7 @@
         "brand": "hoodles",
         "app-name": "Podcast Addict",
         "pkg-name": "com.bambuna.podcastaddict",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -71,7 +71,7 @@
         "brand": "hoodles",
         "app-name": "Smart Launcher 6",
         "pkg-name": "ginlemon.flowerfree",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -86,7 +86,7 @@
         "brand": "hoodles",
         "app-name": "Merriam Webster Dictionary",
         "pkg-name": "com.merriamwebster",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -101,7 +101,7 @@
         "brand": "hoodles",
         "app-name": "Pandora",
         "pkg-name": "com.pandora.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -116,7 +116,7 @@
         "brand": "hoodles",
         "app-name": "XRecorder",
         "pkg-name": "videoeditor.videorecorder.screenrecorder",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -131,7 +131,7 @@
         "brand": "hoodles",
         "app-name": "Ventusky",
         "pkg-name": "cz.ackee.ventusky",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -146,7 +146,7 @@
         "brand": "hoodles",
         "app-name": "CamScanner",
         "pkg-name": "com.intsig.camscanner",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -162,7 +162,7 @@
         "app-name": "GitHub",
         "pkg-name": "com.github.android",
         "included-patches": "'AMOLED dark theme'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -190,7 +190,7 @@
         "brand": "hoodles",
         "app-name": "Prime Video",
         "pkg-name": "com.amazon.avod.thirdpartyclient",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -205,7 +205,7 @@
         "brand": "hoodles",
         "app-name": "Goodreads",
         "pkg-name": "com.goodreads",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -233,7 +233,7 @@
         "brand": "hoodles",
         "app-name": "Xodo",
         "pkg-name": "com.xodo.pdf.reader",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -248,7 +248,7 @@
         "brand": "hoodles",
         "app-name": "My Expenses",
         "pkg-name": "org.totschnig.myexpenses",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -263,7 +263,7 @@
         "brand": "rushiranpise",
         "app-name": "Cloudflare WARP",
         "pkg-name": "com.cloudflare.onedotonedotonedotone",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -295,14 +295,15 @@
     },
     "WindscribeVPN-rushiranpise": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "rushiranpise/morphe-patches",
         "brand": "rushiranpise",
         "app-name": "Windscribe VPN",
         "pkg-name": "com.windscribe.vpn",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -317,7 +318,7 @@
         "brand": "rushiranpise",
         "app-name": "AccuWeather",
         "pkg-name": "com.accuweather.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -332,7 +333,7 @@
         "brand": "rushiranpise",
         "app-name": "The Weather Channel",
         "pkg-name": "com.weather.Weather",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -347,7 +348,7 @@
         "brand": "rushiranpise",
         "app-name": "Beta Maniac",
         "pkg-name": "it.mirko.beta",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -362,7 +363,7 @@
         "brand": "rushiranpise",
         "app-name": "Pocket Casts",
         "pkg-name": "au.com.shiftyjelly.pocketcasts",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -377,7 +378,7 @@
         "brand": "rushiranpise",
         "app-name": "RAR",
         "pkg-name": "com.rarlab.rar",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -392,7 +393,7 @@
         "brand": "rushiranpise",
         "app-name": "Amazon India",
         "pkg-name": "in.amazon.mShop.android.shopping",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -407,7 +408,7 @@
         "brand": "rushiranpise",
         "app-name": "Calm",
         "pkg-name": "com.calm.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -422,7 +423,7 @@
         "brand": "rushiranpise",
         "app-name": "Bluetooth Keyboard & Mouse",
         "pkg-name": "io.appground.blek",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -437,7 +438,7 @@
         "brand": "rushiranpise",
         "app-name": "Send Files to TV",
         "pkg-name": "com.yablio.sendfilestotv",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -465,7 +466,7 @@
         "brand": "rushiranpise",
         "app-name": "Citymapper",
         "pkg-name": "com.citymapper.app.release",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -480,7 +481,7 @@
         "brand": "rushiranpise",
         "app-name": "Amazon Shopping",
         "pkg-name": "com.amazon.mShop.android.shopping",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -495,7 +496,7 @@
         "brand": "rushiranpise",
         "app-name": "Termius",
         "pkg-name": "com.server.auditor.ssh.client",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -511,7 +512,7 @@
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
         "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -528,7 +529,7 @@
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
         "patcher-args": "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both",
         "version": "exp"
       }
@@ -545,7 +546,7 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -562,14 +563,15 @@
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
         "patcher-args": "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\"",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both",
         "version": "exp"
       }
     },
     "DisneyPlus-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -577,14 +579,15 @@
         "variant": "Android TV",
         "app-name": "Disney+",
         "pkg-name": "com.disney.disneyplus",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "PrimeVideo-ajstrick81-AndroidTV": {
       "arches": [
         "all",
-        "arm-v7a"
+        "arm-v7a",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -592,14 +595,15 @@
         "variant": "Android TV",
         "app-name": "Prime Video",
         "pkg-name": "com.amazon.amazonvideo.livingroom",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "PrimeVideo-ajstrick81-AndroidTV-Clone": {
       "arches": [
         "all",
-        "arm-v7a"
+        "arm-v7a",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -609,13 +613,14 @@
         "app-name": "Prime Video",
         "pkg-name": "com.amazon.amazonvideo.livingroom",
         "included-patches": "'Clone Prime Video'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "HBOMax-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -623,13 +628,14 @@
         "variant": "Android TV",
         "app-name": "HBO Max",
         "pkg-name": "com.wbd.hbomax",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Peacock-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -637,13 +643,14 @@
         "variant": "Android TV",
         "app-name": "Peacock",
         "pkg-name": "com.peacocktv.peacockandroid",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Tubi-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -651,13 +658,14 @@
         "variant": "Android TV",
         "app-name": "Tubi",
         "pkg-name": "com.tubitv",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "ViX-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -665,13 +673,14 @@
         "variant": "Android TV",
         "app-name": "ViX",
         "pkg-name": "com.univision.prendetv",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "PlutoTV-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -679,7 +688,7 @@
         "variant": "Android TV",
         "app-name": "PlutoTV",
         "pkg-name": "tv.pluto.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -709,7 +718,7 @@
         "brand": "hooman",
         "app-name": "Battery Guru",
         "pkg-name": "com.paget96.batteryguru",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -724,13 +733,14 @@
         "brand": "hooman",
         "app-name": "Money Manager",
         "pkg-name": "com.realbyteapps.moneymanagerfree",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "AT4KLauncher-hooman-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "arandomhooman/hoomans-morphe-patches",
@@ -738,7 +748,7 @@
         "variant": "Android TV",
         "app-name": "AT4K Launcher",
         "pkg-name": "com.overdevs.at4k",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -766,7 +776,7 @@
         "brand": "hooman",
         "app-name": "InShot",
         "pkg-name": "com.camerasideas.instashot",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -781,7 +791,7 @@
         "brand": "hooman",
         "app-name": "Todoist",
         "pkg-name": "com.todoist",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -796,7 +806,7 @@
         "brand": "hooman",
         "app-name": "Tumblr",
         "pkg-name": "com.tumblr",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -812,7 +822,7 @@
         "brand": "Aunali321",
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -827,7 +837,7 @@
         "brand": "brosssh",
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -844,7 +854,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'Clone'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -861,7 +871,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "dpi": "480dpi nodpi anydpi auto"
       }
@@ -880,7 +890,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel' 'clone'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "dpi": "480dpi nodpi anydpi auto"
       }
@@ -926,7 +936,7 @@
         "pkg-name": "com.instagram.android",
         "excluded-patches": "'Install next to Instagram'",
         "inclusive-patches": "true",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -943,7 +953,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "inclusive-patches": "true",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -960,7 +970,7 @@
         "variant": "Google Play",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -977,7 +987,7 @@
         "variant": "FOSS",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger.web",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -994,7 +1004,7 @@
         "variant": "FOSS",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger.web",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1010,7 +1020,7 @@
         "brand": "Paresh",
         "app-name": "Plus Messenger",
         "pkg-name": "org.telegram.plus",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1026,7 +1036,7 @@
         "variant": "Google Play",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1042,7 +1052,7 @@
         "variant": "Google Play",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1058,7 +1068,7 @@
         "variant": "FOSS",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger.web",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1073,7 +1083,7 @@
         "brand": "newuser7171",
         "app-name": "Plus Messenger",
         "pkg-name": "org.telegram.plus",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1089,7 +1099,7 @@
         "variant": "FOSS",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger.web",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1105,7 +1115,7 @@
         "variant": "Google Play",
         "app-name": "Telegram",
         "pkg-name": "org.telegram.messenger",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1120,7 +1130,7 @@
         "brand": "lavinhoque33",
         "app-name": "YouTube Music",
         "pkg-name": "com.google.android.apps.youtube.music",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1135,7 +1145,7 @@
         "brand": "lavinhoque33",
         "app-name": "YouTube",
         "pkg-name": "com.google.android.youtube",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1150,7 +1160,7 @@
         "brand": "BholeyKaBhakt",
         "app-name": "Automate",
         "pkg-name": "com.llamalab.automate",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1165,7 +1175,7 @@
         "brand": "BholeyKaBhakt",
         "app-name": "Speedtest",
         "pkg-name": "org.zwanoo.android.speedtest",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1193,7 +1203,7 @@
         "brand": "BholeyKaBhakt",
         "app-name": "Inshorts",
         "pkg-name": "com.nis.app",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1208,7 +1218,7 @@
         "brand": "BholeyKaBhakt",
         "app-name": "VPNify",
         "pkg-name": "com.vpn.free.hotspot.secure.vpnify",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1223,7 +1233,7 @@
         "brand": "BholeyKaBhakt",
         "app-name": "Backdrops",
         "pkg-name": "com.backdrops.wallpapers",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1251,7 +1261,7 @@
         "brand": "DeVanced",
         "app-name": "Microsoft Lens",
         "pkg-name": "com.microsoft.office.officelens",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1266,7 +1276,7 @@
         "brand": "DeVanced",
         "app-name": "Photomath",
         "pkg-name": "com.microblink.photomath",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1281,7 +1291,7 @@
         "brand": "DeVanced",
         "app-name": "Viber",
         "pkg-name": "com.viber.voip",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1296,7 +1306,7 @@
         "brand": "DeVanced",
         "app-name": "Strava",
         "pkg-name": "com.strava",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1325,7 +1335,7 @@
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
         "included-patches": "'[General] AMOLED black theme' '[Reels] Download any reel'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1341,7 +1351,7 @@
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
         "included-patches": "'AMOLED black theme'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1358,7 +1368,7 @@
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
         "included-patches": "'Material You theme'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1373,7 +1383,7 @@
         "brand": "DeVanced",
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1388,7 +1398,7 @@
         "brand": "hxreborn",
         "app-name": "Showly",
         "pkg-name": "com.michaldrabik.showly2",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1403,7 +1413,7 @@
         "brand": "hxreborn",
         "app-name": "atvTools",
         "pkg-name": "dev.vodik7.atvtools",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1418,7 +1428,7 @@
         "brand": "hxreborn",
         "app-name": "Pocket Whip",
         "pkg-name": "com.greenstone.pocketwhip",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1433,7 +1443,7 @@
         "brand": "hxreborn",
         "app-name": "TeraBox",
         "pkg-name": "com.dubox.drive",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1448,7 +1458,7 @@
         "brand": "hxreborn",
         "app-name": "Proton Pass",
         "pkg-name": "proton.android.pass",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1464,7 +1474,7 @@
         "variant": "Beta",
         "app-name": "Brave Browser",
         "pkg-name": "com.brave.browser_beta",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
       }
@@ -1481,7 +1491,7 @@
         "variant": "Nightly",
         "app-name": "Brave Browser",
         "pkg-name": "com.brave.browser_nightly",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
       }
@@ -1497,7 +1507,7 @@
         "brand": "kveld9",
         "app-name": "Brave Browser",
         "pkg-name": "com.brave.browser",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
       }
@@ -1514,7 +1524,7 @@
         "app-name": "Brave Browser",
         "pkg-name": "com.brave.browser",
         "included-patches": "'Disable ads' 'Disable telemetry' 'Hide promotional prompts'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "arm64-v8a: BraveMonoarm64\\.apk | arm-v7a: BraveMonoarm\\.apk"
       }
@@ -1530,7 +1540,7 @@
         "brand": "DeVanced",
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1546,7 +1556,7 @@
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
         "included-patches": "'AMOLED dark theme' 'Change package name' 'Enable DCIM folders backup control' 'Fix DCIM folder classification'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1562,7 +1572,7 @@
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
         "included-patches": "'GmsCore support'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1579,7 +1589,7 @@
         "app-name": "Google Photos",
         "pkg-name": "com.google.android.apps.photos",
         "patcher-args": "-e \"GmsCore support\" -OkeepOfficialPackageName=\"true\"",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1595,7 +1605,7 @@
         "brand": "Paresh",
         "app-name": "Cricbuzz",
         "pkg-name": "com.cricbuzz.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1611,7 +1621,7 @@
         "brand": "Paresh",
         "app-name": "Lumina Wallpapers",
         "pkg-name": "com.lumina.wallpapers",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1627,7 +1637,7 @@
         "brand": "Paresh",
         "app-name": "Eyecon",
         "pkg-name": "com.eyecon.global",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1643,7 +1653,7 @@
         "brand": "Paresh",
         "app-name": "TickTick",
         "pkg-name": "com.ticktick.task",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1659,7 +1669,7 @@
         "brand": "Paresh",
         "app-name": "Fing",
         "pkg-name": "com.overlook.android.fing",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1676,7 +1686,7 @@
         "pkg-name": "com.zhiliaoapp.musically",
         "excluded-patches": "'Remove unused language packs' 'Change app name'",
         "inclusive-patches": "true",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1691,7 +1701,7 @@
         "brand": "hxreborn",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1706,7 +1716,7 @@
         "brand": "icysymmetra",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1721,20 +1731,21 @@
         "brand": "kveld9",
         "app-name": "TikTok",
         "pkg-name": "com.zhiliaoapp.musically",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "TikTokLite-kurageno8156": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "kurageno8156-lgtm/tiktok-lite-patches",
         "brand": "kurageno8156",
         "app-name": "TikTok Lite",
         "pkg-name": "com.ss.android.ugc.tiktok.lite",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1749,7 +1760,7 @@
         "brand": "Prathxm",
         "app-name": "Chess.com",
         "pkg-name": "com.chess",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1764,7 +1775,7 @@
         "brand": "hyzor",
         "app-name": "Chess.com",
         "pkg-name": "com.chess",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1779,7 +1790,7 @@
         "brand": "Quwis",
         "app-name": "Chess.com",
         "pkg-name": "com.chess",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1795,7 +1806,7 @@
         "brand": "revenge",
         "app-name": "Discord",
         "pkg-name": "com.discord",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1812,20 +1823,21 @@
         "brand": "rain",
         "app-name": "Discord",
         "pkg-name": "com.discord",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Discord-Venus": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "VenusIsJaded/Venus-Patches",
         "brand": "Venus",
         "app-name": "Discord",
         "pkg-name": "com.discord",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1842,7 +1854,7 @@
         "pkg-name": "com.google.android.apps.maps",
         "included-patches": "'Add microG-RE support'",
         "excluded-patches": "'Change app name' 'Change package name'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1858,7 +1870,7 @@
         "variant": "UnGoogled",
         "app-name": "Google Maps",
         "pkg-name": "com.google.android.apps.maps",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1876,7 +1888,7 @@
         "app-name": "Google Maps",
         "pkg-name": "com.google.android.apps.maps",
         "included-patches": "'Add microG-RE support'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1891,7 +1903,7 @@
         "brand": "DeVanced",
         "app-name": "Messenger",
         "pkg-name": "com.facebook.orca",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1907,7 +1919,7 @@
         "app-name": "Messenger",
         "pkg-name": "com.facebook.orca",
         "excluded-patches": "'Remove Meta AI' 'Hide inbox stories and notes tray' 'Hide inbox subtabs' 'Hide Facebook buttons'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1935,7 +1947,7 @@
         "brand": "hoodles",
         "app-name": "Nova Launcher",
         "pkg-name": "com.teslacoilsw.launcher",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1950,7 +1962,7 @@
         "brand": "hyzor",
         "app-name": "Nova Launcher",
         "pkg-name": "com.teslacoilsw.launcher",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1965,7 +1977,7 @@
         "brand": "springfurst",
         "app-name": "Nova Launcher",
         "pkg-name": "com.teslacoilsw.launcher",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -1980,7 +1992,7 @@
         "brand": "binarymend",
         "app-name": "Pinterest",
         "pkg-name": "com.pinterest",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -1995,7 +2007,7 @@
         "brand": "browzomje",
         "app-name": "Pinterest",
         "pkg-name": "com.pinterest",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2025,7 +2037,7 @@
         "brand": "DeVanced",
         "app-name": "pixiv",
         "pkg-name": "jp.pxv.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2040,7 +2052,7 @@
         "brand": "Fripe070",
         "app-name": "pixiv",
         "pkg-name": "jp.pxv.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2055,7 +2067,7 @@
         "brand": "Piracola",
         "app-name": "pixiv",
         "pkg-name": "jp.pxv.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2070,7 +2082,7 @@
         "brand": "hxreborn",
         "app-name": "Proton Mail",
         "pkg-name": "ch.protonmail.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2085,7 +2097,7 @@
         "brand": "SatanMerde",
         "app-name": "Proton Mail",
         "pkg-name": "ch.protonmail.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2100,7 +2112,7 @@
         "brand": "dhrubonai",
         "app-name": "Proton Mail",
         "pkg-name": "ch.protonmail.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2115,7 +2127,7 @@
         "brand": "rushiranpise",
         "app-name": "Proton Mail",
         "pkg-name": "ch.protonmail.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2130,7 +2142,7 @@
         "brand": "hoodles",
         "app-name": "Proton VPN",
         "pkg-name": "ch.protonvpn.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2145,7 +2157,7 @@
         "brand": "hxreborn",
         "app-name": "Proton VPN",
         "pkg-name": "ch.protonvpn.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2161,7 +2173,7 @@
         "brand": "Paresh",
         "app-name": "Proton VPN",
         "pkg-name": "ch.protonvpn.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2176,7 +2188,7 @@
         "brand": "Morphe",
         "app-name": "Reddit",
         "pkg-name": "com.reddit.frontpage",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -2192,7 +2204,7 @@
         "variant": "Experimental",
         "app-name": "Reddit",
         "pkg-name": "com.reddit.frontpage",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both",
         "version": "exp"
       }
@@ -2208,7 +2220,7 @@
         "brand": "adobo",
         "app-name": "Reddit",
         "pkg-name": "com.reddit.frontpage",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2266,7 +2278,7 @@
         "brand": "IMXEren",
         "app-name": "trakt.TV",
         "pkg-name": "tv.trakt.trakt",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2281,7 +2293,7 @@
         "brand": "Proteus",
         "app-name": "trakt.TV",
         "pkg-name": "tv.trakt.trakt",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2296,7 +2308,7 @@
         "brand": "hyzor",
         "app-name": "trakt.TV",
         "pkg-name": "tv.trakt.trakt",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
@@ -2312,7 +2324,7 @@
         "brand": "Paresh",
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -2327,7 +2339,7 @@
         "brand": "bufferk",
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
@@ -2343,78 +2355,84 @@
         "app-name": "Truecaller",
         "pkg-name": "com.truecaller",
         "included-patches": "'Fix T9 contact search' 'Hide Assistant tab' 'GmsCore support' 'Hide Premium tab' 'Hide Scam feed' 'Hide family button' 'Spoof signature' 'Use SMS for verification codes' 'Hide Blocking tab' 'Show caller number in call log' 'Turn off Ad Campaign Analytics'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "AppSales-Entree3k": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "Entree3k/Morning-Entree-Patches",
         "brand": "Entree3k",
         "app-name": "AppSales",
         "pkg-name": "net.tsapps.appsales",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "NiagaraLauncher-Entree3k": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "Entree3k/Morning-Entree-Patches",
         "brand": "Entree3k",
         "app-name": "Niagara Launcher",
         "pkg-name": "bitpit.launcher",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "aCalendar-binarymend": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "binarymend/morphe-patches",
         "brand": "binarymend",
         "app-name": "aCalendar",
         "pkg-name": "org.withouthat.acalendar",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "aCalendar-hxreborn": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hxreborn/morphe-patches",
         "brand": "hxreborn",
         "app-name": "aCalendar",
         "pkg-name": "org.withouthat.acalendar",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "AdGuard-hoodles": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hoo-dles/morphe-patches",
         "brand": "hoodles",
         "app-name": "AdGuard",
         "pkg-name": "com.adguard.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "AdGuard-rushiranpise-Nightly": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "rushiranpise/morphe-patches",
@@ -2422,13 +2440,14 @@
         "variant": "Nightly",
         "app-name": "AdGuard",
         "pkg-name": "com.adguard.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "AliExpress-Quantro100": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "Quantro100/Morphe-patches",
@@ -2436,78 +2455,84 @@
         "app-name": "AliExpress",
         "pkg-name": "com.alibaba.aliexpresshd",
         "included-patches": "'Enable image saving' 'Disable splash screen'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "AliExpress-hxreborn": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hxreborn/morphe-patches",
         "brand": "hxreborn",
         "app-name": "AliExpress",
         "pkg-name": "com.alibaba.aliexpresshd",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Symfonium-binarymend": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "binarymend/morphe-patches",
         "brand": "binarymend",
         "app-name": "Symfonium",
         "pkg-name": "app.symfonik.music.player",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "CalcNote-binarymend": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "binarymend/morphe-patches",
         "brand": "binarymend",
         "app-name": "CalcNote",
         "pkg-name": "com.appumstudios.calcnote",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "CapCut-riky": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "riky-dev/morphe-patches",
         "brand": "riky",
         "app-name": "CapCut",
         "pkg-name": "com.lemon.lvoverseas",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "CapCut-durgesh0505": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "durgesh0505/chiggi_morphe_patches",
         "brand": "durgesh0505",
         "app-name": "CapCut",
         "pkg-name": "com.lemon.lvoverseas",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Meesho-debakarr": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "debakarr/morphe-patches",
@@ -2516,130 +2541,140 @@
         "pkg-name": "com.meesho.supply",
         "included-patches": "'Sort by number of ratings'",
         "excluded-patches": "'Install alongside original'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Duolingo-hoodles": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hoo-dles/morphe-patches",
         "brand": "hoodles",
         "app-name": "Duolingo",
         "pkg-name": "com.duolingo",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Duolingo-hyzor": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hyzor/hyzor-morphe-patches",
         "brand": "hyzor",
         "app-name": "Duolingo",
         "pkg-name": "com.duolingo",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "FolderSync-hooman": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "arandomhooman/hoomans-morphe-patches",
         "brand": "hooman",
         "app-name": "FolderSync",
         "pkg-name": "dk.tacit.android.foldersync.lite",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "FolderSync-hyzor": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "hyzor/hyzor-morphe-patches",
         "brand": "hyzor",
         "app-name": "FolderSync",
         "pkg-name": "dk.tacit.android.foldersync.lite",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "GooglePhone-hooman": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "arandomhooman/hoomans-morphe-patches",
         "brand": "hooman",
         "app-name": "Google Phone",
         "pkg-name": "com.google.android.dialer",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "Hermit-Lain": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "kiraio-moe/Lain-Patches",
         "brand": "Lain",
         "app-name": "Hermit",
         "pkg-name": "com.chimbori.hermitcrab",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Hermit-mwbra130": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "mwbra130/Retro-Bowl-College",
         "brand": "mwbra130",
         "app-name": "Hermit",
         "pkg-name": "com.chimbori.hermitcrab",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "FairEmail-heval99": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "heval99/Heval-Morphe-Patches",
         "brand": "heval99",
         "app-name": "FairEmail",
         "pkg-name": "eu.faircode.email",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Sofascore-heval99": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "heval99/Heval-Morphe-Patches",
         "brand": "heval99",
         "app-name": "Sofascore",
         "pkg-name": "com.sofascore.results",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "GoogleKeyboard-jasonwu1994": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "jasonwu1994/Gboard-patches",
@@ -2647,13 +2682,14 @@
         "app-name": "Google Keyboard",
         "pkg-name": "com.google.android.inputmethod.latin",
         "excluded-patches": "'Package Rename'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "GoogleKeyboard-jasonwu1994-Clone": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "jasonwu1994/Gboard-patches",
@@ -2661,13 +2697,14 @@
         "variant": "Clone",
         "app-name": "Google Keyboard",
         "pkg-name": "com.google.android.inputmethod.latin",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Letterboxd-mvaishak": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "mvaishak/letterboxd-morphe-patches",
@@ -2675,13 +2712,14 @@
         "app-name": "Letterboxd",
         "pkg-name": "com.letterboxd.letterboxd",
         "excluded-patches": "'Material You theme'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Letterboxd-mvaishak-MaterialYou": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "mvaishak/letterboxd-morphe-patches",
@@ -2690,13 +2728,14 @@
         "app-name": "Letterboxd",
         "pkg-name": "com.letterboxd.letterboxd",
         "included-patches": "'Material You theme'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Nuvio-liongalahad-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "liongalahad/nuviotv-morphe-patches",
@@ -2706,14 +2745,15 @@
         "pkg-name": "com.nuvio.tv",
         "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
         "excluded-patches": "'Side-by-side installation'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "app-full-universal-release\\.apk"
       }
     },
     "Nuvio-liongalahad-AndroidTV-Clone": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "liongalahad/nuviotv-morphe-patches",
@@ -2723,14 +2763,15 @@
         "app-name": "Nuvio",
         "pkg-name": "com.nuvio.tv",
         "included-patches": "'Allow Importing Subs from Local Storage' 'Library Mode Focus Fix' 'Local Downloads' 'Local Media' 'Mark SDH Subtitles' 'Random Episode' 'Remove SDH Annotations' 'Restore Source Selection'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "github-regex": "app-full-universal-release\\.apk"
       }
     },
     "MacroDroid-Paresh": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "Paresh-Maheshwari/paresh-patches",
@@ -2738,78 +2779,84 @@
         "brand": "Paresh",
         "app-name": "MacroDroid",
         "pkg-name": "com.arlosoft.macrodroid",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "MacroDroid-rushiranpise": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "rushiranpise/morphe-patches",
         "brand": "rushiranpise",
         "app-name": "MacroDroid",
         "pkg-name": "com.arlosoft.macrodroid",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "LinkedIn-michii": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "heyymichii/michii-patches",
         "brand": "michii",
         "app-name": "LinkedIn",
         "pkg-name": "com.linkedin.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "LinkedIn-lokesh": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "lokesh-sparrow/loki-patches",
         "brand": "lokesh",
         "app-name": "LinkedIn",
         "pkg-name": "com.linkedin.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Twitch-hooman": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "arandomhooman/hoomans-morphe-patches",
         "brand": "hooman",
         "app-name": "Twitch",
         "pkg-name": "tv.twitch.android.app",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Twitch-Lurk": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "jordanwoodson/lurk-morphe-patches",
         "brand": "Lurk",
         "app-name": "Twitch",
         "pkg-name": "tv.twitch.android.app",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Twitch-ajstrick81-AndroidTV": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "ajstrick81/morphe-androidtv-patches",
@@ -2817,26 +2864,28 @@
         "variant": "Android TV",
         "app-name": "Twitch",
         "pkg-name": "tv.twitch.android.app",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "Twitter-Piko": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "crimera/piko",
         "brand": "Piko",
         "app-name": "Twitter",
         "pkg-name": "com.twitter.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "Twitter-Piko-MaterialYou": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "crimera/piko",
@@ -2845,13 +2894,14 @@
         "app-name": "Twitter",
         "pkg-name": "com.twitter.android",
         "included-patches": "'Bring back twitter' 'Dynamic color'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
       }
     },
     "Twitter-Piko-NewX": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "crimera/piko",
@@ -2859,14 +2909,15 @@
         "variant": "NewX",
         "app-name": "Twitter",
         "pkg-name": "com.twitter.android",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk",
         "version": "new"
       }
     },
     "Flipkart-debakarr": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "debakarr/morphe-patches",
@@ -2875,21 +2926,980 @@
         "pkg-name": "com.flipkart.android",
         "included-patches": "'Sort by number of ratings'",
         "excluded-patches": "'Install alongside original'",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "apk"
       }
     },
     "GooglePhone-balu100": {
       "arches": [
-        "all"
+        "all",
+        "arm64-v8a"
       ],
       "cfg": {
         "patches-source": "balu100/GoogleDialerEnableCallRecording",
         "brand": "balu100",
         "app-name": "Google Phone",
         "pkg-name": "com.google.android.dialer",
-        "arch": "all",
+        "arch": "arm64-v8a",
         "build-mode": "both"
+      }
+    },
+    "AdvancedDownloadManager-oyasumi": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "dunecache/oyasumi-patches",
+        "brand": "oyasumi",
+        "app-name": "Advanced Download Manager",
+        "pkg-name": "com.dv.adm",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "IMDb-adobo": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "jkennethcarino/adobo",
+        "brand": "adobo",
+        "app-name": "IMDb",
+        "pkg-name": "com.imdb.mobile",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "AlboSaveAndOrganize-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Albo: Save & Organize",
+        "pkg-name": "com.thesortdapp.sortd",
+        "included-patches": "'GmsCore support'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Athan-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Athan",
+        "pkg-name": "com.athan",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "BlockBlast-ImNoammm": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "ImNoammm/Noams-Morphe-Patches",
+        "brand": "ImNoammm",
+        "app-name": "Block Blast",
+        "pkg-name": "com.block.juggle",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "BoostForReddit-wchill": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "wchill/patcheddit",
+        "brand": "wchill",
+        "app-name": "Boost For Reddit",
+        "pkg-name": "com.rubenmayayo.reddit",
+        "excluded-patches": "'Spoof client'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk",
+        "github-regex": "^boost-for-reddit-.*\\.apk$"
+      }
+    },
+    "komoot-brosssh": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "brosssh/morphe-patches",
+        "brand": "brosssh",
+        "app-name": "Komoot",
+        "pkg-name": "de.komoot.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Medium-bufferk": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bufferk/morphe-patches",
+        "brand": "bufferk",
+        "app-name": "Medium",
+        "pkg-name": "com.medium.reader",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SwiftBackup-byehi98": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "byehi98/okish-morphe-patches",
+        "brand": "byehi98",
+        "app-name": "Swift Backup",
+        "pkg-name": "org.swiftapps.swiftbackup",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "GoogleNews-docbt": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "docbt/patched-up",
+        "brand": "docbt",
+        "app-name": "Google News",
+        "pkg-name": "com.google.android.apps.magazines",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Firsty-Trimpsuz": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Trimpsuz/morphe-patches",
+        "brand": "Trimpsuz",
+        "app-name": "Firsty",
+        "pkg-name": "com.firsty.app",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "ByAir-franticg33k": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "franticg33k/morphe-patches",
+        "brand": "franticg33k",
+        "app-name": "ByAir",
+        "pkg-name": "com.byairapp.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "OfflineGames-ggYasin": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "ggYasin/ggyasin-morphe-patches",
+        "brand": "ggYasin",
+        "app-name": "Offline Games",
+        "pkg-name": "com.JindoBlu.OfflineGames",
+        "included-patches": "'Fast Offline Games startup' 'In-house ad not clickable' 'In-house ad only' 'Instant in-house ad close'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Gmail-bearinmindcat": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Gmail",
+        "pkg-name": "com.google.android.gm",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "iLovePDF-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "iLovePDF",
+        "pkg-name": "com.ilovepdf.www",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "InternetSpeedMeterLite-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Internet Speed Meter Lite",
+        "pkg-name": "com.internet.speed.meter.lite",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "JioHotstar-Paresh": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "JioHotstar",
+        "pkg-name": "in.startv.hotstar",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Kick-Lurk": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "jordanwoodson/lurk-morphe-patches",
+        "brand": "Lurk",
+        "app-name": "Kick",
+        "pkg-name": "com.kick.mobile",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "CalorieCounter-kondratjev": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kondratjev/morphe-patches",
+        "brand": "kondratjev",
+        "app-name": "Calorie Counter",
+        "pkg-name": "com.fatsecret.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MoonPlusReader-binarymend": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "binarymend/morphe-patches",
+        "brand": "binarymend",
+        "app-name": "Moon+ Reader",
+        "pkg-name": "com.flyersoft.moonreader",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MoonPlusReader-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Moon+ Reader",
+        "pkg-name": "com.flyersoft.moonreader",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MovieBox-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "MovieBox",
+        "pkg-name": "com.community.oneroom",
+        "arch": "arm64-v8a",
+        "build-mode": "apk",
+        "version": "4.0.03.1020.03"
+      }
+    },
+    "MicrosoftWord-rushiranpise": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "Microsoft Word",
+        "pkg-name": "com.microsoft.office.word",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MicrosoftWord-kveld9": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kveld9/kveld-extra-morphe-patches",
+        "brand": "kveld9",
+        "app-name": "Microsoft Word",
+        "pkg-name": "com.microsoft.office.word",
+        "arch": "arm64-v8a",
+        "build-mode": "apk",
+        "version-code": "arm64-v8a: 2005437911"
+      }
+    },
+    "Musicolet-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Musicolet",
+        "pkg-name": "in.krosbits.musicolet",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MusicoletCastPlugin-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Musicolet Cast Plugin",
+        "pkg-name": "in.krosbits.castplugin",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MyFitnessPal-hoodles": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "MyFitnessPal",
+        "pkg-name": "com.myfitnesspal.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MyFitnessPal-heval99": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "heval99/Heval-Morphe-Patches",
+        "brand": "heval99",
+        "app-name": "MyFitnessPal",
+        "pkg-name": "com.myfitnesspal.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Fdroid-patchweaver": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "ispacecase/patchweaver",
+        "brand": "patchweaver",
+        "app-name": "F-Droid",
+        "pkg-name": "org.fdroid.fdroid",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "PicsArt-rushiranpise": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "rushiranpise/morphe-patches",
+        "brand": "rushiranpise",
+        "app-name": "PicsArt",
+        "pkg-name": "com.picsart.studio",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "PicsArt-WaggBR": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "WaggBR/Wagg13Patch_Morphe",
+        "brand": "WaggBR",
+        "app-name": "PicsArt",
+        "pkg-name": "com.picsart.studio",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Poweramp-hooman": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Poweramp",
+        "pkg-name": "com.maxmpz.audioplayer",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Poweramp-mwbra130": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "mwbra130/Retro-Bowl-College",
+        "brand": "mwbra130",
+        "app-name": "Poweramp",
+        "pkg-name": "com.maxmpz.audioplayer",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "ProjectivyLauncher-hooman-AndroidTV": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "variant": "Android TV",
+        "app-name": "Projectivy Launcher",
+        "pkg-name": "com.spocky.projengmenu",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "ProjectivyLauncher-hyzor-AndroidTV": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hyzor/hyzor-morphe-patches",
+        "brand": "hyzor",
+        "variant": "Android TV",
+        "app-name": "Projectivy Launcher",
+        "pkg-name": "com.spocky.projengmenu",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "ProtonLumo-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Proton Lumo",
+        "pkg-name": "me.proton.android.lumo",
+        "arch": "arm64-v8a",
+        "build-mode": "apk",
+        "github-regex": "lumo-v{version}-release\\.apk"
+      }
+    },
+    "MicrosoftEdge-quantavil": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "quantavil/edge-morphe-patches",
+        "brand": "quantavil",
+        "app-name": "Microsoft Edge",
+        "pkg-name": "com.microsoft.emmx",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Quranify-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Quranify",
+        "pkg-name": "com.mchutov.Quranify",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "ReadEra-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "ReadEra",
+        "pkg-name": "org.readera",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "RemoteforAndroidTV-XBadFellaX": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "XBadFellaX/BadFella-Patches",
+        "brand": "XBadFellaX",
+        "app-name": "Remote for Android TV",
+        "pkg-name": "tech.simha.androidtvremote",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "RidmikKeyboard-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Ridmik Keyboard",
+        "pkg-name": "ridmik.keyboard",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Rumble-hooman": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Rumble",
+        "pkg-name": "com.rumble.battles",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Rumble-Lurk": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "jordanwoodson/lurk-morphe-patches",
+        "brand": "Lurk",
+        "app-name": "Rumble",
+        "pkg-name": "com.rumble.battles",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SamsungBrowser-SBrowserX": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "vortexnode/SBrowserX",
+        "brand": "SBrowserX",
+        "app-name": "Samsung Browser",
+        "pkg-name": "com.sec.android.app.sbrowser",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SDMaid-Paresh": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "Paresh-Maheshwari/paresh-patches",
+        "patches-source-host": "gitlab",
+        "brand": "Paresh",
+        "app-name": "SD Maid 2/SE",
+        "pkg-name": "eu.darken.sdmse",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SDMaid-kveld9": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kveld9/kveld-extra-morphe-patches",
+        "brand": "kveld9",
+        "app-name": "SD Maid 2/SE",
+        "pkg-name": "eu.darken.sdmse",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "KineStop-ShaunTheSheep": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "shaun-the-sheep-patches/morphe-patches",
+        "brand": "ShaunTheSheep",
+        "app-name": "KineStop",
+        "pkg-name": "com.urbandroid.kinestop",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SolidExplorer-hoodles": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "Solid Explorer",
+        "pkg-name": "pl.solidexplorer2",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SolidExplorer-hyzor": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hyzor/hyzor-morphe-patchess",
+        "brand": "hyzor",
+        "app-name": "Solid Explorer",
+        "pkg-name": "pl.solidexplorer2",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SonyMusic-bearinmindcat": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Sony Music",
+        "pkg-name": "com.sonyericsson.music",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SoundCloud-hoodles": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hoo-dles/morphe-patches",
+        "brand": "hoodles",
+        "app-name": "SoundCloud",
+        "pkg-name": "com.soundcloud.android",
+        "included-patches": "'AMOLED dark theme'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SoundCloud-kondratjev": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kondratjev/morphe-patches",
+        "brand": "kondratjev",
+        "app-name": "SoundCloud",
+        "pkg-name": "com.soundcloud.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Spotify-Spicetify": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "spicetify/morphe-patches",
+        "brand": "Spicetify",
+        "app-name": "Spotify",
+        "pkg-name": "com.spotify.music",
+        "included-patches": "'Hide Home and Browse ads' 'Hide Premium tab' 'Hide player ad cards' 'Pin shortcuts on Home' 'Spicetify extensions' 'Theme colors'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Spotify-pablobaro": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "pablobaro/pablobaro-morphe-patches",
+        "brand": "pablobaro",
+        "app-name": "Spotify",
+        "pkg-name": "com.spotify.music",
+        "included-patches": "'Disable ad breaks' 'Hide ad views' 'Hide context menu upsells'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SwampAttack-byehi98": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "byehi98/okish-morphe-patches",
+        "brand": "byehi98",
+        "app-name": "Swamp Attack",
+        "pkg-name": "com.outfit7.movingeye.swampattack",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SwampAttack2-byehi98": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "byehi98/okish-morphe-patches",
+        "brand": "byehi98",
+        "app-name": "Swamp Attack 2",
+        "pkg-name": "com.hyperdotstudios.swampattack2",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MicrosoftSwiftKey-hooman": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "arandomhooman/hoomans-morphe-patches",
+        "brand": "hooman",
+        "app-name": "Microsoft Swiftkey",
+        "pkg-name": "com.touchtype.swiftkey",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "MicrosoftSwiftKey-murilosimao": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "murilosimao/swiftkey-patch",
+        "brand": "murilosimao",
+        "app-name": "Microsoft Swiftkey",
+        "pkg-name": "com.touchtype.swiftkey",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "SyncForReddit-RashKash103": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "RashKash103/sync-up",
+        "brand": "RashKash103",
+        "app-name": "Sync For Reddit",
+        "pkg-name": "com.laurencedawson.reddit_sync",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Tasker-kinoosaki": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "kinoosaki/Kinos-Patches",
+        "brand": "kinoosaki",
+        "app-name": "Tasker",
+        "pkg-name": "net.dinglisch.android.taskerm",
+        "included-patches": "'Enable Full Version' 'GmsCore support'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "TitaniumBrowser-dh6k": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "dh6k/morphe-patches",
+        "brand": "dh6k",
+        "app-name": "Titanium Browser",
+        "pkg-name": "io.github.jqssun.helium",
+        "included-patches": "'Keep Titanium Extensions Child Processes Alive' 'Force highest refresh rate'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "TouchTheNotch-epxec": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "epxec/android-patches",
+        "brand": "epxec",
+        "app-name": "Touch The Notch",
+        "pkg-name": "com.notch.touch",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "UnifiedRemote-mwbra130": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "mwbra130/Retro-Bowl-College",
+        "brand": "mwbra130",
+        "app-name": "Unified Remote",
+        "pkg-name": "com.Relmtech.Remote",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Waze-bearinmindcat": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Waze",
+        "pkg-name": "com.waze",
+        "included-patches": "'Alert distances' 'All moods' 'Average speed zone bar' 'Bigger alert pins' 'Bigger speedometer' 'Change app name' 'Flock cameras' 'Full black' 'Hide Work shortcut' 'Hide ads' 'Map skin' 'Map theme' 'Navigation distances' 'No AI reporting' 'No Google Assistant' 'Open without device location' 'Patched YouTube Music' 'Remove permissions' 'Remove sign-in prompts' 'Remove telemetry' 'Report speed limit' 'Share alerts with Maps' 'Speed camera alerts' 'Speed camera sound at any speed' 'Speed cameras everywhere' 'Speed limit sign' 'Stay awake in the background'",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "WebVideoCast-mwbra130": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "mwbra130/Retro-Bowl-College",
+        "brand": "mwbra130",
+        "app-name": "Web Video Cast",
+        "pkg-name": "com.instantbits.cast.webvideo",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "WhatsApp-MightyMich": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "mich111discord/MightyMichs-Patches",
+        "brand": "MightyMich",
+        "app-name": "WhatsApp",
+        "pkg-name": "com.whatsapp",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "XPloreFileManager-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "X-plore File Manager",
+        "pkg-name": "com.lonelycatgames.Xplore",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "XiaomiRecorder-bearinmindcat": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Xiaomi Recorder",
+        "pkg-name": "com.android.soundrecorder",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "XiaomiScreenRecorder-bearinmindcat": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "bearinmindcat/morphe-patches",
+        "brand": "bearinmindcat",
+        "app-name": "Xiaomi Screen Recorder",
+        "pkg-name": "com.miui.screenrecorder",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Yuka-hxreborn": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "hxreborn/morphe-patches",
+        "brand": "hxreborn",
+        "app-name": "Yuka - Food & Cosmetic Scanner",
+        "pkg-name": "io.yuka.android",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Zalo-zeldrisho": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "zeldrisho/morphe-patches",
+        "brand": "zeldrisho",
+        "app-name": "Zalo",
+        "pkg-name": "com.zing.zalo",
+        "included-patches": "\"Enable Google Drive photo backup\"",
+        "patcher-args": "-e \"Configurable native backup interval\" -Ohours=\\\"1\\\"",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
+      }
+    },
+    "Zalo-zeldrisho-Clone": {
+      "arches": [
+        "arm64-v8a"
+      ],
+      "cfg": {
+        "patches-source": "zeldrisho/morphe-patches",
+        "brand": "zeldrisho",
+        "variant": "Clone",
+        "app-name": "Zalo",
+        "pkg-name": "com.zing.zalo",
+        "included-patches": "'Enable Google Drive photo backup' 'Change Zalo app name' 'Change Zalo package name'",
+        "patcher-args": "-e \"Configurable native backup interval\" -Ohours=\\\"1\\\"",
+        "arch": "arm64-v8a",
+        "build-mode": "apk"
       }
     }
   },
