@@ -1528,6 +1528,81 @@
         "apk",
         "module"
       ]
+    },
+    "reddit-morphe-v2026.40.0-all": {
+      "hash": "ef76a3eeff9625c6afe697ca0acb407f",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "reddit-morphe-experimental-v2026.49.0-all": {
+      "hash": "45c27c3cc06c4d93724ad2ea2f2ad8d1",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-v12.19.1-release.0-all": {
+      "hash": "735bf69ddc961d74bf3487546fd838ff",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-keyboard-jasonwu1994-clone-v18.8.3.1022711984-release-arm64-v8a-all": {
+      "hash": "f6f47ed9f3d7cee00aa42f2ff727ae2b",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-material-you-v12.19.1-release.0-all": {
+      "hash": "d058b56e8c70a186c86de1381f1dee13",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "google-keyboard-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-all": {
+      "hash": "6aa3340d8ef3eed8621a4fa059a8cadd",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-newx-v12.48.1-prod.01-all": {
+      "hash": "705af2273197a5991b6df67e652651a7",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-morphe-v9.35.54-all": {
+      "hash": "317afc731cf46b8dc7d55722371ea3fd",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-music-morphe-experimental-v9.47.53-all": {
+      "hash": "243bf3156e1ab9217a6d1957eec9cbc0",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-v21.35.448-all": {
+      "hash": "394be62781412be8a39459af3264d3d5",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-morphe-experimental-v21.49.124-all": {
+      "hash": "00ee0c238905ac918fc9bd6dc55b9611",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   }
 }
