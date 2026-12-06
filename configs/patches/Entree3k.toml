@@ -1,8 +1,8 @@
 patches-source = "Entree3k/Morning-Entree-Patches"
 brand = "Entree3k"
+arch = "arm64-v8a"
 
 [AppSales-Entree3k]
-arch = "all"
 enabled = true
 pkg-name = "net.tsapps.appsales"
 app-name = "AppSales"
@@ -12,7 +12,6 @@ apkpure-dlurl = "https://apkpure.com/appsales/net.tsapps.appsales"
 apkcombo-dlurl = "https://apkcombo.com/appsales/net.tsapps.appsales"
 
 [NiagaraLauncher-Entree3k]
-arch = "all"
 enabled = true
 pkg-name = "bitpit.launcher"
 app-name = "Niagara Launcher"

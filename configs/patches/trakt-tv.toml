@@ -1,5 +1,6 @@
+arch = "arm64-v8a"
+
 [TraktTV-IMXEren]
-arch = "all"
 enabled = true
 pkg-name = "tv.trakt.trakt"
 app-name = "trakt.TV"
@@ -12,7 +13,6 @@ apkpure-dlurl = "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt"
 apkcombo-dlurl = "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
 
 [TraktTV-Proteus]
-arch = "all"
 enabled = true
 pkg-name = "tv.trakt.trakt"
 app-name = "trakt.TV"
@@ -24,7 +24,6 @@ apkpure-dlurl = "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt"
 apkcombo-dlurl = "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
 
 [TraktTV-hyzor]
-arch = "all"
 enabled = true
 pkg-name = "tv.trakt.trakt"
 app-name = "trakt.TV"
@@ -34,4 +33,3 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/trakt/trakt"
 uptodown-dlurl = "https://trakt.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/trakt-tv-time-to-watch/tv.trakt.trakt"
 apkcombo-dlurl = "https://apkcombo.com/trakt-tv-series-et-films/tv.trakt.trakt"
-

@@ -1,10 +1,9 @@
 patches-source = "ajstrick81/morphe-androidtv-patches"
 brand = "ajstrick81"
 variant = "Android TV"
-arch = "all"
+arch = "arm64-v8a"
 
 [DisneyPlus-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "com.disney.disneyplus"
 app-name = "Disney+"
@@ -16,7 +15,6 @@ apkcombo-dlurl = "https://apkcombo.com/disney-plus/com.disney.disneyplus"
 enabled = true
 pkg-name = "com.amazon.amazonvideo.livingroom"
 app-name = "Prime Video"
-arch = "all"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/amazon-mobile-llc/prime-video-android-tv-android-tv"
 apkpure-dlurl = "https://apkpure.com/prime-video-android-tv/com.amazon.amazonvideo.livingroom"
 apkcombo-dlurl = "https://apkcombo.com/prime-video/com.amazon.amazonvideo.livingroom"
@@ -26,14 +24,12 @@ enabled = true
 pkg-name = "com.amazon.amazonvideo.livingroom"
 app-name = "Prime Video"
 sub-variant = "Clone"
-arch = "all"
 included-patches = "'Clone Prime Video'"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/amazon-mobile-llc/prime-video-android-tv-android-tv"
 apkpure-dlurl = "https://apkpure.com/prime-video-android-tv/com.amazon.amazonvideo.livingroom"
 apkcombo-dlurl = "https://apkcombo.com/prime-video/com.amazon.amazonvideo.livingroom"
 
 [HBOMax-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "com.wbd.hbomax"
 app-name = "HBO Max"
@@ -42,7 +38,6 @@ apkpure-dlurl = "https://apkpure.com/hbo-max-stream-tv-movies/com.wbd.stream"
 apkcombo-dlurl = "https://apkcombo.com/hbo-max-stream-movies-tv/com.wbd.hbomax"
 
 [Peacock-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "com.peacocktv.peacockandroid"
 app-name = "Peacock"
@@ -51,7 +46,6 @@ apkpure-dlurl = "https://apkpure.com/peacock-tv-stream-tv-movies/com.peacocktv.p
 apkcombo-dlurl = "https://apkcombo.com/peacock-tv/com.peacocktv.peacockandroid"
 
 [Tubi-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "com.tubitv"
 app-name = "Tubi"
@@ -60,7 +54,6 @@ apkpure-dlurl = "https://apkpure.com/tubi-movies-tv-shows-android-app/com.tubitv
 apkcombo-dlurl = "https://apkcombo.com/tubi-tv/com.tubitv"
 
 [ViX-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "com.univision.prendetv"
 app-name = "ViX"
@@ -69,7 +62,6 @@ apkpure-dlurl = "https://apkpure.com/vix-tv-deportes-y-noticias/com.univision.pr
 apkcombo-dlurl = "https://apkcombo.com/vix/com.univision.prendetv/"
 
 [PlutoTV-ajstrick81-AndroidTV]
-arch = "all"
 enabled = true
 pkg-name = "tv.pluto.android"
 app-name = "PlutoTV"
@@ -82,7 +74,6 @@ apkcombo-dlurl = "https://apkcombo.com/pluto-tv/tv.pluto.android"
 enabled = true
 pkg-name = "com.netflix.ninja"
 app-name = "Netflix"
-arch = "all"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/netflix-inc/netflix-android-tv"
 uptodown-dlurl = "https://netflix-inc-netflix.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/netflix-android-tv-app/com.netflix.ninja"

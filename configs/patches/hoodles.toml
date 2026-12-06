@@ -1,8 +1,8 @@
 patches-source = "hoo-dles/morphe-patches"
 brand = "hoodles"
+arch = "arm64-v8a"
 
 [WPSOffice-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "cn.wps.moffice_eng"
 app-name = "WPS Office"
@@ -12,7 +12,6 @@ apkpure-dlurl = "https://apkpure.com/wps-office-pdf-word-excel-ppt/cn.wps.moffic
 apkcombo-dlurl = "https://apkcombo.com/wps-office/cn.wps.moffice_eng"
 
 [Wallcraft-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.wallpaperscraft.wallpaper"
 app-name = "Wallcraft"
@@ -22,7 +21,6 @@ apkpure-dlurl = "https://apkpure.com/wallpaper-4k-hd-%E2%80%93-wallcraft/com.wal
 apkcombo-dlurl = "https://apkcombo.com/wallpaper-4k-hd-wallcraft/com.wallpaperscraft.wallpaper"
 
 [IconPacker-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "cn.ommiao.iconpacker"
 app-name = "Icon Packer"
@@ -31,7 +29,6 @@ apkcombo-dlurl = "https://apkcombo.com/icon-packer/cn.ommiao.iconpacker"
 archive-dlurl = "https://archive.org/download/geologically/apks/cn.ommiao.iconpacker"
 
 [PodcastAddict-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.bambuna.podcastaddict"
 app-name = "Podcast Addict"
@@ -42,7 +39,6 @@ apkcombo-dlurl = "https://apkcombo.com/podcast-addict-podcast-player/com.bambuna
 archive-dlurl = "https://archive.org/download/geologically/apks/com.bambuna.podcastaddict"
 
 [SmartLauncher6-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "ginlemon.flowerfree"
 app-name = "Smart Launcher 6"
@@ -55,7 +51,6 @@ apkcombo-dlurl = "https://apkcombo.com/smart-launcher-6-%E2%80%A7-home-screen/gi
 archive-dlurl = "https://archive.org/download/geologically/apks/ginlemon.flowerfree"
 
 [MerriamWebsterDictionary-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.merriamwebster"
 app-name = "Merriam Webster Dictionary"
@@ -67,7 +62,6 @@ uptodown-dlurl = "https://merriam-webster-dictionary.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.merriamwebster"
 
 [Pandora-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.pandora.android"
 app-name = "Pandora"
@@ -76,7 +70,6 @@ apkcombo-dlurl = "https://apkcombo.com/pandora/com.pandora.android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.pandora.android"
 
 [XRecorder-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "videoeditor.videorecorder.screenrecorder"
 app-name = "XRecorder"
@@ -87,7 +80,6 @@ apkcombo-dlurl = "https://apkcombo.com/xrecorder/videoeditor.videorecorder.scree
 uptodown-dlurl = "https://videoeditor-videorecorder-screenrecorder.en.uptodown.com/android"
 
 [Ventusky-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "cz.ackee.ventusky"
 app-name = "Ventusky"
@@ -98,7 +90,6 @@ apkcombo-dlurl = "https://apkcombo.com/ventusky/cz.ackee.ventusky"
 archive-dlurl = "https://archive.org/download/geologically/apks/cz.ackee.ventusky"
 
 [CamScanner-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.intsig.camscanner"
 app-name = "CamScanner"
@@ -108,7 +99,6 @@ apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.cam
 apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"
 
 [GitHub-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.github.android"
 app-name = "GitHub"
@@ -120,12 +110,10 @@ uptodown-dlurl = "https://github-android.en.uptodown.com/android"
 enabled = true
 pkg-name = "com.hellochinese"
 app-name = "HelloChinese"
-arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/hellochinese-learn-chinese-mandarin/hellochinese-learn-chinese"
 uptodown-dlurl = "https://hellochinese.en.uptodown.com/android"
 
 [PrimeVideo-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.amazon.avod.thirdpartyclient"
 app-name = "Prime Video"
@@ -135,7 +123,6 @@ apkpure-dlurl = "https://apkpure.com/prime-video-android-tv/com.amazon.amazonvid
 apkcombo-dlurl = "https://apkcombo.com/prime-video/com.amazon.avod.thirdpartyclient"
 
 [Goodreads-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.goodreads"
 app-name = "Goodreads"
@@ -147,13 +134,11 @@ enabled = true
 pkg-name = "com.adobe.lrmobile"
 app-name = "Adobe Lightroom"
 patch-folder = "lightroom"
-arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/lightroom/"
 uptodown-dlurl = "https://adobe-lightroom-mobile.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.adobe.lrmobile"
 
 [Xodo-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.xodo.pdf.reader"
 app-name = "Xodo"
@@ -163,7 +148,6 @@ apkpure-dlurl = "https://apkpure.com/xodo-pdf-reader-editor/com.xodo.pdf.reader"
 apkcombo-dlurl = "https://apkcombo.com/pdf-reader-editor-xodo/com.xodo.pdf.reader"
 
 [MyExpenses-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "org.totschnig.myexpenses"
 app-name = "My Expenses"

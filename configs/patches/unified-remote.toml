@@ -1,0 +1,11 @@
+arch = "arm64-v8a"
+
+[UnifiedRemote-mwbra130]
+enabled = true
+pkg-name = "com.Relmtech.Remote"
+app-name = "Unified Remote"
+brand = "mwbra130"
+patches-source = "mwbra130/Retro-Bowl-College"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/unified-intents/unified-remote"
+uptodown-dlurl = "https://unified-remote.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/unified-remote/com.Relmtech.Remote"

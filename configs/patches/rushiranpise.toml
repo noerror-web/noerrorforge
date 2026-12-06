@@ -1,8 +1,8 @@
 patches-source = "rushiranpise/morphe-patches"
 brand = "rushiranpise"
+arch = "arm64-v8a"
 
 [Cloudflare-WARP-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.cloudflare.onedotonedotonedotone"
 app-name = "Cloudflare WARP"
@@ -13,7 +13,6 @@ uptodown-dlurl = "https://1-1-1-1.en.uptodown.com/android"
 enabled = true
 pkg-name = "org.hola.play"
 app-name = "Hola VPN"
-arch = "arm64-v8a"
 uptodown-dlurl = "https://holavpn.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/hola-free-vpn-proxy-unblocker/org.hola"
 apkcombo-dlurl = "https://apkcombo.com/hola-vpn-fast-free-vpn-proxy/org.hola.play"
@@ -23,7 +22,6 @@ enabled = true
 pkg-name = "app.ninjavpn.android"
 app-name = "Ninja VPN"
 patch-folder = "ninjvapn"
-arch = "arm64-v8a"
 apkpure-dlurl = "https://apkpure.com/ninja-vpn-fast-secure-vpn/app.ninjavpn.android"
 apkcombo-dlurl = "https://apkcombo.com/ninja-vpn-fast-secure-vpn/app.ninjavpn.android"
 
@@ -31,13 +29,11 @@ apkcombo-dlurl = "https://apkcombo.com/ninja-vpn-fast-secure-vpn/app.ninjavpn.an
 enabled = true
 pkg-name = "com.windscribe.vpn"
 app-name = "Windscribe VPN"
-arch = "all"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/windscribe/windscribe-vpn"
 uptodown-dlurl = "https://windscribe.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/windscribe/com.windscribe.vpn"
 
 [AccuWeather-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.accuweather.android"
 app-name = "AccuWeather"
@@ -47,7 +43,6 @@ apkpure-dlurl = "https://apkpure.com/accuweather-weather-radar/com.accuweather.a
 apkcombo-dlurl = "https://apkcombo.com/accuweather/com.accuweather.android"
 
 [TheWeatherChannel-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.weather.Weather"
 app-name = "The Weather Channel"
@@ -57,7 +52,6 @@ apkpure-dlurl = "https://apkpure.com/the-weather-channel-radar/com.weather.Weath
 apkcombo-dlurl = "https://apkcombo.com/the-weather-channel/com.weather.Weather"
 
 [BetaManiac-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "it.mirko.beta"
 app-name = "Beta Maniac"
@@ -65,7 +59,6 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/mirko-dimartino/beta-maniac-lif
 uptodown-dlurl = "https://beta-maniac.en.uptodown.com/android"
 
 [PocketCasts-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "au.com.shiftyjelly.pocketcasts"
 app-name = "Pocket Casts"
@@ -74,7 +67,6 @@ uptodown-dlurl = "https://pocket-casts-podcast-player.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/pocket-casts/au.com.shiftyjelly.pocketcasts"
 
 [RAR-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.rarlab.rar"
 app-name = "RAR"
@@ -84,7 +76,6 @@ apkpure-dlurl = "https://apkpure.com/rar-extractor-manager/com.rarlab.rar"
 apkcombo-dlurl = "https://apkcombo.com/rar/com.rarlab.rar"
 
 [AmazonIndia-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "in.amazon.mShop.android.shopping"
 app-name = "Amazon India"
@@ -94,7 +85,6 @@ apkpure-dlurl = "https://apkpure.com/amazon-india-shop-pay-minitv/in.amazon.mSho
 apkcombo-dlurl = "https://apkcombo.com/amazon-india-shopping/in.amazon.mShop.android.shopping"
 
 [Calm-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.calm.android"
 app-name = "Calm"
@@ -104,7 +94,6 @@ apkpure-dlurl = "https://apkpure.com/calm-sleep-meditate-relax/com.calm.android"
 apkcombo-dlurl = "https://apkcombo.com/calm/com.calm.android"
 
 [BluetoothKeyboardAndMouse-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "io.appground.blek"
 app-name = "Bluetooth Keyboard & Mouse"
@@ -114,7 +103,6 @@ apkpure-dlurl = "https://apkpure.com/bluetooth-keyboard-mouse/io.appground.blek"
 apkcombo-dlurl = "https://apkcombo.com/bluetooth-keyboard-mouse/io.appground.blek"
 
 [SendFilesToTV-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.yablio.sendfilestotv"
 app-name = "Send Files to TV"
@@ -127,13 +115,11 @@ apkcombo-dlurl = "https://apkcombo.com/send-files-to-tv/com.yablio.sendfilestotv
 enabled = true
 pkg-name = "com.adobe.scan.android"
 app-name = "Adobe Scan"
-arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/adobe-scan-pdf-scanner-ocr"
 uptodown-dlurl = "https://adobe-scan.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/adobe-scan/com.adobe.scan.android"
 
 [Citymapper-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.citymapper.app.release"
 app-name = "Citymapper"
@@ -143,7 +129,6 @@ apkpure-dlurl = "https://apkpure.com/citymapper/com.citymapper.app.release"
 apkcombo-dlurl = "https://apkcombo.com/citymapper/com.citymapper.app.release"
 
 [AmazonShopping-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.amazon.mShop.android.shopping"
 app-name = "Amazon Shopping"
@@ -153,7 +138,6 @@ apkpure-dlurl = "https://apkpure.com/amazon-shopping/com.amazon.mShop.android.sh
 apkcombo-dlurl = "https://apkcombo.com/amazon-shopping/com.amazon.mShop.android.shopping"
 
 [Termius-rushiranpise]
-arch = "all"
 enabled = true
 pkg-name = "com.server.auditor.ssh.client"
 app-name = "Termius"
@@ -161,8 +145,3 @@ patch-folder = "serverauditor"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/termius-corporation/termius-ssh-telnet-client"
 uptodown-dlurl = "https://serverauditor.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/termius-modern-ssh-client/com.server.auditor.ssh.client"
-
-
-
-
-

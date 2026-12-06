@@ -1,5 +1,6 @@
+arch = "arm64-v8a"
+
 [NovaLauncher-hoodles]
-arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"
@@ -13,7 +14,6 @@ apkcombo-dlurl = "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw
 apkpure-dlurl = "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
 
 [NovaLauncher-hyzor]
-arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"
@@ -27,7 +27,6 @@ apkcombo-dlurl = "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw
 apkpure-dlurl = "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
 
 [NovaLauncher-springfurst]
-arch = "all"
 enabled = true
 pkg-name = "com.teslacoilsw.launcher"
 app-name = "Nova Launcher"
@@ -39,4 +38,3 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/instabridge-sweden-ab/nova-laun
 uptodown-dlurl = "https://nova-launcher.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
 apkpure-dlurl = "https://apkpure.com/nova-launcher-home-screen/com.teslacoilsw.launcher"
-

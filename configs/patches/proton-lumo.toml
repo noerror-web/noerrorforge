@@ -1,0 +1,10 @@
+arch = "arm64-v8a"
+
+[ProtonLumo-hxreborn]
+enabled = true
+pkg-name = "me.proton.android.lumo"
+app-name = "Proton Lumo"
+brand = "hxreborn"
+patches-source = "hxreborn/morphe-patches"
+github-dlurl = "https://github.com/ProtonLumo/android-lumo"
+github-regex = 'lumo-v{version}-release\.apk'

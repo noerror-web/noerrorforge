@@ -1,0 +1,11 @@
+arch = "arm64-v8a"
+
+[RidmikKeyboard-hxreborn]
+enabled = true
+pkg-name = "ridmik.keyboard"
+app-name = "Ridmik Keyboard"
+brand = "hxreborn"
+patches-source = "hxreborn/morphe-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/ridmik-labs/ridmik-keyboard"
+uptodown-dlurl = "https://ridmik-keyboard.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/ridmik-keyboard/ridmik.keyboard"

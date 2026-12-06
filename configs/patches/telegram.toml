@@ -1,5 +1,6 @@
+arch = "arm64-v8a"
+
 [Telegram-Aunali321-GooglePlay]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger"
 app-name = "Telegram"
@@ -11,7 +12,6 @@ uptodown-dlurl = "https://telegram-google-play-version.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
 
 [Telegram-Aunali321-FOSS]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger.web"
 app-name = "Telegram"
@@ -23,7 +23,6 @@ uptodown-dlurl = "https://telegram.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-version"
 
 [Telegram-Paresh-FOSS]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger.web"
 app-name = "Telegram"
@@ -37,7 +36,6 @@ apkpure-dlurl = "https://apkpure.com/telegram-messenger/org.telegram.messenger.w
 apkcombo-dlurl = "https://apkcombo.com/telegram/org.telegram.messenger.web"
 
 [PlusMessenger-Paresh]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.plus"
 app-name = "Plus Messenger"
@@ -50,7 +48,6 @@ apkpure-dlurl = "https://apkpure.com/2025-plus-messenger-questions-tool/org.tele
 apkcombo-dlurl = "https://apkcombo.com/plus-messenger/org.telegram.plus"
 
 [Telegram-rushiranpise-GooglePlay]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger"
 app-name = "Telegram"
@@ -61,7 +58,6 @@ uptodown-dlurl = "https://telegram-google-play-version.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
 
 [Telegram-newuser7171-GooglePlay]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger"
 app-name = "Telegram"
@@ -72,7 +68,6 @@ uptodown-dlurl = "https://telegram-google-play-version.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
 
 [Telegram-newuser7171-FOSS]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger.web"
 app-name = "Telegram"
@@ -83,7 +78,6 @@ uptodown-dlurl = "https://telegram.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-version"
 
 [PlusMessenger-newuser7171]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.plus"
 app-name = "Plus Messenger"
@@ -95,7 +89,6 @@ apkpure-dlurl = "https://apkpure.com/2025-plus-messenger-questions-tool/org.tele
 apkcombo-dlurl = "https://apkcombo.com/plus-messenger/org.telegram.plus"
 
 [Telegram-HushTelegram-FOSS]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger.web"
 app-name = "Telegram"
@@ -107,7 +100,6 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-ve
 direct-dlurl = "https://telegram.org/dl/android/apk"
 
 [Telegram-HushTelegram-GooglePlay]
-arch = "all"
 enabled = true
 pkg-name = "org.telegram.messenger"
 app-name = "Telegram"
@@ -116,4 +108,3 @@ patches-source = "SysAdminDoc/HushTelegram"
 brand = "HushTelegram"
 uptodown-dlurl = "https://telegram-google-play-version.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
-

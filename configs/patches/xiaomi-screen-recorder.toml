@@ -1,0 +1,11 @@
+arch = "arm64-v8a"
+
+[XiaomiScreenRecorder-bearinmindcat]
+enabled = true
+pkg-name = "com.miui.screenrecorder"
+app-name = "Xiaomi Screen Recorder"
+brand = "bearinmindcat"
+patches-source = "bearinmindcat/morphe-patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/xiaomi-inc/miui-screen-recorder"
+uptodown-dlurl = "https://miui-screen-recorder.en.uptodown.com/android"
+apkpure-dlurl = "https://apkpure.com/xiaomi-screen-recorder-miui/com.miui.screenrecorder"
