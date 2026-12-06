@@ -1,0 +1,12 @@
+[MovieBox-hxreborn]
+arch = "all"
+enabled = true
+pkg-name = "com.community.oneroom"
+app-name = "MovieBox"
+patches-source = "hxreborn/morphe-patches"
+patches-version = "stable"
+patch-folder = "moviebox"
+version = "4.0.03.1020.03"
+build-mode = "stable"
+brand = "hxreborn"
+uptodown-dlurl = "https://com-community-oneroom.en.uptodown.com/android"
