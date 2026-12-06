@@ -1,34 +1,15 @@
 author = "noerror-web"
 author-page = "github.com/noerror-web/rvb"
 
-[YouTube-Morphe]
+[MovieBox-hxreborn]
 enabled = true
-pkg-name = "com.google.android.youtube"
-app-name = "YouTube"
-patches-source = "MorpheApp/morphe-patches"
-patcher-args = "-e \"Custom branding\" -OcustomName=\"YouTube\" -OappIcon=\"original\""
-brand = "Morphe"
+pkg-name = "com.community.oneroom"
+app-name = "MovieBox"
+patches-source = "hxreborn/morphe-patches"
 patches-version = "stable"
+patch-folder = "moviebox"
+version = "4.0.03.1020.03"
 arch = "all"
-build-mode = "both"
-patch-folder = "youtube"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
-uptodown-dlurl = "https://youtube.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/youtube-app/com.google.android.youtube"
-apkcombo-dlurl = "https://apkcombo.com/youtube/com.google.android.youtube"
-
-[YouTubeMusic-Morphe]
-enabled = true
-pkg-name = "com.google.android.apps.youtube.music"
-app-name = "YouTube Music"
-patches-source = "MorpheApp/morphe-patches"
-patcher-args = "-e 'Custom branding' -OcustomName='YouTube Music' -OappIcon=original"
-brand = "Morphe"
-patches-version = "stable"
-arch = "all"
-build-mode = "both"
-patch-folder = "music"
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
-uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
-apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtube.music"
-apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
+build-mode = "stable"
+brand = "hxreborn"
+uptodown-dlurl = "https://com-community-oneroom.en.uptodown.com/android"
