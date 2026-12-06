@@ -48,7 +48,10 @@ jobs:
       # body and full logs in a comment. Telegram/Discord keep their own paths.
       discussions: write
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    # One job covers build + publish. Telegram posting is sequential (roughly
+    # 35 s per artifact), so a large wave needs ~1 h to build and longer than the
+    # old 120 min cap to post — wave 5 was cut mid-post twice that way.
+    timeout-minutes: 350
     # Performance tuning knobs — version-controlled here instead of repo
     # variables (visible in PRs, survive forks, git history for the values).
     env:
@@ -283,6 +286,10 @@ jobs:
           TG_CHANNEL_ID: ${{ vars.TG_CHANNEL_ID }}
           TG_CHANNEL_TOPIC_ID: ${{ vars.TG_CHANNEL_TOPIC_ID }}
           TG_UPLOAD_LIMIT_MB: ${{ vars.TG_UPLOAD_LIMIT_MB }}
+          # The channel ledger (tg_channel_ledger.py) needs a repo + token to
+          # record what landed; without it a cut post leaves no trace and the
+          # next run reposts every file.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NEXT_VER_CODE: ${{ steps.version.outputs.NEXT_VER_CODE }}
           IS_PRERELEASE: ${{ steps.context.outputs.IS_PRERELEASE }}
         run: |
