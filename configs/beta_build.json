@@ -1,7 +1,18 @@
 {
   "patches-version": "beta",
+  "BoostForReddit-wchill": {
+    "arch": "arm64-v8a",
+    "enabled": true,
+    "pkg-name": "com.rubenmayayo.reddit",
+    "app-name": "Boost For Reddit",
+    "brand": "wchill",
+    "patches-source": "wchill/patcheddit",
+    "excluded-patches": "'Spoof client'",
+    "github-dlurl": "https://github.com/rubenmayayo/boost-for-reddit",
+    "github-regex": "^boost-for-reddit-.*\\.apk$"
+  },
   "GooglePhotos-DeVanced": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
@@ -12,8 +23,8 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram": {
-    "arch": "all",
-    "enabled": false,
+    "arch": "arm64-v8a",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -25,8 +36,8 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "GooglePhotos-AkashSriram-Unclone": {
-    "arch": "all",
-    "enabled": false,
+    "arch": "arm64-v8a",
+    "enabled": true,
     "pkg-name": "com.google.android.apps.photos",
     "app-name": "Google Photos",
     "brand": "AkashSriram",
@@ -38,7 +49,7 @@
     "uptodown-dlurl": "https://google-photos.en.uptodown.com/android"
   },
   "Instagram-brosssh": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
@@ -49,7 +60,7 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-brosssh-Clone": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
@@ -62,17 +73,18 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.instagram.android"
   },
   "Instagram-Piko": {
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "crimera/piko",
     "build-mode": "both",
     "brand": "Piko",
-    "arch": "arm64-v8a",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram",
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
   },
   "Instagram-Piko-Clone": {
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
@@ -80,7 +92,6 @@
     "patches-source": "crimera/piko",
     "brand": "Piko",
     "build-mode": "apk",
-    "arch": "arm64-v8a",
     "included-patches": "'Clone'",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/instagram/instagram-instagram",
     "uptodown-dlurl": "https://instagram.en.uptodown.com/android"
@@ -88,7 +99,7 @@
   "GoogleKeyboard-jasonwu1994": {
     "patches-source": "jasonwu1994/Gboard-patches",
     "brand": "jasonwu1994",
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": true,
     "pkg-name": "com.google.android.inputmethod.latin",
     "app-name": "Google Keyboard",
@@ -103,7 +114,7 @@
   "GoogleKeyboard-jasonwu1994-Clone": {
     "patches-source": "jasonwu1994/Gboard-patches",
     "brand": "jasonwu1994",
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": true,
     "pkg-name": "com.google.android.inputmethod.latin",
     "app-name": "Google Keyboard",
@@ -117,8 +128,8 @@
   "Nuvio-liongalahad-AndroidTV": {
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
-    "arch": "all",
-    "enabled": false,
+    "arch": "arm64-v8a",
+    "enabled": true,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -130,8 +141,8 @@
   "Nuvio-liongalahad-AndroidTV-Clone": {
     "patches-source": "liongalahad/nuviotv-morphe-patches",
     "brand": "liongalahad",
-    "arch": "all",
-    "enabled": false,
+    "arch": "arm64-v8a",
+    "enabled": true,
     "pkg-name": "com.nuvio.tv",
     "app-name": "Nuvio",
     "variant": "Android TV",
@@ -141,8 +152,8 @@
     "github-regex": "app-full-universal-release\\.apk"
   },
   "Reddit-Morphe": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -155,8 +166,8 @@
     "archive-dlurl": "https://archive.org/download/geologically/apks/com.reddit.frontpage"
   },
   "Reddit-Morphe-Experimental": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.reddit.frontpage",
     "app-name": "Reddit",
     "patches-source": "MorpheApp/morphe-patches",
@@ -170,7 +181,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/reddit/com.reddit.frontpage"
   },
   "TikTok-hxreborn": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
@@ -182,7 +193,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "TikTok-icysymmetra": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.zhiliaoapp.musically",
     "app-name": "TikTok",
@@ -194,7 +205,7 @@
     "apkcombo-dlurl": "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
   },
   "Truecaller-bufferk": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
@@ -206,7 +217,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Truecaller-heval99": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": false,
     "pkg-name": "com.truecaller",
     "app-name": "Truecaller",
@@ -219,7 +230,7 @@
     "apkpure-dlurl": "https://apkpure.com/truecaller-caller-id-block-for-android-2024/com.truecaller"
   },
   "Twitter-Piko": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
@@ -231,7 +242,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-MaterialYou": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
@@ -245,7 +256,7 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "Twitter-Piko-NewX": {
-    "arch": "all",
+    "arch": "arm64-v8a",
     "enabled": true,
     "pkg-name": "com.twitter.android",
     "app-name": "Twitter",
@@ -258,8 +269,8 @@
     "apkpure-dlurl": "https://apkpure.com/x-formerly-twitter/com.twitter.android"
   },
   "YouTubeMusic-Morphe": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -273,8 +284,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTubeMusic-Morphe-Experimental": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.google.android.apps.youtube.music",
     "app-name": "YouTube Music",
     "patches-source": "MorpheApp/morphe-patches",
@@ -290,8 +301,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
   },
   "YouTube-Morphe": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",
@@ -305,8 +316,8 @@
     "apkcombo-dlurl": "https://apkcombo.com/youtube/com.google.android.youtube"
   },
   "YouTube-Morphe-Experimental": {
-    "arch": "all",
-    "enabled": true,
+    "arch": "arm64-v8a",
+    "enabled": false,
     "pkg-name": "com.google.android.youtube",
     "app-name": "YouTube",
     "patches-source": "MorpheApp/morphe-patches",

@@ -567,7 +567,7 @@
     "keys": [
       "Viber-DeVanced"
     ],
-    "version": "29.6.0.0"
+    "version": "29.8.1.0"
   },
   "BraveBrowser-dh6k-Beta": {
     "keys": [
@@ -1156,5 +1156,443 @@
       "aCalendar-hxreborn"
     ],
     "version": "2.9.6"
+  },
+  "AdvancedDownloadManager-oyasumi": {
+    "keys": [
+      "AdvancedDownloadManager-oyasumi"
+    ],
+    "version": "14.0.43"
+  },
+  "AlboSaveAndOrganize-hxreborn": {
+    "keys": [
+      "AlboSaveAndOrganize-hxreborn"
+    ],
+    "version": "1.28.2"
+  },
+  "Athan-hxreborn": {
+    "keys": [
+      "Athan-hxreborn"
+    ],
+    "version": "11.0.9"
+  },
+  "BlockBlast-ImNoammm": {
+    "keys": [
+      "BlockBlast-ImNoammm"
+    ],
+    "version": "11.1.4"
+  },
+  "BoostForReddit-wchill": {
+    "keys": [
+      "BoostForReddit-wchill"
+    ],
+    "version": "1.14.4"
+  },
+  "ByAir-franticg33k": {
+    "keys": [
+      "ByAir-franticg33k"
+    ],
+    "version": "2.43.1"
+  },
+  "CalorieCounter-kondratjev": {
+    "keys": [
+      "CalorieCounter-kondratjev"
+    ],
+    "version": "11.10.2.1"
+  },
+  "Fdroid-patchweaver": {
+    "keys": [
+      "Fdroid-patchweaver"
+    ],
+    "version": "2.0.3"
+  },
+  "Firsty-Trimpsuz": {
+    "keys": [
+      "Firsty-Trimpsuz"
+    ],
+    "version": "1.8.29"
+  },
+  "Gmail-bearinmindcat": {
+    "keys": [
+      "Gmail-bearinmindcat"
+    ],
+    "version": "2026.11.16.1034644026.Release"
+  },
+  "GoogleNews-docbt": {
+    "keys": [
+      "GoogleNews-docbt"
+    ],
+    "version": "5.172.0.1024046478"
+  },
+  "IMDb-adobo": {
+    "keys": [
+      "IMDb-adobo"
+    ],
+    "version": "9.3.7"
+  },
+  "InternetSpeedMeterLite-hxreborn": {
+    "keys": [
+      "InternetSpeedMeterLite-hxreborn"
+    ],
+    "version": "1.7.0-lite"
+  },
+  "JioHotstar-Paresh": {
+    "keys": [
+      "JioHotstar-Paresh"
+    ],
+    "version": "26.11.09.1"
+  },
+  "Kick-Lurk": {
+    "keys": [
+      "Kick-Lurk"
+    ],
+    "version": "40.35.8"
+  },
+  "KineStop-ShaunTheSheep": {
+    "keys": [
+      "KineStop-ShaunTheSheep"
+    ],
+    "version": "5.6"
+  },
+  "Medium-bufferk": {
+    "keys": [
+      "Medium-bufferk"
+    ],
+    "version": "4.5.1223215"
+  },
+  "MicrosoftEdge-quantavil": {
+    "keys": [
+      "MicrosoftEdge-quantavil"
+    ],
+    "version": "158.0.4370.56"
+  },
+  "MicrosoftSwiftKey-hooman": {
+    "keys": [
+      "MicrosoftSwiftKey-hooman"
+    ],
+    "version": "9.13.21.4"
+  },
+  "MicrosoftSwiftKey-murilosimao": {
+    "keys": [
+      "MicrosoftSwiftKey-murilosimao"
+    ],
+    "version": "9.13.21.4"
+  },
+  "MicrosoftWord-kveld9": {
+    "keys": [
+      "MicrosoftWord-kveld9"
+    ],
+    "version": "16.0.20708.20010"
+  },
+  "MicrosoftWord-rushiranpise": {
+    "keys": [
+      "MicrosoftWord-rushiranpise"
+    ],
+    "version": "16.0.20708.20010"
+  },
+  "MoonPlusReader-binarymend": {
+    "keys": [
+      "MoonPlusReader-binarymend"
+    ],
+    "version": "10.8"
+  },
+  "MoonPlusReader-hxreborn": {
+    "keys": [
+      "MoonPlusReader-hxreborn"
+    ],
+    "version": "10.8"
+  },
+  "MovieBox-hxreborn": {
+    "keys": [
+      "MovieBox-hxreborn"
+    ],
+    "version": "4.0.04.1127.03"
+  },
+  "Musicolet-hxreborn": {
+    "keys": [
+      "Musicolet-hxreborn"
+    ],
+    "version": "6.14.1"
+  },
+  "MusicoletCastPlugin-hxreborn": {
+    "keys": [
+      "MusicoletCastPlugin-hxreborn"
+    ],
+    "version": "1.9 (Early Access)"
+  },
+  "MyFitnessPal-heval99": {
+    "keys": [
+      "MyFitnessPal-heval99"
+    ],
+    "version": "26.47.0"
+  },
+  "MyFitnessPal-hoodles": {
+    "keys": [
+      "MyFitnessPal-hoodles"
+    ],
+    "version": "26.47.0"
+  },
+  "OfflineGames-ggYasin": {
+    "keys": [
+      "OfflineGames-ggYasin"
+    ],
+    "version": "3.17.1"
+  },
+  "PicsArt-WaggBR": {
+    "keys": [
+      "PicsArt-WaggBR"
+    ],
+    "version": "31.2.6"
+  },
+  "PicsArt-rushiranpise": {
+    "keys": [
+      "PicsArt-rushiranpise"
+    ],
+    "version": "31.2.6"
+  },
+  "Poweramp-hooman": {
+    "keys": [
+      "Poweramp-hooman"
+    ],
+    "version": "build-1035-uni"
+  },
+  "Poweramp-mwbra130": {
+    "keys": [
+      "Poweramp-mwbra130"
+    ],
+    "version": "build-1035-uni"
+  },
+  "ProjectivyLauncher-hooman-AndroidTV": {
+    "keys": [
+      "ProjectivyLauncher-hooman-AndroidTV"
+    ],
+    "version": "4.74"
+  },
+  "ProjectivyLauncher-hyzor-AndroidTV": {
+    "keys": [
+      "ProjectivyLauncher-hyzor-AndroidTV"
+    ],
+    "version": "4.74"
+  },
+  "ProtonLumo-hxreborn": {
+    "keys": [
+      "ProtonLumo-hxreborn"
+    ],
+    "version": "2.2.0-nogms"
+  },
+  "Quranify-hxreborn": {
+    "keys": [
+      "Quranify-hxreborn"
+    ],
+    "version": "2.2.0"
+  },
+  "ReadEra-hxreborn": {
+    "keys": [
+      "ReadEra-hxreborn"
+    ],
+    "version": "26.12.04+2380"
+  },
+  "RemoteforAndroidTV-XBadFellaX": {
+    "keys": [
+      "RemoteforAndroidTV-XBadFellaX"
+    ],
+    "version": "6.1.0"
+  },
+  "RidmikKeyboard-hxreborn": {
+    "keys": [
+      "RidmikKeyboard-hxreborn"
+    ],
+    "version": "21.1.0"
+  },
+  "RikardoNemlopot-Smart123s": {
+    "keys": [
+      "RikardoNemlopot-Smart123s"
+    ],
+    "version": "2.077"
+  },
+  "Rumble-Lurk": {
+    "keys": [
+      "Rumble-Lurk"
+    ],
+    "version": "3.24.0"
+  },
+  "Rumble-hooman": {
+    "keys": [
+      "Rumble-hooman"
+    ],
+    "version": "3.24.0"
+  },
+  "SDMaid-Paresh": {
+    "keys": [
+      "SDMaid-Paresh"
+    ],
+    "version": "2.2.3-rc0"
+  },
+  "SDMaid-kveld9": {
+    "keys": [
+      "SDMaid-kveld9"
+    ],
+    "version": "2.2.3-rc0"
+  },
+  "SamsungBrowser-SBrowserX": {
+    "keys": [
+      "SamsungBrowser-SBrowserX"
+    ],
+    "version": "31.0.2.52"
+  },
+  "SolidExplorer-hoodles": {
+    "keys": [
+      "SolidExplorer-hoodles"
+    ],
+    "version": "3.6.6"
+  },
+  "SolidExplorer-hyzor": {
+    "keys": [
+      "SolidExplorer-hyzor"
+    ],
+    "version": "3.6.6"
+  },
+  "SonyMusic-bearinmindcat": {
+    "keys": [
+      "SonyMusic-bearinmindcat"
+    ],
+    "version": "9.4.16.A.1.17"
+  },
+  "SoundCloud-hoodles": {
+    "keys": [
+      "SoundCloud-hoodles"
+    ],
+    "version": "2026.12.03-release"
+  },
+  "SoundCloud-kondratjev": {
+    "keys": [
+      "SoundCloud-kondratjev"
+    ],
+    "version": "2026.12.03-release"
+  },
+  "Spotify-Spicetify": {
+    "keys": [
+      "Spotify-Spicetify"
+    ],
+    "version": "9.2.8.2978"
+  },
+  "Spotify-pablobaro": {
+    "keys": [
+      "Spotify-pablobaro"
+    ],
+    "version": "9.2.8.2978"
+  },
+  "SwampAttack-byehi98": {
+    "keys": [
+      "SwampAttack-byehi98"
+    ],
+    "version": "4.9.1.0"
+  },
+  "SwampAttack2-byehi98": {
+    "keys": [
+      "SwampAttack2-byehi98"
+    ],
+    "version": "1.5.2"
+  },
+  "SwiftBackup-byehi98": {
+    "keys": [
+      "SwiftBackup-byehi98"
+    ],
+    "version": "5.1.1"
+  },
+  "SyncForReddit-RashKash103": {
+    "keys": [
+      "SyncForReddit-RashKash103"
+    ],
+    "version": "23.06.30-13:39"
+  },
+  "Tasker-kinoosaki": {
+    "keys": [
+      "Tasker-kinoosaki"
+    ],
+    "version": "6.7.8 (READ NOTES)"
+  },
+  "TitaniumBrowser-dh6k": {
+    "keys": [
+      "TitaniumBrowser-dh6k"
+    ],
+    "version": "158.0.8127.92"
+  },
+  "TouchTheNotch-epxec": {
+    "keys": [
+      "TouchTheNotch-epxec"
+    ],
+    "version": "2.2.1"
+  },
+  "UnifiedRemote-mwbra130": {
+    "keys": [
+      "UnifiedRemote-mwbra130"
+    ],
+    "version": "3.25.1"
+  },
+  "Waze-bearinmindcat": {
+    "keys": [
+      "Waze-bearinmindcat"
+    ],
+    "version": "5.29.0.0"
+  },
+  "WebVideoCast-mwbra130": {
+    "keys": [
+      "WebVideoCast-mwbra130"
+    ],
+    "version": "6.2.0.1"
+  },
+  "WhatsApp-MightyMich": {
+    "keys": [
+      "WhatsApp-MightyMich"
+    ],
+    "version": "2.26.48.72"
+  },
+  "XPloreFileManager-hxreborn": {
+    "keys": [
+      "XPloreFileManager-hxreborn"
+    ],
+    "version": "4.54.00"
+  },
+  "XiaomiRecorder-bearinmindcat": {
+    "keys": [
+      "XiaomiRecorder-bearinmindcat"
+    ],
+    "version": "8.2.0-99d630057"
+  },
+  "XiaomiScreenRecorder-bearinmindcat": {
+    "keys": [
+      "XiaomiScreenRecorder-bearinmindcat"
+    ],
+    "version": "4.16.3.4.1"
+  },
+  "Yuka-hxreborn": {
+    "keys": [
+      "Yuka-hxreborn"
+    ],
+    "version": "5.9.2"
+  },
+  "Zalo-zeldrisho": {
+    "keys": [
+      "Zalo-zeldrisho"
+    ],
+    "version": "26.11.02"
+  },
+  "Zalo-zeldrisho-Clone": {
+    "keys": [
+      "Zalo-zeldrisho-Clone"
+    ],
+    "version": "26.11.02"
+  },
+  "iLovePDF-hxreborn": {
+    "keys": [
+      "iLovePDF-hxreborn"
+    ],
+    "version": "4.3.0"
+  },
+  "komoot-brosssh": {
+    "keys": [
+      "komoot-brosssh"
+    ],
+    "version": "2026.48.8"
   }
 }

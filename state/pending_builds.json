@@ -1,4 +1,1212 @@
 {
-  "stable": {},
-  "beta": {}
+  "stable": {
+    "AppSales-Entree3k": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3cf0cc310b6f59d9c3f57a229f114ba5d634db4a"
+    },
+    "NiagaraLauncher-Entree3k": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c75f112e96bf4f97e47c3edb78067fda5c46c538"
+    },
+    "aCalendar-binarymend": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "615f1befd76848eea671951718593301773b6216"
+    },
+    "aCalendar-hxreborn": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a1fb0c6f1f8988416b7b1d7afabaea99ac996840"
+    },
+    "AdGuard-hoodles": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4c78f8d1e3607fb808a0c3523f928a3e2cf8a244"
+    },
+    "AdGuard-rushiranpise-Nightly": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "672c1338078abd52a00a2faa67525e73666faa81"
+    },
+    "AdvancedDownloadManager-oyasumi": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "530d1888a6838267526262e12a98be4792a6a210"
+    },
+    "IMDb-adobo": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c86a1c3b71474b99f5496976d01e5c1372415aaa"
+    },
+    "DisneyPlus-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8c9d62b0ed1598e401d0b368343ef7d976e50e1d"
+    },
+    "PrimeVideo-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c18a3d7c60047de9fab6bbeefbf4304806f1baaf"
+    },
+    "PrimeVideo-ajstrick81-AndroidTV-Clone": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "dca349f5b6fc5006aff2df9100288c5cb4a6d690"
+    },
+    "HBOMax-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "872afd654c579416fd56695d0b223e63edfc2943"
+    },
+    "Peacock-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "226e5bfb523c83c030921bdcc370beb26d1d5225"
+    },
+    "Tubi-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0e0ef0a8f049fa7f18bb14fca56821f0fe60d139"
+    },
+    "ViX-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "62b3ea1b55d1f913397757ffabd985303880be59"
+    },
+    "PlutoTV-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "11d05053d56a61ccdad5aadddc63be7c4da0b404"
+    },
+    "Netflix-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "65f03b6d4f9ac9bfec1b391fbca31e60e21b7c09"
+    },
+    "AlboSaveAndOrganize-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7fe04217f7e13c3a7f195c57619576bd37c24f67"
+    },
+    "AliExpress-Quantro100": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "160a7a5b50780ec9b7109ec59ddf160ac6dbb747"
+    },
+    "AliExpress-hxreborn": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b98e6eb729046d75b8f2c2b7f5fbab9ecfb27598"
+    },
+    "Athan-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3ff29c3befc2091a3c900d570381f63b2323a018"
+    },
+    "Symfonium-binarymend": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "69ba4a64c357797f23c246ed580de998ba3e9547"
+    },
+    "CalcNote-binarymend": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b86ef132d9975a97477d0202d58e7b85807d23ef"
+    },
+    "BlockBlast-ImNoammm": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "958773d6e60ec5cda1620657e8186df5c983cf90"
+    },
+    "BoostForReddit-wchill": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "fb84b37d162c6bb011a91ee995d80482b0ef58e8"
+    },
+    "komoot-brosssh": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e1c7f570a64597ef4aeddb4930614fa59f9a2591"
+    },
+    "Medium-bufferk": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5cf1babf61ccce022a8dbfbf62542970a9b56ee7"
+    },
+    "SwiftBackup-byehi98": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "54fca5cb4ed625d763930dff4dfa09bf98e186c1"
+    },
+    "CapCut-riky": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7a7a73383ae04e70313b2803e5dbbf506f51d005"
+    },
+    "CapCut-durgesh0505": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "674b1688a0ccd7f2af72a5ec77d695295569042e"
+    },
+    "Meesho-debakarr": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f6d97a3271db0855bca16a6042421788acc3d08e"
+    },
+    "Flipkart-debakarr": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6ef7df3b9f5bf5cb76c22e9d1d90157d2923dc8f"
+    },
+    "Discord-Venus": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "2a4f9574b5932481587c4767ea9d529267e521ae"
+    },
+    "GoogleNews-docbt": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6a32e94933c484ff7053249c5187d4601709b5be"
+    },
+    "Duolingo-hoodles": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e8f28a68624a72f37f2594ba93e6d2845ab2a3ea"
+    },
+    "Duolingo-hyzor": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "31f18e95a304c18d783e1015ef972939949ad37b"
+    },
+    "Firsty-Trimpsuz": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5978ba9f62db45e089677c2b24a3aba98ea76f28"
+    },
+    "FolderSync-hooman": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b4039abe160e15d1d0a6badab042da132b0d32c4"
+    },
+    "FolderSync-hyzor": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "50737769eb5faf0c0067d49a0941197f9e6ffc4d"
+    },
+    "ByAir-franticg33k": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "dfcc27ac54000e801d7267d6cfb7a86bc3685127"
+    },
+    "OfflineGames-ggYasin": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6f4454e301bfabee9c70dcde4dee4be88d727217"
+    },
+    "Gmail-bearinmindcat": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6ba0cf82520ed6256c000d28a77f4012d5d8b760"
+    },
+    "GooglePhone-hooman": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "105b6a01477a010ce8a7e9394a42677df643fd7e"
+    },
+    "GooglePhone-balu100": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "56690b880a6655f278cf043810ece266052d81ba"
+    },
+    "Hermit-Lain": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "9457ea15e9e24256e8bc47796cfe55e4bfc7c2ee"
+    },
+    "Hermit-mwbra130": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "9f585ea4e4373c3137e31f289baa8d245a2ba7ec"
+    },
+    "FairEmail-heval99": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0d7ad43c21c6b27a0304ef3410e33a9e75b9c4ab"
+    },
+    "Sofascore-heval99": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3918e4c4fa6238e8039e67290326974b297a46e7"
+    },
+    "AT4KLauncher-hooman-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "9951e3e238d50d827fb38afe7d5ca27ef312aeb8"
+    },
+    "iLovePDF-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4d32bcd08a7a1078fc683bc40c96e63b19ee7430"
+    },
+    "InternetSpeedMeterLite-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b27da86583b7783770e1e8a8435643f1e8546cd3"
+    },
+    "GoogleKeyboard-jasonwu1994": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "d51c1c93bb9e8ea28dde00a8ee40981112172d37"
+    },
+    "GoogleKeyboard-jasonwu1994-Clone": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a97e08ad479d9543bdf148a8d564583614979a67"
+    },
+    "JioHotstar-Paresh": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6090e0a53b474ddea0e324d52334c7778bda7b95"
+    },
+    "Kick-Lurk": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "72c0776969655fd2c9d01e6898607c4091f819ee"
+    },
+    "CalorieCounter-kondratjev": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3bdeb1bbc87f0f6397e0ca4e2dbae3ebb061881d"
+    },
+    "Letterboxd-mvaishak": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "40da30cba56048c444ddb0716881026c552d5417"
+    },
+    "Letterboxd-mvaishak-MaterialYou": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0ccb460c690d12e0eae0a8e72cd09fc2ab5817f1"
+    },
+    "Nuvio-liongalahad-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "86203de30ea136ca267d55fa82ed52a204c6aacb"
+    },
+    "Nuvio-liongalahad-AndroidTV-Clone": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8a77e07ea8b2a207641c8335cdecc3e65f87e9cb"
+    },
+    "MacroDroid-Paresh": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a3d1dc26d7ae5646d13e9b14478fc02d9f577f42"
+    },
+    "MacroDroid-rushiranpise": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "3c3b0dbe6758b57eea0f04166ccd1f0ce68d173f"
+    },
+    "LinkedIn-michii": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "1da1cc720546bd6fcb1bd6a4c94510d02351bb73"
+    },
+    "LinkedIn-lokesh": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "846017d4a42a7315f21aac9d01b1b5d392a1d437"
+    },
+    "MoonPlusReader-binarymend": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5b6b33a7caca0025455f3b4ec49e3d48676c74a3"
+    },
+    "MoonPlusReader-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "010441f5fe2bbe34a3069353226e6264f27995d3"
+    },
+    "MovieBox-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "08b38abe89a216e50688248f7757b5c7010bcdd7"
+    },
+    "MicrosoftWord-rushiranpise": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "543438979d87cc2b38a42758b0617b2f96c44202"
+    },
+    "MicrosoftWord-kveld9": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0f8d7a98b6c75e51f9eb2bb0abaebb6ac8287ffa"
+    },
+    "Musicolet-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "06b59e50a4a69dbacfc997bf0e92cef685b32a6d"
+    },
+    "MusicoletCastPlugin-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "db6f6179f11d6e814117e4cefdaf6d6501fc706a"
+    },
+    "MyFitnessPal-hoodles": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "073863ad8d33171953c9b3aeb380cc2d1fbbed46"
+    },
+    "MyFitnessPal-heval99": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7ad6ae256f48981c1bb8784edb7924e10cbfa61c"
+    },
+    "Fdroid-patchweaver": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "403dfb654be401f595aba19c3283740094789109"
+    },
+    "PicsArt-rushiranpise": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "5268e4a5697a23443e38677963fbf9946943211f"
+    },
+    "PicsArt-WaggBR": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "9e88ed096ce1fa324ad41433ee706309374d25dd"
+    },
+    "Poweramp-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a40664f270192164802cb5d5989bfe9838d8e53f"
+    },
+    "Poweramp-mwbra130": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "53ef436115a96aea0c40bd38805103d92cdc4134"
+    },
+    "ProjectivyLauncher-hooman-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f57c4b511232cee07a843975fd5e4f4f7711fae5"
+    },
+    "ProjectivyLauncher-hyzor-AndroidTV": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "9ed139054612cee90c76595d6352d48746274948"
+    },
+    "ProtonLumo-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7703959bafa335b57b4bcf84cd848760752e3ba6"
+    },
+    "MicrosoftEdge-quantavil": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "1f468923df285fc73ca7055628bb9e397b21edd5"
+    },
+    "Quranify-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "42d12e90aac56b4c37f3517fe7cd193f770f9315"
+    },
+    "ReadEra-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "37c800d5e3edbdf4d07234b323b475154b169800"
+    },
+    "RemoteforAndroidTV-XBadFellaX": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "217fecaf27dfb1960c694cafba3803cffcdfb933"
+    },
+    "RidmikKeyboard-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a1eabfe04a4dd535a30d5295c37c146e439b212e"
+    },
+    "Rumble-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6e0b3443fda0960e9e12f6dbdd6848ed304b8ac1"
+    },
+    "Rumble-Lurk": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ac970c614df97d55d5867c079ecba8c1606b8d58"
+    },
+    "WindscribeVPN-rushiranpise": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8b5f2d606b2f7ed99ce9c259d2f8987d543bddd3"
+    },
+    "SamsungBrowser-SBrowserX": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0ec599dc5b167986c473c0c4dd3eef39c18aab92"
+    },
+    "SDMaid-Paresh": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "50f7ab278d5d82385c4d2538b4be71604b1bcb06"
+    },
+    "SDMaid-kveld9": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "f8622e12dfdef8d40698814fb0db3cac774eef42"
+    },
+    "KineStop-ShaunTheSheep": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b6255aea3d8bde95b81104720533c49b6d1d5101"
+    },
+    "RikardoNemlopot-Smart123s": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8f63c9a137f3bb86213bf5640b9690ccbee6d972"
+    },
+    "SolidExplorer-hoodles": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "2239fa934ce4f8ab9cedd683d968b8e8f8a834fd"
+    },
+    "SolidExplorer-hyzor": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "044d077c2fb4647d6943eeb330ab4d0f19a715de"
+    },
+    "SonyMusic-bearinmindcat": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a0be6964325fe6e945de9fc3f71e2196a2c202ef"
+    },
+    "SoundCloud-hoodles": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c983cdbe2661821a13d5cef7f138588f8655facc"
+    },
+    "SoundCloud-kondratjev": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7bddb9611a4e4f62abfd30db853695757b00ed0a"
+    },
+    "Spotify-Spicetify": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "2559bcaa176eacc58fe37075f1d787a5b8584c18"
+    },
+    "Spotify-pablobaro": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4435e02424ff1549fa36a2767893b708a38375de"
+    },
+    "SwampAttack-byehi98": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "d734b5ce0985b64e8a3bebb2cf8ae643f0cb1621"
+    },
+    "SwampAttack2-byehi98": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "227f8652b088207c9ff3ecef0800d77e3e1e3671"
+    },
+    "MicrosoftSwiftKey-hooman": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8232b1a799f9a33ef80772c060263f7c379f3399"
+    },
+    "MicrosoftSwiftKey-murilosimao": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "fb070a59549f0a3a50dab0e0143f221b80d61144"
+    },
+    "SyncForReddit-RashKash103": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "b28b9e13204735ecfd253c5da66979b6ef7f5ab0"
+    },
+    "Tasker-kinoosaki": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "4301011e3baf9e1a00e4e6f1772ba7e3b2a2149b"
+    },
+    "TikTokLite-kurageno8156": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "ef3527d4245962130fbf38adba322bb2ad171628"
+    },
+    "TitaniumBrowser-dh6k": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "89d84c6f21557448c1f141846ad2c561660df602"
+    },
+    "TouchTheNotch-epxec": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "dc386abf3bda13c2e180c811bbf9d9c5e7b9db6c"
+    },
+    "Twitch-hooman": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "0c87369fefeaf8593f4ce82c37dd5e1477a6c95c"
+    },
+    "Twitch-Lurk": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "879325112e6fa152f1bb4313fff8f8568ebecb15"
+    },
+    "Twitch-ajstrick81-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "570612f98bf0b0fd3ef9212a0f45240e4b44c66c"
+    },
+    "Twitter-Piko": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7e12508e21f1ed279dc966afabba37cd9165c697"
+    },
+    "Twitter-Piko-MaterialYou": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e7f9d69c542b7a33f3256a0cb14fe7d6f657ed64"
+    },
+    "Twitter-Piko-NewX": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e99a07d1327c3073390684a966be9e47fc7cad43"
+    },
+    "UnifiedRemote-mwbra130": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "d5ecc64c7fb7444ca1d3f0a07142f711218ab51d"
+    },
+    "Waze-bearinmindcat": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a3726359564850aeff995f1ad9651e5c603f25e8"
+    },
+    "WebVideoCast-mwbra130": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "6ebce281a6bc814aa95043b2355ea2b84b0c08ca"
+    },
+    "WhatsApp-MightyMich": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "56b2fd196e7f0d20479f8a20d14d59581c90ede5"
+    },
+    "XPloreFileManager-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e6a5fb7754fd0d0a3a454034ea750853fc38b3dd"
+    },
+    "XiaomiRecorder-bearinmindcat": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "06524e43ac5d47fc1d12c3e4ca148f83595e027e"
+    },
+    "XiaomiScreenRecorder-bearinmindcat": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "53cdb4ef798f49c926afb31f8f143e755ef6a4ce"
+    },
+    "Yuka-hxreborn": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "718c5f1432a8c103046be87f4874991c87fc05de"
+    },
+    "Zalo-zeldrisho": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "c1479276d70a50b3c331795f9eeaf4658b1d13c9"
+    },
+    "Zalo-zeldrisho-Clone": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7f75f2e0a276bde4f6479cf604f11085a0e95a56"
+    }
+  },
+  "beta": {
+    "BoostForReddit-wchill": {
+      "reason": "new",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "fb84b37d162c6bb011a91ee995d80482b0ef58e8"
+    },
+    "GoogleKeyboard-jasonwu1994": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "d51c1c93bb9e8ea28dde00a8ee40981112172d37"
+    },
+    "GoogleKeyboard-jasonwu1994-Clone": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "a97e08ad479d9543bdf148a8d564583614979a67"
+    },
+    "Nuvio-liongalahad-AndroidTV": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "86203de30ea136ca267d55fa82ed52a204c6aacb"
+    },
+    "Nuvio-liongalahad-AndroidTV-Clone": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "8a77e07ea8b2a207641c8335cdecc3e65f87e9cb"
+    },
+    "Twitter-Piko": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "7e12508e21f1ed279dc966afabba37cd9165c697"
+    },
+    "Twitter-Piko-MaterialYou": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e7f9d69c542b7a33f3256a0cb14fe7d6f657ed64"
+    },
+    "Twitter-Piko-NewX": {
+      "reason": "config",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 0,
+      "parked": false,
+      "cfg": "e99a07d1327c3073390684a966be9e47fc7cad43"
+    }
+  }
 }
