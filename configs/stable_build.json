@@ -238,7 +238,7 @@
     "brand": "ajstrick81",
     "variant": "Android TV",
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.netflix.ninja",
     "app-name": "Netflix",
     "apkmirror-dlurl": "https://www.apkmirror.com/apk/netflix-inc/netflix-android-tv",
@@ -423,7 +423,7 @@
   },
   "Flipkart-debakarr": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.flipkart.android",
     "app-name": "Flipkart",
     "brand": "debakarr",
@@ -570,7 +570,7 @@
   },
   "Facebook-HushFacebook": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.facebook.katana",
     "app-name": "Facebook",
     "patches-source": "SysAdminDoc/HushFacebook",
@@ -583,7 +583,7 @@
   },
   "Facebook-HushFacebook-MaterialYou": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.facebook.katana",
     "app-name": "Facebook",
     "patches-source": "SysAdminDoc/HushFacebook",
@@ -689,7 +689,7 @@
   },
   "GooglePhone-balu100": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.google.android.dialer",
     "app-name": "Google Phone",
     "build-mode": "both",
@@ -1144,7 +1144,7 @@
   },
   "Instagram-brosssh": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "brosssh/morphe-patches",
@@ -1155,7 +1155,7 @@
   },
   "Instagram-brosssh-Clone": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "variant": "Clone",
@@ -1168,7 +1168,7 @@
   },
   "Instagram-InstaFel": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -1180,7 +1180,7 @@
   },
   "Instagram-InstaFel-Clone": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "instafel/pc-rel",
@@ -1217,7 +1217,7 @@
   },
   "Instagram-HushGram": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1230,7 +1230,7 @@
   },
   "Instagram-HushGram-Clone": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.instagram.android",
     "app-name": "Instagram",
     "patches-source": "SysAdminDoc/HushGram",
@@ -1349,7 +1349,7 @@
   },
   "Messenger-DeVanced": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.facebook.orca",
     "app-name": "Messenger",
     "patches-source": "RookieEnough/De-Vanced",
@@ -1361,7 +1361,7 @@
   },
   "Messenger-rushiranpise": {
     "arch": "all",
-    "enabled": true,
+    "enabled": false,
     "pkg-name": "com.facebook.orca",
     "app-name": "Messenger",
     "patches-source": "rushiranpise/morphe-patches",
@@ -1523,7 +1523,7 @@
   },
   "Pinterest-browzomje": {
     "arch": "all",
-    "enabled": false,
+    "enabled": true,
     "pkg-name": "com.pinterest",
     "app-name": "Pinterest",
     "patches-source": "browzomje/browzomje-patches",
