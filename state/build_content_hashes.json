@@ -1313,6 +1313,26 @@
         "apk",
         "module"
       ]
+    },
+    "tiktok-hushfeed-v48.1.3-all": {
+      "hash": "bf04aa0b6ebec642f719272becd3d3d4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "youtube-music-lavinhoque33-v9.40.51-all": {
+      "hash": "b9a96c28947984b4801a224c099e442a",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "youtube-lavinhoque33-v21.39.525-all": {
+      "hash": "3e3d406afd5d05b7782998eaee389b0a",
+      "kinds": [
+        "apk",
+        "module"
+      ]
     }
   },
   "beta": {
