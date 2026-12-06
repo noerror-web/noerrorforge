@@ -1313,6 +1313,12 @@
         "apk",
         "module"
       ]
+    },
+    "pinterest-browzomje-v14.46.0-all": {
+      "hash": "37cfb160d7586dcc07df107e8667bd37",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {

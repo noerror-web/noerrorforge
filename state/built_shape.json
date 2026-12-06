@@ -685,6 +685,7 @@
     },
     "Netflix-ajstrick81-AndroidTV": {
       "arches": [
+        "all",
         "arm-v7a"
       ],
       "cfg": {
@@ -693,7 +694,7 @@
         "variant": "Android TV",
         "app-name": "Netflix",
         "pkg-name": "com.netflix.ninja",
-        "arch": "arm-v7a",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -817,6 +818,7 @@
     },
     "Instagram-brosssh": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -825,12 +827,13 @@
         "brand": "brosssh",
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Instagram-brosssh-Clone": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -841,12 +844,13 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'Clone'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Instagram-InstaFel": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -857,13 +861,14 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk",
         "dpi": "480dpi nodpi anydpi auto"
       }
     },
     "Instagram-InstaFel-Clone": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -875,7 +880,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "included-patches": "'unlock_developer_options' 'remove_snooze_warning' 'remove_ads' 'amoled_theme' 'instafel' 'clone'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk",
         "dpi": "480dpi nodpi anydpi auto"
       }
@@ -910,6 +915,7 @@
     },
     "Instagram-HushGram": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -920,12 +926,13 @@
         "pkg-name": "com.instagram.android",
         "excluded-patches": "'Install next to Instagram'",
         "inclusive-patches": "true",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Instagram-HushGram-Clone": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -936,7 +943,7 @@
         "app-name": "Instagram",
         "pkg-name": "com.instagram.android",
         "inclusive-patches": "true",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -1324,6 +1331,7 @@
     },
     "Facebook-HushFacebook": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1333,12 +1341,13 @@
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
         "included-patches": "'AMOLED black theme'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Facebook-HushFacebook-MaterialYou": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1349,7 +1358,7 @@
         "app-name": "Facebook",
         "pkg-name": "com.facebook.katana",
         "included-patches": "'Material You theme'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -1873,6 +1882,7 @@
     },
     "Messenger-DeVanced": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1881,12 +1891,13 @@
         "brand": "DeVanced",
         "app-name": "Messenger",
         "pkg-name": "com.facebook.orca",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
     "Messenger-rushiranpise": {
       "arches": [
+        "all",
         "arm-v7a",
         "arm64-v8a"
       ],
@@ -1896,7 +1907,7 @@
         "app-name": "Messenger",
         "pkg-name": "com.facebook.orca",
         "excluded-patches": "'Remove Meta AI' 'Hide inbox stories and notes tray' 'Hide inbox subtabs' 'Hide Facebook buttons'",
-        "arch": "both",
+        "arch": "all",
         "build-mode": "apk"
       }
     },
@@ -2851,6 +2862,34 @@
         "arch": "all",
         "build-mode": "apk",
         "version": "new"
+      }
+    },
+    "Flipkart-debakarr": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "debakarr/morphe-patches",
+        "brand": "debakarr",
+        "app-name": "Flipkart",
+        "pkg-name": "com.flipkart.android",
+        "included-patches": "'Sort by number of ratings'",
+        "excluded-patches": "'Install alongside original'",
+        "arch": "all",
+        "build-mode": "apk"
+      }
+    },
+    "GooglePhone-balu100": {
+      "arches": [
+        "all"
+      ],
+      "cfg": {
+        "patches-source": "balu100/GoogleDialerEnableCallRecording",
+        "brand": "balu100",
+        "app-name": "Google Phone",
+        "pkg-name": "com.google.android.dialer",
+        "arch": "all",
+        "build-mode": "both"
       }
     }
   },
