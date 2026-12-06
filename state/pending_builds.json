@@ -5,22 +5,32 @@
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
       "cfg": "65f03b6d4f9ac9bfec1b391fbca31e60e21b7c09",
-      "run": 47674923552,
-      "ts": "2026-12-06T18:54:43Z"
+      "run": 47700858235,
+      "ts": "2026-12-06T22:50:35Z"
     },
     "RikardoNemlopot-Smart123s": {
       "reason": "retry",
       "arches": [
         "arm64-v8a"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "parked": false,
       "cfg": "8f63c9a137f3bb86213bf5640b9690ccbee6d972",
-      "run": 47674923552,
-      "ts": "2026-12-06T18:54:43Z"
+      "run": 47700858235,
+      "ts": "2026-12-06T22:50:35Z"
+    },
+    "ProjectivyLauncher-hyzor-AndroidTV": {
+      "reason": "retry",
+      "arches": [
+        "arm64-v8a"
+      ],
+      "attempts": 1,
+      "parked": false,
+      "run": 47700858235,
+      "ts": "2026-12-06T22:50:35Z"
     }
   },
   "beta": {}
