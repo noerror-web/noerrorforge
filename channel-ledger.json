@@ -1,542 +1,557 @@
 {
- "release/accuweather-rushiranpise-v21.1.15-3-rc-arm64-v8a.apk": {
-  "size": 18974854
- },
- "release/adobe-acrobat-hooman-v26.7.1.47181-arm64-v8a.apk": {
-  "size": 154401448
- },
- "release/adobe-scan-rushiranpise-v26.08.01-arm64-v8a.apk": {
-  "size": 171146762
- },
- "release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
-  "size": 126965632
- },
- "release/amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
-  "size": 147724000
- },
- "release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
-  "size": 119291734
- },
- "release/amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
-  "size": 139378366
- },
- "release/at4k-launcher-hooman-android-tv-v0.99-all.apk": {
-  "size": 3192389
- },
- "release/atvtools-hxreborn-v1.3.2-arm64-v8a.apk": {
-  "size": 22995801
- },
- "release/automate-bholeykabhakt-module-v1.54.0-play-arm64-v8a.zip": {
-  "size": 14912025
- },
- "release/automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk": {
-  "size": 8926701
- },
- "release/autosync-bholeykabhakt-v7.8.3-arm64-v8a.apk": {
-  "size": 41940012
- },
- "release/backdrops-bholeykabhakt-v6.6-arm64-v8a.apk": {
-  "size": 28252349
- },
- "release/battery-guru-hooman-v2.5.0.6-arm64-v8a.apk": {
-  "size": 11641729
- },
- "release/beta-maniac-rushiranpise-v0.11.0-arm64-v8a.apk": {
-  "size": 5514667
- },
- "release/bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm64-v8a.apk": {
-  "size": 7653177
- },
- "release/brave-browser-dh6k-beta-v1.102.61-arm64-v8a.apk": {
-  "size": 375310190
- },
- "release/brave-browser-dh6k-nightly-v1.103.5-arm64-v8a.apk": {
-  "size": 376187345
- },
- "release/brave-browser-heval99-v1.100.59-arm64-v8a.apk": {
-  "size": 359596232
- },
- "release/calm-rushiranpise-v6.102-arm-v7a.apk": {
-  "size": 81857203
- },
- "release/calm-rushiranpise-v6.102-arm64-v8a.apk": {
-  "size": 83188324
- },
- "release/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk": {
-  "size": 212893213
- },
- "release/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
-  "size": 221885423
- },
- "release/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk": {
-  "size": 131407655
- },
- "release/citymapper-rushiranpise-v11.60-arm64-v8a.apk": {
-  "size": 42938064
- },
- "release/cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a.apk": {
-  "size": 48023027
- },
- "release/cricbuzz-paresh-v16.02.05-arm64-v8a.apk": {
-  "size": 34985881
- },
- "release/discord-rain-v356.11-Stable-arm64-v8a.apk": {
-  "size": 280049093
- },
- "release/discord-revenge-v356.11-Stable-arm64-v8a.apk": {
-  "size": 280282570
- },
- "release/discord-venus-v351.11-Stable-all.apk": {
-  "size": 260595732
- },
- "release/disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
-  "size": 44991228
- },
- "release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
-  "size": 59172661
- },
- "release/eyecon-paresh-v4.2026.04.05.1300-arm64-v8a.apk": {
-  "size": 60040991
- },
- "release/facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
-  "size": 131563549
- },
- "release/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk": {
-  "size": 306689670
- },
- "release/facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
-  "size": 135879199
- },
- "release/facebook-hushfacebook-material-you-v588.0.0.42.55-arm64-v8a.apk": {
-  "size": 350685564
- },
- "release/facebook-hushfacebook-v588.0.0.42.55-arm64-v8a.apk": {
-  "size": 349962270
- },
- "release/fing-paresh-v12.12.0-arm64-v8a.apk": {
-  "size": 38203866
- },
- "release/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
-  "size": 132318879
- },
- "release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
-  "size": 97248987
- },
- "release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
-  "size": 109149623
- },
- "release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
-  "size": 97002338
- },
- "release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
-  "size": 108902974
- },
- "release/google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
-  "size": 97183451
- },
- "release/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
-  "size": 109100471
- },
- "release/google-photos-akashsriram-module-v8.3.0.1032258758-arm64-v8a.zip": {
-  "size": 259219024
- },
- "release/google-photos-akashsriram-module-v8.3.0.1034681970-arm64-v8a.zip": {
-  "size": 259266671
- },
- "release/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk": {
-  "size": 133983443
- },
- "release/google-photos-akashsriram-unclone-v8.2.1.1030301731-arm64-v8a.apk": {
-  "size": 133711186
- },
- "release/google-photos-akashsriram-v8.3.0.1032258758-arm-v7a.apk": {
-  "size": 129487970
- },
- "release/google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
-  "size": 133301324
- },
- "release/google-photos-akashsriram-v8.3.0.1034681970-arm-v7a.apk": {
-  "size": 129557602
- },
- "release/google-photos-akashsriram-v8.3.0.1034681970-arm64-v8a.apk": {
-  "size": 133370956
- },
- "release/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
-  "size": 266043675
- },
- "release/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk": {
-  "size": 127073410
- },
- "release/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk": {
-  "size": 131542128
- },
- "release/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk": {
-  "size": 91007695
- },
- "release/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk": {
-  "size": 95349431
- },
- "release/google-recorder-devanced-module-v4.2.20261001.1019894446-arm64-v8a.zip": {
-  "size": 97355196
- },
- "release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
-  "size": 52471236
- },
- "release/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk": {
-  "size": 88341502
- },
- "release/inshorts-bholeykabhakt-v6.13.04-arm64-v8a.apk": {
-  "size": 42584572
- },
- "release/inshot-hooman-v2.214.1539-arm-v7a.apk": {
-  "size": 89903340
- },
- "release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
-  "size": 89903340
- },
- "release/instagram-aunali321-v457.0.0.55.73-arm64-v8a.apk": {
-  "size": 190434852
- },
- "release/instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a.apk": {
-  "size": 146426502
- },
- "release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
-  "size": 142740102
- },
- "release/instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a.apk": {
-  "size": 185739404
- },
- "release/instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
-  "size": 185616524
- },
- "release/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk": {
-  "size": 175593181
- },
- "release/instagram-instafel-v457.0.0.55.73-arm64-v8a.apk": {
-  "size": 175621853
- },
- "release/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
-  "size": 170220172
- },
- "release/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
-  "size": 201536274
- },
- "release/instagram-piko-module-v452.1.0.53.64-arm64-v8a.zip": {
-  "size": 299818926
- },
- "release/instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip": {
-  "size": 343617006
- },
- "release/instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
-  "size": 169675404
- },
- "release/instagram-piko-v456.0.0.53.78-arm64-v8a.apk": {
-  "size": 201044695
- },
- "release/lumina-wallpapers-paresh-v1.0.2.4-arm64-v8a.apk": {
-  "size": 10671015
- },
- "release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
-  "size": 101591672
- },
- "release/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk": {
-  "size": 107445517
- },
- "release/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
-  "size": 93121760
- },
- "release/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
-  "size": 90921835
- },
- "release/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
-  "size": 70427243
- },
- "release/money-manager-hooman-v4.11.1GF-arm64-v8a.apk": {
-  "size": 25585057
- },
- "release/netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a.apk": {
-  "size": 108735154
- },
- "release/ninja-vpn-rushiranpise-v1.4.7-arm64-v8a.apk": {
-  "size": 40360983
- },
- "release/nova-launcher-hyzor-module-v90200-arm-v7a.zip": {
-  "size": 64958186
- },
- "release/nova-launcher-hyzor-module-v90200-arm64-v8a.zip": {
-  "size": 65089340
- },
- "release/nova-launcher-springfurst-module-v89700-arm-v7a.zip": {
-  "size": 55446494
- },
- "release/nova-launcher-springfurst-module-v89700-arm64-v8a.zip": {
-  "size": 55576025
- },
- "release/peacock-ajstrick81-android-tv-v7.10.102-all.apk": {
-  "size": 9252816
- },
- "release/photomath-devanced-v8.48.0-arm64-v8a.apk": {
-  "size": 15303169
- },
- "release/pinterest-binarymend-v14.11.0-arm-v7a.apk": {
-  "size": 71590603
- },
- "release/pinterest-binarymend-v14.11.0-arm64-v8a.apk": {
-  "size": 73384623
- },
- "release/pinterest-browzomje-v14.46.0-arm-v7a.apk": {
-  "size": 86986806
- },
- "release/pinterest-browzomje-v14.46.0-arm64-v8a.apk": {
-  "size": 79320145
- },
- "release/pinterest-hushpinterest-v14.45.0-arm64-v8a.apk": {
-  "size": 81906465
- },
- "release/plus-messenger-paresh-v12.9.2.0-arm-v7a.apk": {
-  "size": 68569936
- },
- "release/plus-messenger-paresh-v12.9.2.0-arm64-v8a.apk": {
-  "size": 69278540
- },
- "release/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk": {
-  "size": 34842242
- },
- "release/pocket-casts-rushiranpise-v8.16-arm64-v8a.apk": {
-  "size": 35049967
- },
- "release/pocket-whip-hxreborn-v2.3-arm-v7a.apk": {
-  "size": 66046643
- },
- "release/pocket-whip-hxreborn-v2.3-arm64-v8a.apk": {
-  "size": 66046639
- },
- "release/proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
-  "size": 53348737
- },
- "release/proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
-  "size": 70007153
- },
- "release/proton-mail-satanmerde-v7.12.4-arm-v7a.apk": {
-  "size": 52076210
- },
- "release/proton-mail-satanmerde-v7.12.4-arm64-v8a.apk": {
-  "size": 68685474
- },
- "release/proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
-  "size": 55018857
- },
- "release/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
-  "size": 62526807
- },
- "release/rar-rushiranpise-v7.23.build134-arm64-v8a.apk": {
-  "size": 4353874
- },
- "release/reddit-adobo-v2026.47.0-arm-v7a.apk": {
-  "size": 92251276
- },
- "release/reddit-adobo-v2026.47.0-arm64-v8a.apk": {
-  "size": 91752672
- },
- "release/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip": {
-  "size": 137807738
- },
- "release/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
-  "size": 89905828
- },
- "release/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
-  "size": 94570446
- },
- "release/reddit-morphe-module-v2026.40.0-arm64-v8a.zip": {
-  "size": 141801561
- },
- "release/reddit-morphe-v2026.40.0-arm-v7a.apk": {
-  "size": 90160618
- },
- "release/reddit-morphe-v2026.40.0-arm64-v8a.apk": {
-  "size": 92470754
- },
- "release/send-files-to-tv-rushiranpise-v1.4.22-arm64-v8a.apk": {
-  "size": 11572978
- },
- "release/showly-hxreborn-v3.72.0-arm64-v8a.apk": {
-  "size": 7709946
- },
- "release/speedtest-bholeykabhakt-v7.1.4-arm64-v8a.apk": {
-  "size": 29798924
- },
- "release/strava-devanced-v477.14-arm64-v8a.apk": {
-  "size": 144976861
- },
- "release/telegram-aunali321-foss-v13.4.2-arm64-v8a.apk": {
-  "size": 46813663
- },
- "release/telegram-aunali321-google-play-v13.4.4-arm64-v8a.apk": {
-  "size": 45648774
- },
- "release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
-  "size": 50908006
- },
- "release/telegram-hushtelegram-google-play-v13.3.1-arm-v7a.apk": {
-  "size": 50423554
- },
- "release/telegram-hushtelegram-google-play-v13.3.1-arm64-v8a.apk": {
-  "size": 51701498
- },
- "release/telegram-paresh-foss-v12.9.2-arm-v7a.apk": {
-  "size": 51858310
- },
- "release/telegram-paresh-foss-v12.9.2-arm64-v8a.apk": {
-  "size": 52566914
- },
- "release/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
-  "size": 60999233
- },
- "release/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
-  "size": 64063037
- },
- "release/terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
-  "size": 170428705
- },
- "release/termius-rushiranpise-v7.11.2-arm64-v8a.apk": {
-  "size": 45777343
- },
- "release/the-weather-channel-rushiranpise-v16.26.0-arm-v7a.apk": {
-  "size": 77268545
- },
- "release/the-weather-channel-rushiranpise-v16.26.0-arm64-v8a.apk": {
-  "size": 79234603
- },
- "release/threads-chiggi-clone-v434.0.0.41.74-arm64-v8a.apk": {
-  "size": 132528325
- },
- "release/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk": {
-  "size": 132528325
- },
- "release/threads-hushthreads-v455.0.0.55.72-arm64-v8a.apk": {
-  "size": 174678320
- },
- "release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
-  "size": 54564826
- },
- "release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
-  "size": 54769614
- },
- "release/tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
-  "size": 367510554
- },
- "release/tiktok-hxreborn-v46.2.3-arm64-v8a.apk": {
-  "size": 422912087
- },
- "release/tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
-  "size": 378863381
- },
- "release/todoist-hooman-v12190-arm64-v8a.apk": {
-  "size": 32216483
- },
- "release/truecaller-bufferk-module-v26.10.6-arm64-v8a.zip": {
-  "size": 180074014
- },
- "release/truecaller-bufferk-v26.10.6-arm-v7a.apk": {
-  "size": 114161295
- },
- "release/truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
-  "size": 122193529
- },
- "release/truecaller-heval99-module-v26.46.7-arm64-v8a.zip": {
-  "size": 173797847
- },
- "release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
-  "size": 106074998
- },
- "release/truecaller-heval99-v26.46.7-arm64-v8a.apk": {
-  "size": 107778908
- },
- "release/truecaller-paresh-module-v26.10.6-arm64-v8a.zip": {
-  "size": 180123869
- },
- "release/truecaller-paresh-v26.10.6-arm-v7a.apk": {
-  "size": 114210447
- },
- "release/truecaller-paresh-v26.10.6-arm64-v8a.apk": {
-  "size": 122242681
- },
- "release/tubi-ajstrick81-android-tv-v10.40.5000-all.apk": {
-  "size": 63236559
- },
- "release/tumblr-hooman-v45.8.0.110-arm64-v8a.apk": {
-  "size": 42996810
- },
- "release/viber-devanced-v26.1.2.0-arm-v7a.apk": {
-  "size": 117768230
- },
- "release/viber-devanced-v26.1.2.0-arm64-v8a.apk": {
-  "size": 123629516
- },
- "release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
-  "size": 51012252
- },
- "release/vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk": {
-  "size": 26094253
- },
- "release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
-  "size": 57774116
- },
- "release/youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
-  "size": 167817931
- },
- "release/youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
-  "size": 153310758
- },
- "release/youtube-morphe-experimental-module-v21.47.483-arm64-v8a.zip": {
-  "size": 174538499
- },
- "release/youtube-morphe-experimental-v21.47.483-arm64-v8a.apk": {
-  "size": 154243938
- },
- "release/youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
-  "size": 272566268
- },
- "release/youtube-morphe-v21.35.448-arm-v7a.apk": {
-  "size": 123045324
- },
- "release/youtube-morphe-v21.35.448-arm64-v8a.apk": {
-  "size": 144754046
- },
- "release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
-  "size": 83357220
- },
- "release/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
-  "size": 93736379
- },
- "release/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
-  "size": 68216224
- },
- "release/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
-  "size": 87456328
- },
- "release/youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
-  "size": 84124274
- },
- "release/youtube-music-morphe-experimental-module-v9.47.52-arm64-v8a.zip": {
-  "size": 90395255
- },
- "release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
-  "size": 66601352
- },
- "release/youtube-music-morphe-experimental-v9.47.52-arm64-v8a.apk": {
-  "size": 79630680
- },
- "release/youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
-  "size": 79622583
- },
- "release/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
-  "size": 89977647
- },
- "release/youtube-music-morphe-v9.35.54-arm-v7a.apk": {
-  "size": 63963655
- },
- "release/youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
-  "size": 82122419
- }
+"release/accuweather-rushiranpise-v21.1.15-3-rc-arm64-v8a.apk": {
+"size": 18974854
+},
+"release/adobe-acrobat-hooman-v26.7.1.47181-arm64-v8a.apk": {
+"size": 154401448
+},
+"release/adobe-scan-rushiranpise-v26.08.01-arm64-v8a.apk": {
+"size": 171146762
+},
+"release/amazon-india-rushiranpise-v32.19.0.300-arm-v7a.apk": {
+"size": 126965632
+},
+"release/amazon-india-rushiranpise-v32.19.0.300-arm64-v8a.apk": {
+"size": 147724000
+},
+"release/amazon-shopping-rushiranpise-v32.19.0.100-arm-v7a.apk": {
+"size": 119291734
+},
+"release/amazon-shopping-rushiranpise-v32.19.0.100-arm64-v8a.apk": {
+"size": 139378366
+},
+"release/at4k-launcher-hooman-android-tv-v0.99-all.apk": {
+"size": 3192389
+},
+"release/atvtools-hxreborn-v1.3.2-arm64-v8a.apk": {
+"size": 22995801
+},
+"release/automate-bholeykabhakt-module-v1.54.0-play-arm64-v8a.zip": {
+"size": 14912025
+},
+"release/automate-bholeykabhakt-v1.54.0-play-arm64-v8a.apk": {
+"size": 8926701
+},
+"release/autosync-bholeykabhakt-v7.8.3-arm64-v8a.apk": {
+"size": 41940012
+},
+"release/backdrops-bholeykabhakt-v6.6-arm64-v8a.apk": {
+"size": 28252349
+},
+"release/battery-guru-hooman-v2.5.0.6-arm64-v8a.apk": {
+"size": 11641729
+},
+"release/beta-maniac-rushiranpise-v0.11.0-arm64-v8a.apk": {
+"size": 5514667
+},
+"release/bluetooth-keyboard-mouse-rushiranpise-v6.23.1-arm64-v8a.apk": {
+"size": 7653177
+},
+"release/brave-browser-dh6k-beta-v1.102.61-arm64-v8a.apk": {
+"size": 375310190
+},
+"release/brave-browser-dh6k-nightly-v1.103.5-arm64-v8a.apk": {
+"size": 376187345
+},
+"release/brave-browser-heval99-v1.100.59-arm64-v8a.apk": {
+"size": 359596232
+},
+"release/calm-rushiranpise-v6.102-arm-v7a.apk": {
+"size": 81857203
+},
+"release/calm-rushiranpise-v6.102-arm64-v8a.apk": {
+"size": 83188324
+},
+"release/chess-com-hyzor-v4.10.27-googleplay-arm64-v8a.apk": {
+"size": 212893213
+},
+"release/chess-com-prathxm-v4.10.29-googleplay-arm64-v8a.apk": {
+"size": 221885423
+},
+"release/chess-com-quwis-v4.10.27-googleplay-arm64-v8a.apk": {
+"size": 131407655
+},
+"release/citymapper-rushiranpise-v11.60-arm64-v8a.apk": {
+"size": 42938064
+},
+"release/cloudflare-warp-rushiranpise-v6.38.11-arm64-v8a.apk": {
+"size": 48023027
+},
+"release/cricbuzz-paresh-v16.02.05-arm64-v8a.apk": {
+"size": 34985881
+},
+"release/discord-rain-v356.11-Stable-arm64-v8a.apk": {
+"size": 280049093
+},
+"release/discord-revenge-v356.11-Stable-arm64-v8a.apk": {
+"size": 280282570
+},
+"release/discord-venus-v351.11-Stable-all.apk": {
+"size": 260595732
+},
+"release/disney-ajstrick81-android-tv-v26.16.0+rc2-2026.09.08-all.apk": {
+"size": 44991228
+},
+"release/eyecon-paresh-v4.2026.04.05.1300-arm-v7a.apk": {
+"size": 59172661
+},
+"release/eyecon-paresh-v4.2026.04.05.1300-arm64-v8a.apk": {
+"size": 60040991
+},
+"release/facebook-andrewliang25-v577.0.0.50.72-arm64-v8a.apk": {
+"size": 131563549
+},
+"release/facebook-devanced-v580.0.0.51.74-arm64-v8a.apk": {
+"size": 306689670
+},
+"release/facebook-froggo-v573.0.0.37.74-arm64-v8a.apk": {
+"size": 135879199
+},
+"release/facebook-hushfacebook-material-you-v588.0.0.42.55-arm64-v8a.apk": {
+"size": 350685564
+},
+"release/facebook-hushfacebook-v588.0.0.42.55-arm64-v8a.apk": {
+"size": 349962270
+},
+"release/fing-paresh-v12.12.0-arm64-v8a.apk": {
+"size": 38203866
+},
+"release/google-maps-bearinmindcat-module-v26.44.06.1006895251-arm64-v8a.zip": {
+"size": 132318879
+},
+"release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm-v7a.apk": {
+"size": 97248987
+},
+"release/google-maps-bearinmindcat-ungoogled-microg-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 109149623
+},
+"release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm-v7a.apk": {
+"size": 97002338
+},
+"release/google-maps-bearinmindcat-ungoogled-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 108902974
+},
+"release/google-maps-bearinmindcat-v26.44.06.1006895251-arm-v7a.apk": {
+"size": 97183451
+},
+"release/google-maps-bearinmindcat-v26.44.06.1006895251-arm64-v8a.apk": {
+"size": 109100471
+},
+"release/google-photos-akashsriram-module-v8.3.0.1032258758-arm64-v8a.zip": {
+"size": 259219024
+},
+"release/google-photos-akashsriram-module-v8.3.0.1034681970-arm64-v8a.zip": {
+"size": 259266671
+},
+"release/google-photos-akashsriram-unclone-v8.0.0.1011730683-arm64-v8a.apk": {
+"size": 133983443
+},
+"release/google-photos-akashsriram-unclone-v8.2.1.1030301731-arm64-v8a.apk": {
+"size": 133711186
+},
+"release/google-photos-akashsriram-v8.3.0.1032258758-arm-v7a.apk": {
+"size": 129487970
+},
+"release/google-photos-akashsriram-v8.3.0.1032258758-arm64-v8a.apk": {
+"size": 133301324
+},
+"release/google-photos-akashsriram-v8.3.0.1034681970-arm-v7a.apk": {
+"size": 129557602
+},
+"release/google-photos-akashsriram-v8.3.0.1034681970-arm64-v8a.apk": {
+"size": 133370956
+},
+"release/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip": {
+"size": 266043675
+},
+"release/google-photos-devanced-v7.92.0.977185651-arm-v7a.apk": {
+"size": 127073410
+},
+"release/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk": {
+"size": 131542128
+},
+"release/google-photos-rushiranpise-v7.98.0.1001971222-arm-v7a.apk": {
+"size": 91007695
+},
+"release/google-photos-rushiranpise-v7.98.0.1001971222-arm64-v8a.apk": {
+"size": 95349431
+},
+"release/google-recorder-devanced-module-v4.2.20261001.1019894446-arm64-v8a.zip": {
+"size": 97355196
+},
+"release/google-recorder-devanced-v4.2.20261001.1019894446-arm64-v8a.apk": {
+"size": 52471236
+},
+"release/hbo-max-ajstrick81-android-tv-v7.9.0.61-all.apk": {
+"size": 88341502
+},
+"release/inshorts-bholeykabhakt-v6.13.04-arm64-v8a.apk": {
+"size": 42584572
+},
+"release/inshot-hooman-v2.214.1539-arm-v7a.apk": {
+"size": 89903340
+},
+"release/inshot-hooman-v2.214.1539-arm64-v8a.apk": {
+"size": 89903340
+},
+"release/instagram-aunali321-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 190434852
+},
+"release/instagram-brosssh-clone-v439.0.0.37.89-arm64-v8a.apk": {
+"size": 146426502
+},
+"release/instagram-brosssh-v439.0.0.37.89-arm64-v8a.apk": {
+"size": 142740102
+},
+"release/instagram-hushgram-clone-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 185739404
+},
+"release/instagram-hushgram-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 185616524
+},
+"release/instagram-instafel-clone-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 175593181
+},
+"release/instagram-instafel-v457.0.0.55.73-arm64-v8a.apk": {
+"size": 175621853
+},
+"release/instagram-piko-clone-v452.1.0.53.64-arm64-v8a.apk": {
+"size": 170220172
+},
+"release/instagram-piko-clone-v456.0.0.53.78-arm64-v8a.apk": {
+"size": 201536274
+},
+"release/instagram-piko-module-v452.1.0.53.64-arm64-v8a.zip": {
+"size": 299818926
+},
+"release/instagram-piko-module-v456.0.0.53.78-arm64-v8a.zip": {
+"size": 343617006
+},
+"release/instagram-piko-v452.1.0.53.64-arm64-v8a.apk": {
+"size": 169675404
+},
+"release/instagram-piko-v456.0.0.53.78-arm64-v8a.apk": {
+"size": 201044695
+},
+"release/lumina-wallpapers-paresh-v1.0.2.4-arm64-v8a.apk": {
+"size": 10671015
+},
+"release/messenger-devanced-v586.0.0.55.92-arm-v7a.apk": {
+"size": 101591672
+},
+"release/messenger-devanced-v586.0.0.55.92-arm64-v8a.apk": {
+"size": 107445517
+},
+"release/messenger-rushiranpise-v576.0.0.47.92-arm-v7a.apk": {
+"size": 93121760
+},
+"release/messenger-rushiranpise-v576.0.0.47.92-arm64-v8a.apk": {
+"size": 90921835
+},
+"release/microsoft-lens-devanced-v16.0.19628.20008-arm64-v8a.apk": {
+"size": 70427243
+},
+"release/money-manager-hooman-v4.11.1GF-arm64-v8a.apk": {
+"size": 25585057
+},
+"release/netflix-ajstrick81-android-tv-v13.0.1build25028-arm-v7a.apk": {
+"size": 108735154
+},
+"release/ninja-vpn-rushiranpise-v1.4.7-arm64-v8a.apk": {
+"size": 40360983
+},
+"release/nova-launcher-hyzor-module-v90200-arm-v7a.zip": {
+"size": 64958186
+},
+"release/nova-launcher-hyzor-module-v90200-arm64-v8a.zip": {
+"size": 65089340
+},
+"release/nova-launcher-springfurst-module-v89700-arm-v7a.zip": {
+"size": 55446494
+},
+"release/nova-launcher-springfurst-module-v89700-arm64-v8a.zip": {
+"size": 55576025
+},
+"release/peacock-ajstrick81-android-tv-v7.10.102-all.apk": {
+"size": 9252816
+},
+"release/photomath-devanced-v8.48.0-arm64-v8a.apk": {
+"size": 15303169
+},
+"release/pinterest-binarymend-v14.11.0-arm-v7a.apk": {
+"size": 71590603
+},
+"release/pinterest-binarymend-v14.11.0-arm64-v8a.apk": {
+"size": 73384623
+},
+"release/pinterest-browzomje-v14.46.0-arm-v7a.apk": {
+"size": 86986806
+},
+"release/pinterest-browzomje-v14.46.0-arm64-v8a.apk": {
+"size": 79320145
+},
+"release/pinterest-hushpinterest-v14.45.0-arm64-v8a.apk": {
+"size": 81906465
+},
+"release/pixiv-devanced-v6.202.1-arm64-v8a.apk": {
+"size": 32295553
+},
+"release/plus-messenger-paresh-v12.9.2.0-arm-v7a.apk": {
+"size": 68569936
+},
+"release/plus-messenger-paresh-v12.9.2.0-arm64-v8a.apk": {
+"size": 69278540
+},
+"release/plutotv-ajstrick81-android-tv-v5.66.0-leanback-all.apk": {
+"size": 34842242
+},
+"release/pocket-casts-rushiranpise-v8.16-arm64-v8a.apk": {
+"size": 35049967
+},
+"release/pocket-whip-hxreborn-v2.3-arm-v7a.apk": {
+"size": 66046643
+},
+"release/pocket-whip-hxreborn-v2.3-arm64-v8a.apk": {
+"size": 66046639
+},
+"release/proton-mail-hxreborn-v7.12.11-arm-v7a.apk": {
+"size": 53348737
+},
+"release/proton-mail-hxreborn-v7.12.11-arm64-v8a.apk": {
+"size": 70007153
+},
+"release/proton-mail-satanmerde-v7.12.4-arm-v7a.apk": {
+"size": 52076210
+},
+"release/proton-mail-satanmerde-v7.12.4-arm64-v8a.apk": {
+"size": 68685474
+},
+"release/proton-pass-hxreborn-v1.43.0-arm-v7a.apk": {
+"size": 55018857
+},
+"release/proton-pass-hxreborn-v1.43.0-arm64-v8a.apk": {
+"size": 62526807
+},
+"release/proton-vpn-hxreborn-v5.22.3.0-arm64-v8a.apk": {
+"size": 31038129
+},
+"release/rar-rushiranpise-v7.23.build134-arm64-v8a.apk": {
+"size": 4353874
+},
+"release/reddit-adobo-v2026.47.0-arm-v7a.apk": {
+"size": 92251276
+},
+"release/reddit-adobo-v2026.47.0-arm64-v8a.apk": {
+"size": 91752672
+},
+"release/reddit-morphe-experimental-module-v2026.49.0-arm64-v8a.zip": {
+"size": 137807738
+},
+"release/reddit-morphe-experimental-v2026.49.0-arm-v7a.apk": {
+"size": 89905828
+},
+"release/reddit-morphe-experimental-v2026.49.0-arm64-v8a.apk": {
+"size": 94570446
+},
+"release/reddit-morphe-module-v2026.40.0-arm64-v8a.zip": {
+"size": 141801561
+},
+"release/reddit-morphe-v2026.40.0-arm-v7a.apk": {
+"size": 90160618
+},
+"release/reddit-morphe-v2026.40.0-arm64-v8a.apk": {
+"size": 92470754
+},
+"release/send-files-to-tv-rushiranpise-v1.4.22-arm64-v8a.apk": {
+"size": 11572978
+},
+"release/showly-hxreborn-v3.72.0-arm64-v8a.apk": {
+"size": 7709946
+},
+"release/speedtest-bholeykabhakt-v7.1.4-arm64-v8a.apk": {
+"size": 29798924
+},
+"release/strava-devanced-v477.14-arm64-v8a.apk": {
+"size": 144976861
+},
+"release/telegram-aunali321-foss-v13.4.2-arm64-v8a.apk": {
+"size": 46813663
+},
+"release/telegram-aunali321-google-play-v13.4.4-arm64-v8a.apk": {
+"size": 45648774
+},
+"release/telegram-hushtelegram-foss-v13.3.1-arm64-v8a.apk": {
+"size": 50908006
+},
+"release/telegram-hushtelegram-google-play-v13.3.1-arm-v7a.apk": {
+"size": 50423554
+},
+"release/telegram-hushtelegram-google-play-v13.3.1-arm64-v8a.apk": {
+"size": 51701498
+},
+"release/telegram-paresh-foss-v12.9.2-arm-v7a.apk": {
+"size": 51858310
+},
+"release/telegram-paresh-foss-v12.9.2-arm64-v8a.apk": {
+"size": 52566914
+},
+"release/telegram-rushiranpise-google-play-v12.10.1-arm-v7a.apk": {
+"size": 60999233
+},
+"release/telegram-rushiranpise-google-play-v12.10.1-arm64-v8a.apk": {
+"size": 64063037
+},
+"release/terabox-hxreborn-v4.30.0-arm64-v8a.apk": {
+"size": 170428705
+},
+"release/termius-rushiranpise-v7.11.2-arm64-v8a.apk": {
+"size": 45777343
+},
+"release/the-weather-channel-rushiranpise-v16.26.0-arm-v7a.apk": {
+"size": 77268545
+},
+"release/the-weather-channel-rushiranpise-v16.26.0-arm64-v8a.apk": {
+"size": 79234603
+},
+"release/threads-chiggi-clone-v434.0.0.41.74-arm64-v8a.apk": {
+"size": 132528325
+},
+"release/threads-chiggi-v434.0.0.41.74-arm64-v8a.apk": {
+"size": 132528325
+},
+"release/threads-hushthreads-v455.0.0.55.72-arm64-v8a.apk": {
+"size": 174678320
+},
+"release/ticktick-paresh-v8.2.4.0-arm-v7a.apk": {
+"size": 54564826
+},
+"release/ticktick-paresh-v8.2.4.0-arm64-v8a.apk": {
+"size": 54769614
+},
+"release/tiktok-hushfeed-v48.0.4-arm64-v8a.apk": {
+"size": 367510554
+},
+"release/tiktok-hxreborn-v46.2.3-arm64-v8a.apk": {
+"size": 422912087
+},
+"release/tiktok-icysymmetra-v47.4.3-arm64-v8a.apk": {
+"size": 378863381
+},
+"release/todoist-hooman-v12190-arm64-v8a.apk": {
+"size": 32216483
+},
+"release/trakt-tv-hyzor-v3.31.0-arm64-v8a.apk": {
+"size": 32729341
+},
+"release/trakt-tv-imxeren-v3.19.0-arm64-v8a.apk": {
+"size": 12045972
+},
+"release/trakt-tv-proteus-v3.26.1-arm64-v8a.apk": {
+"size": 31018834
+},
+"release/truecaller-bufferk-module-v26.10.6-arm64-v8a.zip": {
+"size": 180074014
+},
+"release/truecaller-bufferk-v26.10.6-arm-v7a.apk": {
+"size": 114161295
+},
+"release/truecaller-bufferk-v26.10.6-arm64-v8a.apk": {
+"size": 122193529
+},
+"release/truecaller-heval99-module-v26.46.7-arm64-v8a.zip": {
+"size": 173797847
+},
+"release/truecaller-heval99-v26.46.7-arm-v7a.apk": {
+"size": 106074998
+},
+"release/truecaller-heval99-v26.46.7-arm64-v8a.apk": {
+"size": 107778908
+},
+"release/truecaller-paresh-module-v26.10.6-arm64-v8a.zip": {
+"size": 180123869
+},
+"release/truecaller-paresh-v26.10.6-arm-v7a.apk": {
+"size": 114210447
+},
+"release/truecaller-paresh-v26.10.6-arm64-v8a.apk": {
+"size": 122242681
+},
+"release/tubi-ajstrick81-android-tv-v10.40.5000-all.apk": {
+"size": 63236559
+},
+"release/tumblr-hooman-v45.8.0.110-arm64-v8a.apk": {
+"size": 42996810
+},
+"release/viber-devanced-v26.1.2.0-arm-v7a.apk": {
+"size": 117768230
+},
+"release/viber-devanced-v26.1.2.0-arm64-v8a.apk": {
+"size": 123629516
+},
+"release/vix-ajstrick81-android-tv-v4.52.0_tv-all.apk": {
+"size": 51012252
+},
+"release/vpnify-bholeykabhakt-v2.2.9-arm64-v8a.apk": {
+"size": 26094253
+},
+"release/windscribe-vpn-rushiranpise-v4.3.2360-all.apk": {
+"size": 57774116
+},
+"release/youtube-lavinhoque33-module-v21.39.525-arm64-v8a.zip": {
+"size": 167817931
+},
+"release/youtube-lavinhoque33-v21.39.525-arm64-v8a.apk": {
+"size": 153310758
+},
+"release/youtube-morphe-experimental-module-v21.47.483-arm64-v8a.zip": {
+"size": 174538499
+},
+"release/youtube-morphe-experimental-v21.47.483-arm64-v8a.apk": {
+"size": 154243938
+},
+"release/youtube-morphe-module-v21.35.448-arm64-v8a.zip": {
+"size": 272566268
+},
+"release/youtube-morphe-v21.35.448-arm-v7a.apk": {
+"size": 123045324
+},
+"release/youtube-morphe-v21.35.448-arm64-v8a.apk": {
+"size": 144754046
+},
+"release/youtube-music-lavinhoque33-module-v9.40.51-arm-v7a.zip": {
+"size": 83357220
+},
+"release/youtube-music-lavinhoque33-module-v9.40.51-arm64-v8a.zip": {
+"size": 93736379
+},
+"release/youtube-music-lavinhoque33-v9.40.51-arm-v7a.apk": {
+"size": 68216224
+},
+"release/youtube-music-lavinhoque33-v9.40.51-arm64-v8a.apk": {
+"size": 87456328
+},
+"release/youtube-music-morphe-experimental-module-v9.47.52-arm-v7a.zip": {
+"size": 84124274
+},
+"release/youtube-music-morphe-experimental-module-v9.47.52-arm64-v8a.zip": {
+"size": 90395255
+},
+"release/youtube-music-morphe-experimental-v9.47.52-arm-v7a.apk": {
+"size": 66601352
+},
+"release/youtube-music-morphe-experimental-v9.47.52-arm64-v8a.apk": {
+"size": 79630680
+},
+"release/youtube-music-morphe-module-v9.35.54-arm-v7a.zip": {
+"size": 79622583
+},
+"release/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip": {
+"size": 89977647
+},
+"release/youtube-music-morphe-v9.35.54-arm-v7a.apk": {
+"size": 63963655
+},
+"release/youtube-music-morphe-v9.35.54-arm64-v8a.apk": {
+"size": 82122419
+}
 }
