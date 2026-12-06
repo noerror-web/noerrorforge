@@ -1313,6 +1313,110 @@
         "apk",
         "module"
       ]
+    },
+    "acalendar-hxreborn-v2.9.6-all": {
+      "hash": "31679abcbc78d8fed02bf5e418e66faa",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "showly-hxreborn-v3.72.0-all": {
+      "hash": "a3f9c0981cda7ea9283375bbfc1b4512",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "aliexpress-hxreborn-v8.180.1-all": {
+      "hash": "4e62be7904235189292609d4841f1276",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "pocket-whip-hxreborn-v2.3-all": {
+      "hash": "f1533e0a973d8d3b33a06e8f7b5192a2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-pass-hxreborn-v1.43.0-all": {
+      "hash": "461e65b7461864f5cc2eb298ae5c7927",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "atvtools-hxreborn-v1.3.2-all": {
+      "hash": "1e23de5be37a6576176e004520693ec2",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-michii-v4.1.1261-all": {
+      "hash": "6dba487e2bbb47d10765921641539044",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "terabox-hxreborn-v4.30.0-all": {
+      "hash": "23bb08ab52ac9906e918f659399931ee",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-mail-hxreborn-v7.12.11-all": {
+      "hash": "36a758016172ea16ef83181733f4e97a",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "linkedin-lokesh-v4.1.1280-all": {
+      "hash": "3f16a27e294bde3029d1f84c0aa6acea",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "proton-vpn-hxreborn-v5.22.3.0-all": {
+      "hash": "04c674c2053d5089a4c1ea232b00c4da",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-foss-v13.4.4-all": {
+      "hash": "65d1715dedf7564e99499156561defa9",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "threads-hushthreads-v457.0.0.57.74-arm64-v8a": {
+      "hash": "8aa4f4e7068eca3007e50971c4513b51",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "telegram-hushtelegram-google-play-v13.4.4-all": {
+      "hash": "ddcb6002fc734faaffd223666c83afc4",
+      "kinds": [
+        "apk"
+      ]
+    },
+    "twitter-piko-v12.19.1-release.0-all": {
+      "hash": "6fa53df606850e37629d19f00ffc7d98",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-material-you-v12.19.1-release.0-all": {
+      "hash": "d1f3b0a893be0104de62c6b896dc1312",
+      "kinds": [
+        "apk",
+        "module"
+      ]
+    },
+    "twitter-piko-newx-v12.19.1-release.0-all": {
+      "hash": "6fa53df606850e37629d19f00ffc7d98",
+      "kinds": [
+        "apk"
+      ]
     }
   },
   "beta": {
