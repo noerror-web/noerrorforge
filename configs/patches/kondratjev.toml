@@ -3,7 +3,7 @@ brand = "kondratjev"
 arch = "arm64-v8a"
 
 [CalorieCounter-kondratjev]
-enabled = true
+enabled = false
 pkg-name = "com.fatsecret.android"
 app-name = "Calorie Counter"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/fatsecret/calorie-counter-by-fatsecret/"

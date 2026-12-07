@@ -10,7 +10,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/cloudflare/1-1-1-1-faster-safer
 uptodown-dlurl = "https://1-1-1-1.en.uptodown.com/android"
 
 [HolaVPN-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "org.hola.play"
 app-name = "Hola VPN"
 uptodown-dlurl = "https://holavpn.en.uptodown.com/android"
@@ -18,7 +18,7 @@ apkpure-dlurl = "https://apkpure.com/hola-free-vpn-proxy-unblocker/org.hola"
 apkcombo-dlurl = "https://apkcombo.com/hola-vpn-fast-free-vpn-proxy/org.hola.play"
 
 [NinjaVPN-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "app.ninjavpn.android"
 app-name = "Ninja VPN"
 patch-folder = "ninjvapn"
@@ -43,7 +43,7 @@ apkpure-dlurl = "https://apkpure.com/accuweather-weather-radar/com.accuweather.a
 apkcombo-dlurl = "https://apkcombo.com/accuweather/com.accuweather.android"
 
 [TheWeatherChannel-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "com.weather.Weather"
 app-name = "The Weather Channel"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/the-weather-channel/the-weather-channel-local-forecast-weather-maps"
@@ -52,14 +52,14 @@ apkpure-dlurl = "https://apkpure.com/the-weather-channel-radar/com.weather.Weath
 apkcombo-dlurl = "https://apkcombo.com/the-weather-channel/com.weather.Weather"
 
 [BetaManiac-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "it.mirko.beta"
 app-name = "Beta Maniac"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/mirko-dimartino/beta-maniac-life-of-a-beta-tester-2"
 uptodown-dlurl = "https://beta-maniac.en.uptodown.com/android"
 
 [PocketCasts-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "au.com.shiftyjelly.pocketcasts"
 app-name = "Pocket Casts"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/automattic-inc/pocket-casts"
@@ -76,7 +76,7 @@ apkpure-dlurl = "https://apkpure.com/rar-extractor-manager/com.rarlab.rar"
 apkcombo-dlurl = "https://apkcombo.com/rar/com.rarlab.rar"
 
 [AmazonIndia-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "in.amazon.mShop.android.shopping"
 app-name = "Amazon India"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/amazon-mobile-llc/amazon-india-shop-pay"
@@ -94,7 +94,7 @@ apkpure-dlurl = "https://apkpure.com/calm-sleep-meditate-relax/com.calm.android"
 apkcombo-dlurl = "https://apkcombo.com/calm/com.calm.android"
 
 [BluetoothKeyboardAndMouse-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "io.appground.blek"
 app-name = "Bluetooth Keyboard & Mouse"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/appground-io/bluetooth-keyboard-mouse-2"
@@ -103,7 +103,7 @@ apkpure-dlurl = "https://apkpure.com/bluetooth-keyboard-mouse/io.appground.blek"
 apkcombo-dlurl = "https://apkcombo.com/bluetooth-keyboard-mouse/io.appground.blek"
 
 [SendFilesToTV-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "com.yablio.sendfilestotv"
 app-name = "Send Files to TV"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/yablio/send-files-to-tv/"
@@ -112,7 +112,7 @@ apkpure-dlurl = "https://apkpure.com/send-files-to-tv-app/com.yablio.sendfilesto
 apkcombo-dlurl = "https://apkcombo.com/send-files-to-tv/com.yablio.sendfilestotv"
 
 [AdobeScan-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "com.adobe.scan.android"
 app-name = "Adobe Scan"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/adobe-scan-pdf-scanner-ocr"
@@ -120,7 +120,7 @@ uptodown-dlurl = "https://adobe-scan.en.uptodown.com/android"
 apkcombo-dlurl = "https://apkcombo.com/adobe-scan/com.adobe.scan.android"
 
 [Citymapper-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "com.citymapper.app.release"
 app-name = "Citymapper"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/citymapper-limited/citymapper"
@@ -138,7 +138,7 @@ apkpure-dlurl = "https://apkpure.com/amazon-shopping/com.amazon.mShop.android.sh
 apkcombo-dlurl = "https://apkcombo.com/amazon-shopping/com.amazon.mShop.android.shopping"
 
 [Termius-rushiranpise]
-enabled = true
+enabled = false
 pkg-name = "com.server.auditor.ssh.client"
 app-name = "Termius"
 patch-folder = "serverauditor"

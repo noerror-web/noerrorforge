@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [FolderSync-hooman]
-enabled = true
+enabled = false
 pkg-name = "dk.tacit.android.foldersync.lite"
 app-name = "FolderSync"
 brand = "hooman"
@@ -12,7 +12,7 @@ apkpure-dlurl = "https://apkpure.com/foldersync/dk.tacit.android.foldersync.lite
 apkcombo-dlurl = "https://apkcombo.com/foldersync/dk.tacit.android.foldersync.lite"
 
 [FolderSync-hyzor]
-enabled = true
+enabled = false
 pkg-name = "dk.tacit.android.foldersync.lite"
 app-name = "FolderSync"
 brand = "hyzor"

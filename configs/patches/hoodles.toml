@@ -3,7 +3,7 @@ brand = "hoodles"
 arch = "arm64-v8a"
 
 [WPSOffice-hoodles]
-enabled = true
+enabled = false
 pkg-name = "cn.wps.moffice_eng"
 app-name = "WPS Office"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/wps-software-pte-ltd/wps-office-pdf"
@@ -12,7 +12,7 @@ apkpure-dlurl = "https://apkpure.com/wps-office-pdf-word-excel-ppt/cn.wps.moffic
 apkcombo-dlurl = "https://apkcombo.com/wps-office/cn.wps.moffice_eng"
 
 [Wallcraft-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.wallpaperscraft.wallpaper"
 app-name = "Wallcraft"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/nebuchadnezzar-doo/wallpapers-hd-4k-backgrounds"
@@ -21,7 +21,7 @@ apkpure-dlurl = "https://apkpure.com/wallpaper-4k-hd-%E2%80%93-wallcraft/com.wal
 apkcombo-dlurl = "https://apkcombo.com/wallpaper-4k-hd-wallcraft/com.wallpaperscraft.wallpaper"
 
 [IconPacker-hoodles]
-enabled = true
+enabled = false
 pkg-name = "cn.ommiao.iconpacker"
 app-name = "Icon Packer"
 apkpure-dlurl = "https://apkpure.com/icon-packer/cn.ommiao.iconpacker"
@@ -29,7 +29,7 @@ apkcombo-dlurl = "https://apkcombo.com/icon-packer/cn.ommiao.iconpacker"
 archive-dlurl = "https://archive.org/download/geologically/apks/cn.ommiao.iconpacker"
 
 [PodcastAddict-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.bambuna.podcastaddict"
 app-name = "Podcast Addict"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/xavier-guillemane/podcast-addict"
@@ -39,7 +39,7 @@ apkcombo-dlurl = "https://apkcombo.com/podcast-addict-podcast-player/com.bambuna
 archive-dlurl = "https://archive.org/download/geologically/apks/com.bambuna.podcastaddict"
 
 [SmartLauncher6-hoodles]
-enabled = true
+enabled = false
 pkg-name = "ginlemon.flowerfree"
 app-name = "Smart Launcher 6"
 patch-folder = "smartlauncher"
@@ -51,7 +51,7 @@ apkcombo-dlurl = "https://apkcombo.com/smart-launcher-6-%E2%80%A7-home-screen/gi
 archive-dlurl = "https://archive.org/download/geologically/apks/ginlemon.flowerfree"
 
 [MerriamWebsterDictionary-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.merriamwebster"
 app-name = "Merriam Webster Dictionary"
 patch-folder = "webster"
@@ -62,7 +62,7 @@ uptodown-dlurl = "https://merriam-webster-dictionary.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.merriamwebster"
 
 [Pandora-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.pandora.android"
 app-name = "Pandora"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/pandora/pandora-music-podcasts"
@@ -70,7 +70,7 @@ apkcombo-dlurl = "https://apkcombo.com/pandora/com.pandora.android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.pandora.android"
 
 [XRecorder-hoodles]
-enabled = true
+enabled = false
 pkg-name = "videoeditor.videorecorder.screenrecorder"
 app-name = "XRecorder"
 build-mode = "both"
@@ -80,7 +80,7 @@ apkcombo-dlurl = "https://apkcombo.com/xrecorder/videoeditor.videorecorder.scree
 uptodown-dlurl = "https://videoeditor-videorecorder-screenrecorder.en.uptodown.com/android"
 
 [Ventusky-hoodles]
-enabled = true
+enabled = false
 pkg-name = "cz.ackee.ventusky"
 app-name = "Ventusky"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/ventusky/ventusky-weather-maps-radar"
@@ -90,7 +90,7 @@ apkcombo-dlurl = "https://apkcombo.com/ventusky/cz.ackee.ventusky"
 archive-dlurl = "https://archive.org/download/geologically/apks/cz.ackee.ventusky"
 
 [CamScanner-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.intsig.camscanner"
 app-name = "CamScanner"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/intsig-pte/camscanner-phone-pdf-creator"
@@ -99,7 +99,7 @@ apkpure-dlurl = "https://apkpure.com/camscanner-scanner-pdf-maker/com.intsig.cam
 apkcombo-dlurl = "https://apkcombo.com/camscanner/com.intsig.camscanner"
 
 [GitHub-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.github.android"
 app-name = "GitHub"
 included-patches = "'AMOLED dark theme'"
@@ -107,7 +107,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/github/github-2"
 uptodown-dlurl = "https://github-android.en.uptodown.com/android"
 
 [HelloChinese-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.hellochinese"
 app-name = "HelloChinese"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/hellochinese-learn-chinese-mandarin/hellochinese-learn-chinese"
@@ -123,14 +123,14 @@ apkpure-dlurl = "https://apkpure.com/prime-video-android-tv/com.amazon.amazonvid
 apkcombo-dlurl = "https://apkcombo.com/prime-video/com.amazon.avod.thirdpartyclient"
 
 [Goodreads-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.goodreads"
 app-name = "Goodreads"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/goodreads/goodreads"
 uptodown-dlurl = "https://goodreads.en.uptodown.com/android"
 
 [AdobeLightroom-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.adobe.lrmobile"
 app-name = "Adobe Lightroom"
 patch-folder = "lightroom"
@@ -139,7 +139,7 @@ uptodown-dlurl = "https://adobe-lightroom-mobile.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/geologically/apks/com.adobe.lrmobile"
 
 [Xodo-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.xodo.pdf.reader"
 app-name = "Xodo"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/apryse-software-inc/xodo-pdf-reader-editor"
@@ -148,7 +148,7 @@ apkpure-dlurl = "https://apkpure.com/xodo-pdf-reader-editor/com.xodo.pdf.reader"
 apkcombo-dlurl = "https://apkcombo.com/pdf-reader-editor-xodo/com.xodo.pdf.reader"
 
 [MyExpenses-hoodles]
-enabled = true
+enabled = false
 pkg-name = "org.totschnig.myexpenses"
 app-name = "My Expenses"
 fdroid-dlurl = "https://f-droid.org/en/packages/org.totschnig.myexpenses/"

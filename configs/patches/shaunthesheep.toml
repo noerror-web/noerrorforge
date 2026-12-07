@@ -3,7 +3,7 @@ brand = "ShaunTheSheep"
 arch = "arm64-v8a"
 
 [KineStop-ShaunTheSheep]
-enabled = true
+enabled = false
 pkg-name = "com.urbandroid.kinestop"
 app-name = "KineStop"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/urbandroid-team/kinestop-car-sickness-aid"

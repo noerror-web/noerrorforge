@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [SonyMusic-bearinmindcat]
-enabled = true
+enabled = false
 pkg-name = "com.sonyericsson.music"
 app-name = "Sony Music"
 brand = "bearinmindcat"

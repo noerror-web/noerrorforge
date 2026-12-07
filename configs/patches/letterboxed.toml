@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Letterboxd-mvaishak]
-enabled = true
+enabled = false
 pkg-name = "com.letterboxd.letterboxd"
 app-name = "Letterboxd"
 brand = "mvaishak"
@@ -13,7 +13,7 @@ apkpure-dlurl = "https://apkpure.com/letterboxd/com.letterboxd.letterboxd"
 apkcombo-dlurl = "https://apkcombo.com/letterboxd/com.letterboxd.letterboxd"
 
 [Letterboxd-mvaishak-MaterialYou]
-enabled = true
+enabled = false
 pkg-name = "com.letterboxd.letterboxd"
 app-name = "Letterboxd"
 brand = "mvaishak"

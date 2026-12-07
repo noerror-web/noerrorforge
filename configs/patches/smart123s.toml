@@ -3,7 +3,7 @@ brand = "Smart123s"
 arch = "arm64-v8a"
 
 [RikardoNemlopot-Smart123s]
-enabled = true
+enabled = false
 pkg-name = "ricardonemlopot.nemlopot"
 app-name = "Rikardo Nemlopot"
 apkpure-dlurl = "https://apkpure.com/ricardo-nem-lopot/ricardonemlopot.nemlopot"

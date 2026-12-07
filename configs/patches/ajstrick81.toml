@@ -4,7 +4,7 @@ variant = "Android TV"
 arch = "arm64-v8a"
 
 [DisneyPlus-ajstrick81-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.disney.disneyplus"
 app-name = "Disney+"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/disney/disney-android-tv"
@@ -38,7 +38,7 @@ apkpure-dlurl = "https://apkpure.com/hbo-max-stream-tv-movies/com.wbd.stream"
 apkcombo-dlurl = "https://apkcombo.com/hbo-max-stream-movies-tv/com.wbd.hbomax"
 
 [Peacock-ajstrick81-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.peacocktv.peacockandroid"
 app-name = "Peacock"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/peacock-tv-llc/peacock-tv-android-tv"
@@ -46,7 +46,7 @@ apkpure-dlurl = "https://apkpure.com/peacock-tv-stream-tv-movies/com.peacocktv.p
 apkcombo-dlurl = "https://apkcombo.com/peacock-tv/com.peacocktv.peacockandroid"
 
 [Tubi-ajstrick81-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.tubitv"
 app-name = "Tubi"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/tubi-tv/tubi-free-movies-live-tv-android-tv"
@@ -54,7 +54,7 @@ apkpure-dlurl = "https://apkpure.com/tubi-movies-tv-shows-android-app/com.tubitv
 apkcombo-dlurl = "https://apkcombo.com/tubi-tv/com.tubitv"
 
 [ViX-ajstrick81-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.univision.prendetv"
 app-name = "ViX"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/univision-communications-inc/vix-cine-y-tv-en-espanol-android-tv"
@@ -62,7 +62,7 @@ apkpure-dlurl = "https://apkpure.com/vix-tv-deportes-y-noticias/com.univision.pr
 apkcombo-dlurl = "https://apkcombo.com/vix/com.univision.prendetv/"
 
 [PlutoTV-ajstrick81-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "tv.pluto.android"
 app-name = "PlutoTV"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/pluto-inc/pluto-tv-android-tv"

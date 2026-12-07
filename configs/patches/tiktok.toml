@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [TikTok-hushfeed]
-enabled = true
+enabled = false
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
 patches-source = "SysAdminDoc/hushfeed"
@@ -15,7 +15,7 @@ excluded-patches = "'Remove unused language packs' 'Change app name'"
 preferred-format = "apk"
 
 [TikTok-hxreborn]
-enabled = true
+enabled = false
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
 patches-source = "hxreborn/hxreborn-tiktok-patches"
@@ -27,7 +27,7 @@ apkpure-dlurl = "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically"
 apkcombo-dlurl = "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
 
 [TikTok-icysymmetra]
-enabled = true
+enabled = false
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
 patches-source = "icysymmetra/tiktok-patches-for-morphe"
@@ -39,7 +39,7 @@ apkpure-dlurl = "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically"
 apkcombo-dlurl = "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
 
 [TikTok-kveld9]
-enabled = true
+enabled = false
 pkg-name = "com.zhiliaoapp.musically"
 app-name = "TikTok"
 patches-source = "kveld9/kveld-morphe-patches"
@@ -50,7 +50,7 @@ apkpure-dlurl = "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically"
 apkcombo-dlurl = "https://apkcombo.com/tiktok-videos-shop-live/com.zhiliaoapp.musically"
 
 [TikTokLite-kurageno8156]
-enabled = true
+enabled = false
 pkg-name = "com.ss.android.ugc.tiktok.lite"
 app-name = "TikTok Lite"
 patches-source = "kurageno8156-lgtm/tiktok-lite-patches"

@@ -13,7 +13,7 @@ apkpure-dlurl = "https://apkpure.com/cricbuzz-live-cricket-scores/com.cricbuzz.a
 apkcombo-dlurl = "https://apkcombo.com/cricbuzz/com.cricbuzz.android"
 
 [LuminaWallpapers-Paresh]
-enabled = true
+enabled = false
 pkg-name = "com.lumina.wallpapers"
 app-name = "Lumina Wallpapers"
 uptodown-dlurl = "https://lumina-walls.en.uptodown.com/android"
@@ -21,7 +21,7 @@ apkpure-dlurl = "https://apkpure.com/lumina-wallpapers/com.lumina.wallpapers"
 apkcombo-dlurl = "https://apkcombo.com/lumina-wallpapers/com.lumina.wallpapers"
 
 [Eyecon-Paresh]
-enabled = true
+enabled = false
 pkg-name = "com.eyecon.global"
 app-name = "Eyecon"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/eyecon-phone-dialer-contacts/eyecon-caller-id-spam-block"
@@ -30,7 +30,7 @@ apkpure-dlurl = "https://apkpure.com/eyecon-caller-id-spam-block/com.eyecon.glob
 apkcombo-dlurl = "https://apkcombo.com/eyecon/com.eyecon.global"
 
 [TickTick-Paresh]
-enabled = true
+enabled = false
 pkg-name = "com.ticktick.task"
 app-name = "TickTick"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/ticktick-limited/ticktick-to-do-list-with-reminder-day-planner"
@@ -39,7 +39,7 @@ apkpure-dlurl = "https://apkpure.com/ticktick-to-do-list-calendar/com.ticktick.t
 apkcombo-dlurl = "https://apkcombo.com/ticktick/com.ticktick.task"
 
 [Fing-Paresh]
-enabled = true
+enabled = false
 pkg-name = "com.overlook.android.fing"
 app-name = "Fing"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/fing-limited/fing-network-tools"

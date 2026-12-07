@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Rumble-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.rumble.battles"
 app-name = "Rumble"
 brand = "hooman"
@@ -11,7 +11,7 @@ uptodown-dlurl = "https://rumble.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/rumble-app/com.rumble.battles"
 
 [Rumble-Lurk]
-enabled = true
+enabled = false
 pkg-name = "com.rumble.battles"
 app-name = "Rumble"
 brand = "Lurk"

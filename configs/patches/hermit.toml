@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Hermit-Lain]
-enabled = true
+enabled = false
 pkg-name = "com.chimbori.hermitcrab"
 app-name = "Hermit"
 patch-folder = "hermit"
@@ -13,7 +13,7 @@ apkpure-dlurl = "https://apkpure.com/hermit-%E2%80%94-lite-apps-browser/com.chim
 apkcombo-dlurl = "https://apkcombo.com/hermit-lite-apps-browser/com.chimbori.hermitcrab"
 
 [Hermit-mwbra130]
-enabled = true
+enabled = false
 pkg-name = "com.chimbori.hermitcrab"
 app-name = "Hermit"
 patch-folder = "hermit"

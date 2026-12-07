@@ -10,14 +10,14 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/paget96/battery-guru-health-sav
 uptodown-dlurl = "https://battery-guru.en.uptodown.com/android"
 
 [MoneyManager-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.realbyteapps.moneymanagerfree"
 app-name = "Money Manager"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/realbyte-inc/money-manager-expense-budget"
 uptodown-dlurl = "https://money-manager.en.uptodown.com/android"
 
 [AT4KLauncher-hooman-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.overdevs.at4k"
 app-name = "AT4K Launcher"
 variant = "Android TV"
@@ -25,7 +25,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/cute-little-apps/at4k-launcher-
 apkpure-dlurl = "https://apkpure.com/at4k-launcher/com.overdevs.at4k"
 
 [AdobeAcrobat-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.adobe.reader"
 app-name = "Adobe Acrobat"
 patch-folder = "acrobat"
@@ -33,14 +33,14 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/adobe/adobe-acrobat"
 uptodown-dlurl = "https://adobe-reader.en.uptodown.com/android"
 
 [InShot-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.camerasideas.instashot"
 app-name = "InShot"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/inshot-inc/inshot-video-editor-photo-editor"
 uptodown-dlurl = "https://inshot-editor.en.uptodown.com/android"
 
 [Todoist-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.todoist"
 app-name = "Todoist"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/doist/todoist"
@@ -48,7 +48,7 @@ apkpure-dlurl = "https://apkpure.com/todoist-to-do-list-planner/com.todoist"
 apkcombo-dlurl = "https://apkcombo.com/todoist/com.todoist"
 
 [Tumblr-hooman]
-enabled = true
+enabled = false
 pkg-name = "com.tumblr"
 app-name = "Tumblr"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/tumblr-inc/tumblr"

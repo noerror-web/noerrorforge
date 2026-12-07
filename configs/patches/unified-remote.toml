@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [UnifiedRemote-mwbra130]
-enabled = true
+enabled = false
 pkg-name = "com.Relmtech.Remote"
 app-name = "Unified Remote"
 brand = "mwbra130"

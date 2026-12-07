@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [aCalendar-binarymend]
-enabled = true
+enabled = false
 pkg-name = "org.withouthat.acalendar"
 app-name = "aCalendar"
 patches-source = "binarymend/morphe-patches"
@@ -10,7 +10,7 @@ uptodown-dlurl = "https://acalendar.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/acalendar-your-calendar/org.withouthat.acalendar"
 
 [aCalendar-hxreborn]
-enabled = true
+enabled = false
 pkg-name = "org.withouthat.acalendar"
 app-name = "aCalendar"
 patches-source = "hxreborn/morphe-patches"

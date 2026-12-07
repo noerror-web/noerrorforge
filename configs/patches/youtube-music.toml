@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [YouTubeMusic-Morphe]
-enabled = true
+enabled = false
 pkg-name = "com.google.android.apps.youtube.music"
 app-name = "YouTube Music"
 patches-source = "MorpheApp/morphe-patches"
@@ -16,7 +16,7 @@ apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtu
 apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
 
 [YouTubeMusic-Morphe-Experimental]
-enabled = true
+enabled = false
 pkg-name = "com.google.android.apps.youtube.music"
 app-name = "YouTube Music"
 patches-source = "MorpheApp/morphe-patches"
@@ -33,7 +33,7 @@ apkpure-dlurl = "https://apkpure.com/youtube-music/com.google.android.apps.youtu
 apkcombo-dlurl = "https://apkcombo.com/youtube-music/com.google.android.apps.youtube.music"
 
 [YouTubeMusic-lavinhoque33]
-enabled = true
+enabled = false
 pkg-name = "com.google.android.apps.youtube.music"
 app-name = "YouTube Music"
 patches-source = "lavinhoque33/revanced-patches"

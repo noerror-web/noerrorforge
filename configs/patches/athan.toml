@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Athan-hxreborn]
-enabled = true
+enabled = false
 pkg-name = "com.athan"
 app-name = "Athan"
 brand = "hxreborn"

@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Tasker-kinoosaki]
-enabled = true
+enabled = false
 pkg-name = "net.dinglisch.android.taskerm"
 app-name = "Tasker"
 brand = "kinoosaki"

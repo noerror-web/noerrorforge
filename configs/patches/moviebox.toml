@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [MovieBox-hxreborn]
-enabled = true
+enabled = false
 pkg-name = "com.community.oneroom"
 app-name = "MovieBox"
 patches-source = "hxreborn/morphe-patches"

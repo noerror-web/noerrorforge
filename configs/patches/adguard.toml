@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [AdGuard-hoodles]
-enabled = true
+enabled = false
 pkg-name = "com.adguard.android"
 app-name = "AdGuard"
 patches-source = "hoo-dles/morphe-patches"
@@ -12,7 +12,7 @@ uptodown-dlurl = "https://adguard-for-android.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/adguard/com.adguard.android"
 
 [AdGuard-rushiranpise-Nightly]
-enabled = true
+enabled = false
 pkg-name = "com.adguard.android"
 app-name = "AdGuard"
 patches-source = "rushiranpise/morphe-patches"

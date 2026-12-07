@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [Zalo-zeldrisho]
-enabled = true
+enabled = false
 pkg-name = "com.zing.zalo"
 app-name = "Zalo"
 patches-source = "zeldrisho/morphe-patches"
@@ -13,7 +13,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/zalo-group/zalo"
 apkpure-dlurl = "https://apkpure.com/zalo/com.zing.zalo"
 
 [Zalo-zeldrisho-Clone]
-enabled = true
+enabled = false
 pkg-name = "com.zing.zalo"
 app-name = "Zalo"
 patches-source = "zeldrisho/morphe-patches"

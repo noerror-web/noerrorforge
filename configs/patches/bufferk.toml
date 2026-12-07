@@ -3,7 +3,7 @@ brand = "bufferk"
 arch = "arm64-v8a"
 
 [Medium-bufferk]
-enabled = true
+enabled = false
 pkg-name = "com.medium.reader"
 app-name = "Medium"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/a-medium-corporation/medium"

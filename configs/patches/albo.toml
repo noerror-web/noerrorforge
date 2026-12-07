@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [AlboSaveAndOrganize-hxreborn]
-enabled = true
+enabled = false
 pkg-name = "com.thesortdapp.sortd"
 app-name = "Albo: Save & Organize"
 brand = "hxreborn"

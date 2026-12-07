@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [TitaniumBrowser-dh6k]
-enabled = true
+enabled = false
 pkg-name = "io.github.jqssun.helium"
 app-name = "Titanium Browser"
 brand = "dh6k"

@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [WhatsApp-MightyMich]
-enabled = true
+enabled = false
 pkg-name = "com.whatsapp"
 app-name = "WhatsApp"
 brand = "MightyMich"

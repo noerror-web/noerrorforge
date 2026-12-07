@@ -3,7 +3,7 @@ brand = "adobo"
 arch = "arm64-v8a"
 
 [IMDb-adobo]
-enabled = true
+enabled = false
 pkg-name = "com.imdb.mobile"
 app-name = "IMDb"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/imdb/imdb-imdb"

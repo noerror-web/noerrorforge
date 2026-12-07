@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [ProjectivyLauncher-hooman-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.spocky.projengmenu"
 app-name = "Projectivy Launcher"
 variant = "Android TV"
@@ -11,7 +11,7 @@ apkpure-dlurl = "https://apkpure.com/projectivy-launcher/com.spocky.projengmenu"
 apkcombo-dlurl = "https://apkcombo.com/projectivy-launcher/com.spocky.projengmenu/"
 
 [ProjectivyLauncher-hyzor-AndroidTV]
-enabled = true
+enabled = false
 pkg-name = "com.spocky.projengmenu"
 app-name = "Projectivy Launcher"
 variant = "Android TV"

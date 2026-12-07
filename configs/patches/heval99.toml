@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [FairEmail-heval99]
-enabled = true
+enabled = false
 pkg-name = "eu.faircode.email"
 app-name = "FairEmail"
 brand = "heval99"
@@ -12,7 +12,7 @@ apkpure-dlurl = "https://apkpure.com/fairemail-privacy-aware-email/eu.faircode.e
 apkcombo-dlurl = "https://apkcombo.com/fairemail-privacy-aware-email/eu.faircode.email"
 
 [Sofascore-heval99]
-enabled = true
+enabled = false
 pkg-name = "com.sofascore.results"
 app-name = "Sofascore"
 brand = "heval99"

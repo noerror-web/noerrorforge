@@ -3,7 +3,7 @@ brand = "brosssh"
 arch = "arm64-v8a"
 
 [komoot-brosssh]
-enabled = true
+enabled = false
 pkg-name = "de.komoot.android"
 app-name = "Komoot"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/komoot-gmbh/komoot-cycling-hiking-mountain-biking-maps"

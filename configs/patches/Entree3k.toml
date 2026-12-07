@@ -12,7 +12,7 @@ apkpure-dlurl = "https://apkpure.com/appsales/net.tsapps.appsales"
 apkcombo-dlurl = "https://apkcombo.com/appsales/net.tsapps.appsales"
 
 [NiagaraLauncher-Entree3k]
-enabled = true
+enabled = false
 pkg-name = "bitpit.launcher"
 app-name = "Niagara Launcher"
 patch-folder = "niagara"

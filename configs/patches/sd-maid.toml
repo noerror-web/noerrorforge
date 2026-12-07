@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [SDMaid-Paresh]
-enabled = true
+enabled = false
 pkg-name = "eu.darken.sdmse"
 app-name = "SD Maid 2/SE"
 patch-folder = "sdmaidse"
@@ -14,7 +14,7 @@ apkpure-dlurl = "https://apkpure.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse
 apkcombo-dlurl = "https://apkcombo.com/sd-maid-2-se-system-cleaner/eu.darken.sdmse"
 
 [SDMaid-kveld9]
-enabled = true
+enabled = false
 pkg-name = "eu.darken.sdmse"
 app-name = "SD Maid 2/SE"
 brand = "kveld9"

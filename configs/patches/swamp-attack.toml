@@ -1,7 +1,7 @@
 arch = "arm64-v8a"
 
 [SwampAttack-byehi98]
-enabled = true
+enabled = false
 pkg-name = "com.outfit7.movingeye.swampattack"
 app-name = "Swamp Attack"
 brand = "byehi98"
@@ -11,7 +11,7 @@ uptodown-dlurl = "https://swamp-attack.en.uptodown.com/android"
 apkpure-dlurl = "https://apkpure.com/swamp-attack/com.outfit7.movingeye.swampattack"
 
 [SwampAttack2-byehi98]
-enabled = true
+enabled = false
 pkg-name = "com.hyperdotstudios.swampattack2"
 app-name = "Swamp Attack 2"
 brand = "byehi98"
